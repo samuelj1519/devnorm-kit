@@ -12,7 +12,7 @@ Use two task types: simple and formal. Handle a simple task directly when the go
 
 Use the formal route for tasks that do not qualify as simple. Only formal tasks follow the standard workflow. Derive the necessary design, prior review, models, checks and actual acceptance from the change. One non-author primary reviewer checks the exact candidate.
 
-For a simple task, run the necessary checks, complete applicable [Git closeout](references/standard/3-workflow/3.8-integration-and-completion.md#git-closeout), and report the result and unverified limits. Skip the full workflow, capability index and task brief. If simple-task conditions cease to hold, stop affected writes, switch to the formal workflow and invalidate affected evidence. Investigate unknown impact and stop actions lacking necessary authorization. Stricter project rules and trusted full checks before integration still apply.
+For a simple task, run the necessary checks, complete applicable [Git closeout](references/standard/3-workflow/3.8-integration-and-completion.md#git-closeout), and briefly report the result and unverified limits to the requester. Reserve the full workflow, capability index and task brief for formal tasks, as applicable. If simple-task conditions cease to hold, stop affected writes, switch to the formal workflow and invalidate affected evidence. Investigate unknown impact and stop actions lacking necessary authorization. Stricter project rules and trusted full checks before integration still apply.
 Regressions or repeated failure require the standard workflow and inclusion in quality statistics.
 <!-- devnorm:condition:simple-route:end -->
 
@@ -26,4 +26,4 @@ Choose checks by scope under planning. On task branches, quick-check the exact s
 
 Before reporting completion, follow [documentation closeout](references/standard/3-workflow/3.8-integration-and-completion.md#documentation-closeout) and [Git closeout](references/standard/3-workflow/3.8-integration-and-completion.md#git-closeout). Update affected documents. Check authorized commits and remote delivery, and read back the target SHA. Verify release and installation authorization separately. Report the specific step if a required action is blocked.
 
-Hold actions lacking tools, permission or evidence. Query unknown outcomes before retry. For formal evidence or handoff, see [records](references/standard/3-workflow/evidence-retention.md) and [reporting](references/standard/3-workflow/reporting.md) when needed. [Provenance](provenance.json).
+Pause actions that depend on missing tools, permission or evidence. Continue independent, authorized work. If an outcome is unknown, query the original operation before deciding whether to retry. For formal evidence or handoff, see [records](references/standard/3-workflow/evidence-retention.md) and [reporting](references/standard/3-workflow/reporting.md) when needed. [Provenance](provenance.json).

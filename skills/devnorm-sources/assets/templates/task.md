@@ -15,7 +15,7 @@ Use under the [development workflow](../../references/standard/3-development-wor
 - Semantic review unit: <complete behavior, related invariants, tests, and docs; separate from subtasks/commits; final combination verified separately>
 - Fixed task base: <full 40-character SHA>; review candidate: <full SHA or file manifest/hashes if uncommitted>
 - Plan module: <exact path/version>; consistency check: <match/conflict>
-- Prototype/design: <existing artifact version and approval; no extra prototype without UI or where a prototype exists; explain N/A>
+- Prototype/design: <cite the existing prototype or design version and approval. For a new UI question without a usable reference, identify the prototype needed. For a product without a UI, record N/A and the reason>
 - Preconditions: <interfaces/tasks/fixed versions or none>
 - Skills/tools: <allowed capabilities, actual tool/model, limits/remaining quota or unknown>
 - Git authorization: <draft edits / commit / named push or PR / named integration; apply existing authorization separately, without inferring it from implementation>

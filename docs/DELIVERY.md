@@ -1,5 +1,13 @@
 # Delivery evidence
 
+## Public delivery 2.3.0
+
+The entry, standard, writing method and templates give agents concrete next steps, completion criteria and safe actions at explicit boundaries. Each completed source candidate check reports its own preview directory and manifest digest. A regression test reads the reported artifact after successive checks of the same candidate.
+
+Source acceptance commit `1f903ecef61d6a0fc2e6301deee16c2738f2eebd`. Frozen candidate `e98e2bbe9a8dbd7cbd2c49de134da613a15402ef30021ce00eb767d7a8663e46`. Acceptance record `0a83fba8c6689a0d4eeb042ac5179c3e6038ec949b45b5c2816eea731223e562`. Release artifact `794a2ac5b99085f8e90ac6f8c838c1919339446eca7238003911a5593162225a`. Export synchronized 100 changed generated paths, including the registry, and delivered 9 skill entries. The source retained separate repository-owned installation and delivery instructions in the Kit.
+
+The frozen candidate passed 6 registered checks and independent review. The accepted snapshot contains the condition report, raw verification evidence and the reviewer's observations. An isolated build at the previous source tag reproduced the v2.2.1 release artifact. Persistent client installation and downstream adoption were outside this release.
+
 ## Public delivery 2.2.1
 
 Section 3.7 explains how to establish which checks ran after a platform interruption, verify saved evidence and pause delivery steps that still depend on missing evidence. The source repository's agent instructions specify the required steps for delivering a formal release to both repositories.

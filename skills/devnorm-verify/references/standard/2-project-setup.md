@@ -14,7 +14,7 @@ Reference the [standard](README.md) from `AGENTS.md` or an equivalent entry. Rec
 
 ## 2.2 Plans and architecture decisions
 
-The current plan fully describes goals, scope, interfaces, states, failures, and recovery. Implementers must not reconstruct it from successive amendments. When a prototype or detailed design changes requirements, write the confirmed decisions into the plan first, state their scope, and update the task, implementation, and tests.
+Maintain a complete current plan so implementers can find the goals, scope, interfaces, states, failure handling and recovery in one version. When a prototype or detailed design changes requirements, write the confirmed decisions into the plan first, state their scope, and update the task, implementation, and tests.
 
 Record key architecture choices in a [decision record](../../assets/templates/architecture-decision.md) approved by the requirements owner. Provide only current decisions relevant to the task. For a missing version, obsolete goal, or conflicting decision, stop the affected action. The coordinator presents the differences to the authorized decision-maker. Continue other authorized work.
 

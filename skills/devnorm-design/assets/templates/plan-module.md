@@ -4,7 +4,7 @@ Maintain the current plan under the [workflow](../../references/standard/3-devel
 
 ## Current decision (<version>, <date>)
 
-<Complete goal, scope, choices, state owners, interfaces/data, failures, unknown results, and recovery. Do not leave the plan as patches to an old draft.>
+<Incorporate confirmed changes into the current plan so implementers can find the complete goal, scope, decisions, state owners, interfaces and data, failure handling, unknown outcomes and recovery in this version. Keep prior decisions in their original records.>
 
 - Standard: <approved DevNorm version and package artifactHash or source commit>; project rules: <path and version>
 - Status: <approved / pending / draft>; approval source and scope: <exact reference or unknown>
