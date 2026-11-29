@@ -1,5 +1,17 @@
 # Delivery evidence
 
+## Public delivery 2.2.1
+
+Section 3.7 explains how to establish which checks ran after a platform interruption, verify saved evidence and pause delivery steps that still depend on missing evidence. The source repository's agent instructions specify the required steps for delivering a formal release to both repositories.
+
+Source acceptance commit `59465b0871aefd1cfb96d8569fd02d0d4365cbd5`. Frozen candidate `d8683d4eeacc195a5d2894bf9d4ccad8da0afb8367b651d60a90f1e2e0ea34d6`. Acceptance record `ce99fc33387856d22b47a0d6f146b4d0cdcaf2322baa8038f4d1743767770e4c`. Artifact `a9071fb0f113c6a4441e4be5b74ae8a15aa88568828823bdfaf7a107da0dd038`. The export updated 36 generated files, including the registry, and contains 9 skill entries.
+
+The frozen candidate passed all 6 required checks, including 307 tests, and passed independent review.
+
+The release evidence covers 21 targeted TLC cases and three isolated Codex sessions.
+
+Persistent client loading and downstream adoption are unverified.
+
 ## Public delivery 2.2.0
 
 The standard clarifies how to plan and verify changes to call paths. A project that chooses this version checks affected callers and callees, adds direct assertions for retained behavior, and verifies that targeted tests exercise the planned paths. The three testing scopes and the trusted integration gate still apply. Project adoption is tied to the version explicitly approved by that project.
