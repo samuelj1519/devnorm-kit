@@ -1,5 +1,13 @@
 # Delivery evidence
 
+## Public delivery 2.1.0
+
+Plan checks at three scopes. A subtask covers its behavior and affected callers. A group check covers features that deliver one outcome or jointly uphold a constraint. Omit the group when there is no such relationship. Before integration, the designated initiator looks up the trusted full run for the exact target and candidate. Review, acceptance and integration share a valid result.
+
+Source implementation `574599f9fa43398836f87f5921196c784d8ccbf1`. Frozen candidate `d48d0c71112f743153029794b158f63f31759cf2aa1da77fcde2fa19c61212d1`. Acceptance record `a50a0e15e8c7cf6aab5e7a849be47b3d28971ad207ae8823f2ceda73c333c8a3`. Release artifact `8465d1bd268f1721fb842a77105fdd511bf881126e0c8a1aa46da8e4c214c013`. Export result: 73 changed generated paths including the registry and 1705 unchanged registered entries.
+
+Independent review caught a missing pre-merge restriction in English. The corrected public candidate passed all six checks, including 299 tests. The first public test run exceeded its 180-second limit. The two timed-out cases passed targeted replay, and the complete candidate passed with the original limits. All 21 targeted model cases matched their expected outcomes. A synthetic Git project made two separate commits, ran one related-feature check, started full verification once and read back its final commit from a disposable remote. The evidence includes the initial local RMI and Git write failures and their successful replays. Two source integration CLI tests initially found no materialized acceptance in the clean checkout. Both passed after the sealed evidence was restored. A subsequent integration run timed out in an existing export rollback test. That test passed its targeted replay with a dedicated fixture directory and the original 5-second limit. The final source tree passed the complete verification, including all 299 tests. Kit integrity passed on the first run. Six backup tests lacked write access to their repository-local fixture directory. All six passed targeted replay with fixture access. The Kit release gate is `make check`, covering integrity, reconstruction and the repository tests. Persistent installation and project-wide time savings were not measured.
+
 ## Public delivery 2.0.0
 
 The Claude market is `devnorm`, and the native installation ID is `devnorm@devnorm`. The current guides pin the public tag and explain replacement of the former ID in its original scope.
