@@ -5,7 +5,7 @@ For formal tasks, update this same record throughout. Simple tasks need no brief
 1. **Goal and impact** <user or caller situation and observable outcome, hard constraints and goals to optimize, evidence of impact and recoverability, affected contracts and guarantees, trade-offs and basis of approval, whether prior review applies and who decided>
 2. **Scope:** <allowed files/interfaces, existing work ownership, authorization and prohibited actions>
 3. **Exact inputs:** <candidate/base/hashes; project version, checks and policy references>
-4. **Checks and stopping:** <key commitments, acceptance criteria, expected results, check commands, pass conditions, owners and actual evidence for subtasks and applicable groups; applicable test scenarios and real entry points; original failure and replay; cumulative budget, escalation, and stop conditions>
+4. **Checks and stopping:** <key commitments, acceptance criteria, expected results, check commands, pass conditions, owners and actual evidence for subtasks and applicable groups; applicable test scenarios and real entry points; applicable [call-path checks](../../references/standard/3-workflow/3.5-implementation.md); original failure and replay; cumulative budget, escalation, and stop conditions>
 5. **Independent review:** <one qualified non-author reviewer; exact behavior unit and combination candidate; where applicable, upfront design and test design inputs, conclusion and evidence; candidate and personally run key paths, current conclusion/open items, and original-log references; original failure replay and cumulative budget>
 6. **Result and limits:** <changes, actual checks, unverified items/next action; Git operation and objects or N/A>
 

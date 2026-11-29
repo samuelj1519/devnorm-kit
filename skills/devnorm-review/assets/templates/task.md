@@ -8,7 +8,7 @@ Use under the [development workflow](../../references/standard/3-development-wor
 - Standard: DevNorm <approved version> at <package artifactHash or full source commit>; project rules: <path/version>
 - Task type: <design / prototype / implementation / review / recheck / integration>
 - Change impact  <changed contracts or critical guarantees, evidence of recoverability and checks, applicable prior review, and classifier. Investigate unknown impact first>
-- Checks: <for each subtask or group, record the command, pass condition, owner and log location in the verification plan. Identify contracts to check early and the quick check for task-branch commits. Follow section 3.3 and record stricter project requirements and any applicable exception approvals>
+- Checks: <link the [verification plan](#verification-plan), stricter project rules and any applicable exception approvals>
 - Milestone: <name/boundary or N/A>
 - Implementer: <one role/session>; primary reviewer: <non-author ID; fresh first review, then continuation; or pending assignment>
 - Working location: <absolute path, branch, writer, reason>
@@ -42,14 +42,12 @@ The coordinator defines:
 - <path>
 - <path>
 
-- Four check triggers: <pre/post-write, commit, pre-merge, milestone; actual project commands under the [principles](../../references/standard/1-principles.md#15-automated-check-schedule)>
 - Check/limit changes: <none or proposed reduction, reason, replacement protection, requirements-owner approval; no author self-approval>
 - Existing assertions: <necessary spec change, approval, assigned test owner; preserve until approved>
-- Combination and integration (when applicable): <prepare the combination in isolation and fix the candidate and target baseline. Update the target after the exact combination passes trusted full checks. Reference the same result in review, acceptance, and integration while it remains valid>
 
 ## Verification plan
 
-Reference relevant commitments in product behavior, architecture and module organization, and core algorithms and code logic. At design review, record applicable unit, integration, and acceptance scenarios, what to observe, expected results, and environment. Cite actual evidence for the exact candidate in the same record after implementation.
+Use [task planning](../../references/standard/3-workflow/3.3-task-planning.md) and the [check schedule](../../references/standard/1-principles.md#15-automated-check-schedule) to determine the check scope. At design review, record key commitments, scenarios, observations, expected results and environment. Identify contracts to check early and quick checks for task-branch commits. Record the command, pass condition and owner for each subtask or group in the table, then add actual evidence after implementation. Record applicable [call-path checks](../../references/standard/3-workflow/3.5-implementation.md).
 
 Use applicable [task-specific methods](../../references/standard/3-workflow/3.5-implementation.md#351-task-specific-methods). Record a refactor behavior baseline, batch sample, or performance comparison only when applicable. For observable uncertainty, record a minimal experiment's input, expectation, and observation.
 
@@ -59,12 +57,12 @@ Use applicable [task-specific methods](../../references/standard/3-workflow/3.5-
 | <normal/boundary/failure/recovery> | Empirical | <public result, sample, actual side effects> | <role/path> |
 | <old defect/protection> | Empirical | <runnable incorrect version fails, repair passes, or N/A reason> | <independent source/build directories> |
 | <plan state/implementation mapping> | Formal and empirical | <review, properties, mapping, executable counterexamples/replay, or N/A> | <owner/path> |
-| <trusted full checks before updating the integration target (when applicable)> | Project checks | <registered trusted entry point, full-check command, fixed target baseline, and exact tested tree> | <one initiator, run or result location, and reason for a rerun> |
+| <trusted full checks before updating the integration target (when applicable)> | [Integration](../../references/standard/3-workflow/integration.md) | <trusted entry point, full-check command, fixed target baseline and exact tested tree> | <one initiator, run or shared result location, and reason for any rerun> |
 | <UI/real host/actual artifact> | Empirical | <pointer/keyboard/focus/scroll, platform/prototype comparison, or N/A> | <role/path> |
 
 For UI, record applicability, requirement, result, evidence, and repair task for [5.8.1 through 5.8.11](../../references/standard/5-interaction-and-interface/5.8-ui-acceptance.md). Use defaults for missing project requirements, explain N/A, and mark unrun checks `not_run`.
 
-Choose scope before work under [section 3.3](../../references/standard/3-workflow/3.3-task-planning.md#33-task-brief-and-work-allocation). Obtain approval for additional reductions. For real models or real data, record authorization, counts, input/output limits, timeout, and failure-counting rules. Otherwise use fictional samples or test substitutes.
+Obtain approval for additional check reductions. For real models or real data, record authorization, usage counts, input and output limits, timeout and how failures count. Without authorization, use fictional samples or test substitutes.
 
 ## Independent review and acceptance
 
@@ -93,8 +91,8 @@ Choose scope before work under [section 3.3](../../references/standard/3-workflo
 
 ## Acceptance result
 
-- Candidate/base/input hashes, executor/session, start/end/time zone: <values or unknown>
-- Commands/actions, exit codes, original failures, reruns, raw logs: <links>
+- Tested inputs: <link the recorded task base, candidate or combination tree. Add actual input hashes, executor/session, start/end times and time zone>
+- Execution results: <cite the actual commands or actions, exit codes, original logs, initial failures and reruns in each applicable verification-plan item>
 - Independent review/recheck: <reports, tested-tree/artifact relation; state incompleteness>
 - Unrun/unknown/N/A: <item, reason, effect, next owner>
 - Outcome/next step: <verified scope, pending approval/integration/delivery>

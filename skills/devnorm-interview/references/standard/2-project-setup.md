@@ -30,8 +30,8 @@ Follow the [Git collaboration standard](6-version-control.md) for Git operations
 
 Read the task brief, project prohibitions, and one or two related records. Avoid repeatedly loading unchanged standards or shared material. Read full plans and full approval requests rather than summaries alone. Save long output within task scope. Report conclusions, commands, exit codes, blockers, and evidence paths in conversation.
 
-Evidence identifies input versions and hashes, working directory, actual executor, session, time, commands, tool versions, samples, expected and actual behavior, exit codes, and raw logs. Preserve first failures and reruns. Distinguish author evidence from independent execution. Explain the relationship between the tested version and delivered artifact, unrun or inapplicable checks, and the next owner.
+Use [records and evidence](3-workflow/evidence-retention.md) to plan how to record, retain and reuse evidence.
 
 Use fictional data or approved read-only copies. Do not read credentials. Logs, screenshots, and samples must not contain secrets or unauthorized real data. On a change of executor, update progress, remaining work, evidence, and next owner.
 
-Before reusing evidence, confirm identical source, dependencies, rules, samples, tools, environment, security data, and coverage baseline. Original logs must remain accessible and free of concurrent contamination. State the original executor, time, and reuse. Verify the original session and artifact after a tool notification, then act within existing authorization.
+Verify the original session and artifact after a tool notification, then act within existing authorization.

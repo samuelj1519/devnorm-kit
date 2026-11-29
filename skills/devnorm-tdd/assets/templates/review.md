@@ -1,8 +1,8 @@
 # Independent review template (1.0 draft)
 
-Use under [independent review](../../references/standard/3-workflow/3.6-independent-review.md). Formal tasks may retain conclusions, open items, and evidence references in the six-field brief. Expand this template when needed, without a duplicate mandatory review ledger. Omitting a template field does not waive an applicable required check. Default to the conclusion and scope, confirmed findings, personally executed or cited evidence, and unverified limits. Reference existing inputs and results; expand the following sections only as needed, without filling normal results or irrelevant N/A for appearance.
+Under [independent review](../../references/standard/3-workflow/3.6-independent-review.md), record the conclusion and scope, confirmed findings, personally executed or cited evidence and unverified limits. Use the short brief or existing task record. Use this template when more detail is needed. Select applicable fields and complete required checks.
 
-If review began before implementation, cite the approved design and test design inputs and the original conclusion. For candidate review, identify the exact candidate, which scenarios and implementation boundaries were verified, and any deviations or changes that require renewed prior review. Keep the conclusions separate in the existing task record.
+Keep separate conclusions for prior review and candidate review in the original task record. For prior review, link the exact design and test design inputs. For candidate review, record the exact candidate, verified scenarios and implementation boundaries, and deviations requiring renewed prior review.
 
 ## <Task ID> independent review
 
@@ -26,7 +26,7 @@ If review began before implementation, cite the approved design and test design 
 
 ## Principles and merge conditions
 
-Apply all 12 [review items](../../references/standard/1-principles.md#17-manual-review-checklist) and applicable automated evidence. Distinguish the semantic unit's review conclusion from the final combination's full-check status. Before merge, the final exact version requires trusted full checks, including project-required tests, dependencies, security, and coverage. Label an unverified final combination pending: unit approval is not a substitute, nor does every local commit need complete re-review. Verify approval of check/limit changes.
+Apply all 12 [review items](../../references/standard/1-principles.md#17-manual-review-checklist) and applicable automated evidence. Record the semantic unit conclusion and trusted full-check status of the [final combination](../../references/standard/3-workflow/integration.md) separately. Mark unverified items pending and check approval of check or limit changes.
 
 ## State-model review
 

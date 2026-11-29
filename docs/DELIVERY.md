@@ -1,5 +1,21 @@
 # Delivery evidence
 
+## Public delivery 2.2.0
+
+The standard clarifies how to plan and verify changes to call paths. A project that chooses this version checks affected callers and callees, adds direct assertions for retained behavior, and verifies that targeted tests exercise the planned paths. The three testing scopes and the trusted integration gate still apply. Project adoption is tied to the version explicitly approved by that project.
+
+The project overview and skill entry route readers to the applicable section. The source delivery guide covers private previews, acceptance and archives, exact export checks, compatibility-based version selection, and recovery from partial publication across repositories.
+
+Source implementation `f9a9192120e7ce3c279849c30407737968e0ca4e`. Frozen candidate `5d7dc47c52be71f4198e11d268e53598d64c5f1eacdc469e7c74f10cfd5ecfbd`. Acceptance record `27195b224474ff37f525999b589648c0ced52d582ff3c4edffbab255b1b044fa`. Release artifact `cf31685fedf2c0796da9b8999417661d704facb1a2a294f286f2056a7ee1b8db`. Updated generated files `154`, including the registry. Unchanged registered entries `1624`. The package contains `9` skill entries.
+
+The public frozen candidate passed all 6 registered checks, including 307 tests.
+
+The release evidence covers 21 targeted model cases and three isolated Codex scenarios. The Git scenario completed two subtask commits, one trusted full check and a remote main readback in a disposable repository.
+
+The initial combined readback attempted to create a temporary heredoc file and was blocked by the sandbox. A separate read-only query confirmed the remote commit.
+
+Persistent installation and adoption by downstream projects were outside this delivery's verification.
+
 ## Public delivery 2.1.0
 
 Plan checks at three scopes. A subtask covers its behavior and affected callers. A group check covers features that deliver one outcome or jointly uphold a constraint. Omit the group when there is no such relationship. Before integration, the designated initiator looks up the trusted full run for the exact target and candidate. Review, acceptance and integration share a valid result.

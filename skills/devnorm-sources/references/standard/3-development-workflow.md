@@ -1,8 +1,8 @@
 # 3. Development workflow
 
-Handle simple low-risk tasks directly. Use the seven-step standard workflow for other work. Complete full checks before an actual merge. See the [overview](3-workflow-overview.md) and complete [project setup](2-project-setup.md) for a new project.
+Use [task classification](3-workflow/3.1-task-classification.md) to select a workflow. Locate the current stage in the [overview](3-workflow-overview.md). Complete [project setup](2-project-setup.md) for a new adoption.
 
-Follow the evidence dependencies in sections 3.2–3.8 for formal tasks. Complete applicable design, test design and state-model review before the affected implementation. After author checks, hand off the exact candidate. Review and acceptance can proceed according to their dependencies. Keep mandatory gaps pending. After independent review, verify the exact combination with the current integration target. Agree on waiting and rework counts or time limits in the task brief before execution. At a limit, preserve progress, notify the coordinator, stop, and report `BLOCKED`. Send approval decisions to the requirements owner. On resumption, recheck versions, inputs, and permissions, then return to the original step without expanding authority. Direct tasks do not require a retroactive task brief.
+For formal tasks, follow the evidence dependencies in sections 3.2 through 3.8. Complete applicable design, test design and state-model review before the affected implementation. After self-check, hand over the exact candidate. Proceed with review, acceptance and integration as their dependencies allow. Set limits on waiting and rework under [task planning](3-workflow/3.3-task-planning.md) before starting. At the limit, preserve progress, notify the coordinator, stop and report `BLOCKED`. Send approval decisions to the requirements owner. Before resuming, recheck versions, inputs and permissions, then continue from the same step within the original authorization.
 
 ## 3.1 Task classification
 
@@ -46,4 +46,4 @@ Determine impact, design and acceptance criteria. Check whether critical guarant
 
 ## 3.8 Merge and completion
 
-Obtain trusted full-check results for the exact combination before any authorized integration update. Close out applicable commits, remote delivery, and any version release before reporting completion. [Integration](3-workflow/integration.md) · [Integration and completion](3-workflow/3.8-integration-and-completion.md)
+Follow [integration](3-workflow/integration.md) when updating an integration target. Complete [documentation and Git closeout](3-workflow/3.8-integration-and-completion.md) before reporting completion.

@@ -98,12 +98,12 @@ Reviewers focus on design and correctness. Tools handle style. Repair false posi
 | --- | --- | --- |
 | While editing | Check authorization and forbidden actions before writes. Format and run fast code checks after edits, returning errors to the agent. | The project tooling owner configures checks. Implementers follow them. Block forbidden actions. Return code failures to section 3.5 and permission gaps to an authorized user. |
 | Before commit | Format, code rules, spelling, and reasons for new exemptions, targeting feedback within seconds. | Git hooks run the project's registered quick command. A failure prevents commit and returns to section 3.5. Passing does not authorize a commit. |
-| Before merge | All applicable tests, dependency checks, security scans, and no coverage decline for the exact version. | A trusted check service or merge tool runs the project's registered full command. Missing tools, unrun checks, or failures prevent merge. Complete sections 3.5 through 3.7. |
+| Before merge | Run trusted full checks on the exact combination under [integration](3-workflow/integration.md). | A trusted check service or merge tool runs the project's registered full command. |
 | At each milestone or agreed interval | The project's 3–5 architecture health checks, mutation testing, duplication, complexity, documentation, and quality data. | The assigned owner runs checks. Repair findings through the workflow, then recheck. Do not bypass the main workflow for repairs. |
 
-Configure these commands or verified equivalents when adopting the standard, and prove they work. Before writes, check scope, protected files, and forbidden directories. Run commit hooks normally. Push only with authorization. A trusted check service or merge tool enforces final merge conditions.
+Configure these commands or verified equivalents when adopting the standard, and prove they work. Before writes, check scope, protected files, and forbidden directories. Run commit hooks normally. Push only with authorization.
 
-Small changes may check affected areas first, with full checks before merge. Evidence may be reused for identical inputs. Consolidate milestone checks where appropriate. Re-review changed and affected areas after repairs and replay the original failure. Before consolidated checks, prepare only an isolated combined version. Do not merge first and check later. Simple low-risk tasks do not require a plan, task brief, or separate review, but an actual merge still requires full checks.
+Routine checks for small changes may cover only the affected areas. The table still applies before merge. Use [task classification](3-workflow/3.1-task-classification.md) to determine which tasks are simple. For rework and evidence reuse, follow [independent review](3-workflow/3.6-independent-review.md) and [records and evidence](3-workflow/evidence-retention.md).
 
 ### 1.5.1 Selecting checks
 
