@@ -163,8 +163,8 @@ def verify(root):
                     'original marketplace cannot be reconstructed')
             continue
         mapped = release_source(name, documents)
-        require(file_entry(root, mapped)['hash'] == row['hash']
-                and file_entry(root, mapped)['mode'] == row['mode'],
+        actual = file_entry(root, mapped)
+        require(actual['hash'] == row['hash'] and actual['mode'] == row['mode'],
                 f'accepted release mapping mismatch: {name}')
     return artifact, release, skills
 

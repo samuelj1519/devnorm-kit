@@ -143,6 +143,8 @@ class PackageTests(unittest.TestCase):
             package.restore_release(self.root, destination)
         self.assertEqual((destination / 'user.txt').read_text(), 'preserve')
 
+
+class PathTests(unittest.TestCase):
     def test_unsafe_and_duplicate_paths_fail(self):
         row = {'path': '../outside', 'mode': '0644', 'hash': 'a' * 64}
         with self.assertRaisesRegex(ValueError, 'unsafe'):
