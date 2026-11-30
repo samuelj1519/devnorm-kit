@@ -1,5 +1,15 @@
 # Delivery evidence
 
+## Public delivery 2.4.0
+
+Choose tests by the observable failure of affected behavior. Reuse existing proof when it catches that failure. Check coverage for missed paths and investigate the whole decline. A project may explicitly adopt a trusted rule for approved behavior retirement. Existing thresholds remain binding until the project changes its policy. Changes to unrelated coverage cannot offset lost protection.
+
+Source acceptance commit `2773898f0ce7bb4f17288811ee774ed8d3889d74`. Frozen candidate `60eb05b8040223553910b3f9d20d8e0b1685f2a520595211ff71069884bb8e20`. Acceptance record `c65e2ea95104e1e7b547b1d99ad160e20922f2f9909a6596a84bfaa4ff5d1ff8`. Release artifact `8f17b3e2a720f6960ab84d7d2eac194443e1399191b325345edfcba3e4026190`. The export synchronized 63 generated paths, including the registry. All 9 skill entries matched the frozen declaration.
+
+The source check command reports failed and unrun checks with the original log and distinguishes runner timeouts from command exits.
+
+The candidate passed 6 registered checks and independent review. The accepted snapshot preserves the mandatory condition proofs. Downstream effectiveness will be evaluated by the adopting project.
+
 ## Public delivery 2.3.0
 
 The entry, standard, writing method and templates give agents concrete next steps, completion criteria and safe actions at explicit boundaries. Each completed source candidate check reports its own preview directory and manifest digest. A regression test reads the reported artifact after successive checks of the same candidate.

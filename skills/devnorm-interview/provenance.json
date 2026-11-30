@@ -506,8 +506,8 @@
         "source": "templates/\u9879\u76ee\u63a5\u5165.md",
         "translated": "delivery/locales/en/templates/project-adoption.md",
         "output": "assets/templates/project-adoption.md",
-        "sourceHash": "8197c77f465c8e05f16d625f8c3e2f5385532a8fc41fcbf6537344483aabaa90",
-        "translatedHash": "b7310a8938788f5943bdfc932e0a720b6851202e239d5c791f29eaaeb634541f"
+        "sourceHash": "d2d7c81679c74326ed41ab4df6dc7c60d12a55098032ccccf02d60adf5e91604",
+        "translatedHash": "1187fc0d6e58e532b12a30a4c313aa59f7adc36f3b86329d26b72c76f12a52e7"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.1-\u4efb\u52a1\u5206\u7ea7.md",
@@ -541,8 +541,8 @@
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.5-\u5b9e\u73b0\u4e0e\u81ea\u68c0.md",
         "translated": "delivery/locales/en/standard/3-workflow/3.5-implementation.md",
         "output": "references/standard/3-workflow/3.5-implementation.md",
-        "sourceHash": "48feca9002a638d5de710998b9157fad2161cdd28e6013d95560c2ee469626c7",
-        "translatedHash": "ab31114561aef99d09a85a9b57475f84eb4765b197474be3393e121954c38222"
+        "sourceHash": "bcd7cadd60f46853a1237cfec3f1c68f05c3ccc35e3c9b89c4fb4b04eb876b3f",
+        "translatedHash": "d82f3d8b5f1733417f6a35d31dbc9c310ab25c6aa773a573049f8bc8e58b85b7"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.6-\u72ec\u7acb\u590d\u6838.md",
@@ -569,8 +569,8 @@
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/\u5408\u5165.md",
         "translated": "delivery/locales/en/standard/3-workflow/integration.md",
         "output": "references/standard/3-workflow/integration.md",
-        "sourceHash": "26e654be4e2c65285847dc56d6bdfbcb0c1affe7432be57e099ffdcf1d20a0bf",
-        "translatedHash": "57faa88894b7a53bbdb6b839bf9700e1086af3d11a83acec637664955ee72db9"
+        "sourceHash": "15f46094b37797b4b1a50aec7c8908212cc7d36ed38bd08161b7254f33bba262",
+        "translatedHash": "b1c860f087fe05adb4cf1a8cd88c267c9b15731e504d58a039c3c79643646e71"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/\u8bc1\u636e\u4fdd\u7559.md",
@@ -632,8 +632,8 @@
         "source": "templates/\u7b80\u4efb\u52a1\u5355.md",
         "translated": "delivery/locales/en/templates/task-short.md",
         "output": "assets/templates/task-short.md",
-        "sourceHash": "a27dc4c7535c7d92054c8e771e4c26e04e3a7dcbb342ed07994e0802d9564710",
-        "translatedHash": "f0aa90afae6814b0aa21b55677f220e549454573e9cd96718522af5ac8e64775"
+        "sourceHash": "80924aa4745bd48744de2c2644d5c05636100130dc6566e85a67cb60a3b6af37",
+        "translatedHash": "72014fb90691d25512e1e18c2cb439ba6f115f6cd7ae0a928ae21231c4c0d6a2"
       },
       {
         "source": "delivery/methods/README.md",
@@ -658,7 +658,7 @@
       }
     ]
   },
-  "candidateHash": "e98e2bbe9a8dbd7cbd2c49de134da613a15402ef30021ce00eb767d7a8663e46",
+  "candidateHash": "60eb05b8040223553910b3f9d20d8e0b1685f2a520595211ff71069884bb8e20",
   "purpose": "public",
   "sources": [
     {
@@ -3058,12 +3058,12 @@
     },
     {
       "path": "project/.devnorm-test-baseline.json",
-      "hash": "1ff36aef6200a94c47e49aec8eaa8ce059720baa69f28e6d66138e619901d17b",
+      "hash": "bc6cf2e5a2e47a5512f2a2c3394294e0f9a2034ca8aa06dbb1c945ed2565a664",
       "mode": "0644"
     },
     {
       "path": "project/.devnorm-toolchain.json",
-      "hash": "d87d602e364153b7004664a8f7a8234abdca05faeccc3358b5a547be9de6ee1d",
+      "hash": "5add099f5e89ae397ce582d02d97255e073e6bc2cbe8dd2bc5f56b3e8cd1f2a2",
       "mode": "0644"
     },
     {
@@ -3148,7 +3148,7 @@
     },
     {
       "path": "project/delivery/conditions.json",
-      "hash": "d9759bcc08c8eeb04ff77a90e8f5247af25a1a060325cefcd914e24a2757b426",
+      "hash": "5bcb1d6cdbebe8720c8270ff62b9480c3b6b07404e414cc0022d3d84516a47eb",
       "mode": "0644"
     },
     {
@@ -3253,7 +3253,7 @@
     },
     {
       "path": "project/delivery/locales/en/manifest.json",
-      "hash": "ed65b25baee7adbdc670cdb4c45c393147bf709d7a96e03ff4bcbe1dfe81555a",
+      "hash": "530ec4dfd7e36e682a8f10f203358d8eef678d209d7c27176ae16720f6cec471",
       "mode": "0644"
     },
     {
@@ -3503,7 +3503,7 @@
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/3.5-implementation.md",
-      "hash": "ab31114561aef99d09a85a9b57475f84eb4765b197474be3393e121954c38222",
+      "hash": "d82f3d8b5f1733417f6a35d31dbc9c310ab25c6aa773a573049f8bc8e58b85b7",
       "mode": "0644"
     },
     {
@@ -3528,7 +3528,7 @@
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/integration.md",
-      "hash": "57faa88894b7a53bbdb6b839bf9700e1086af3d11a83acec637664955ee72db9",
+      "hash": "b1c860f087fe05adb4cf1a8cd88c267c9b15731e504d58a039c3c79643646e71",
       "mode": "0644"
     },
     {
@@ -3663,7 +3663,7 @@
     },
     {
       "path": "project/delivery/locales/en/templates/project-adoption.md",
-      "hash": "b7310a8938788f5943bdfc932e0a720b6851202e239d5c791f29eaaeb634541f",
+      "hash": "1187fc0d6e58e532b12a30a4c313aa59f7adc36f3b86329d26b72c76f12a52e7",
       "mode": "0644"
     },
     {
@@ -3673,7 +3673,7 @@
     },
     {
       "path": "project/delivery/locales/en/templates/task-short.md",
-      "hash": "f0aa90afae6814b0aa21b55677f220e549454573e9cd96718522af5ac8e64775",
+      "hash": "72014fb90691d25512e1e18c2cb439ba6f115f6cd7ae0a928ae21231c4c0d6a2",
       "mode": "0644"
     },
     {
@@ -3938,12 +3938,12 @@
     },
     {
       "path": "project/evidence/README.md",
-      "hash": "0b2a0384504f3c6b82e187ff6cf440e237ed6c6454570973c1f102641302a09b",
+      "hash": "a60488811de22e579b8405bfe913521001369b630b0fb29b560112e8412b25a5",
       "mode": "0644"
     },
     {
       "path": "project/evidence/catalog.json",
-      "hash": "4d3d0e9b01ad4847278c4ab6ab65e6c8c61bb3f7595d7a9efa32d74fad577a9f",
+      "hash": "cbf12a7a0eae8ab4c4a5035e4e4bcb83d49e101c89a754b3fd78e9a9b129d34d",
       "mode": "0644"
     },
     {
@@ -4057,6 +4057,11 @@
       "mode": "0644"
     },
     {
+      "path": "project/evidence/manifests/a9081822b1e730579d5a295bc3ab779f8413166ebfcbd87f3c03d1ffa60aab85.json",
+      "hash": "a9081822b1e730579d5a295bc3ab779f8413166ebfcbd87f3c03d1ffa60aab85",
+      "mode": "0644"
+    },
+    {
       "path": "project/evidence/manifests/a91004ea80fb1f580f6fad057ced3a84e022dbc33727562a20bce460e8d43cc9.json",
       "hash": "a91004ea80fb1f580f6fad057ced3a84e022dbc33727562a20bce460e8d43cc9",
       "mode": "0644"
@@ -4069,6 +4074,11 @@
     {
       "path": "project/evidence/manifests/af1acc6ea7301a4b336c276f2063e58993d88c0876164689709997abd0c8a0a6.json",
       "hash": "af1acc6ea7301a4b336c276f2063e58993d88c0876164689709997abd0c8a0a6",
+      "mode": "0644"
+    },
+    {
+      "path": "project/evidence/manifests/d5beb135bb2acab187dc50f43011ed85049609c71be2f0817f2442eb136be109.json",
+      "hash": "d5beb135bb2acab187dc50f43011ed85049609c71be2f0817f2442eb136be109",
       "mode": "0644"
     },
     {
@@ -4097,8 +4107,8 @@
       "mode": "0644"
     },
     {
-      "path": "project/evidence/objects/83570b1689c6c6885bf126e404d658643575d33fd97d3d859c3979492535982f.json.gz",
-      "hash": "83570b1689c6c6885bf126e404d658643575d33fd97d3d859c3979492535982f",
+      "path": "project/evidence/objects/df74569ea9a80eddbe7920ecbf70028c606599e5e453c3961607a094b6729e41.json.gz",
+      "hash": "df74569ea9a80eddbe7920ecbf70028c606599e5e453c3961607a094b6729e41",
       "mode": "0644"
     },
     {
@@ -4213,17 +4223,17 @@
     },
     {
       "path": "project/src/delivery/checks.ts",
-      "hash": "d0ebe7f4e69d98b63177d209caeb4490ec78a53b9f3a0540ad5846cd1156274e",
+      "hash": "2ee709bf2bf6a1e5c9cfc5378f540335782234ca61753ecd018397a2c23f73e1",
       "mode": "0644"
     },
     {
       "path": "project/src/delivery/commands.ts",
-      "hash": "0bfaf95436f6a3d3f2fa1dcc9a5fff58c57dc24dd01ee162506d19fd632b4356",
+      "hash": "bd95285a2218e68457c1aad013825105af59fd5575f1b77b12dca54e154bda78",
       "mode": "0644"
     },
     {
       "path": "project/src/delivery/contracts.ts",
-      "hash": "e4d629ad927e427204ef224de37baf1df97cedcfdc234251566b684a13b9e966",
+      "hash": "eecfd7525a501a9ac3d3dd46521c657ad5a5f235d5748513b0b6300ffce04470",
       "mode": "0644"
     },
     {
@@ -4323,7 +4333,7 @@
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/3.5-\u5b9e\u73b0\u4e0e\u81ea\u68c0.md",
-      "hash": "48feca9002a638d5de710998b9157fad2161cdd28e6013d95560c2ee469626c7",
+      "hash": "bcd7cadd60f46853a1237cfec3f1c68f05c3ccc35e3c9b89c4fb4b04eb876b3f",
       "mode": "0644"
     },
     {
@@ -4343,7 +4353,7 @@
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/\u5408\u5165.md",
-      "hash": "26e654be4e2c65285847dc56d6bdfbcb0c1affe7432be57e099ffdcf1d20a0bf",
+      "hash": "15f46094b37797b4b1a50aec7c8908212cc7d36ed38bd08161b7254f33bba262",
       "mode": "0644"
     },
     {
@@ -4513,7 +4523,7 @@
     },
     {
       "path": "project/templates/\u7b80\u4efb\u52a1\u5355.md",
-      "hash": "a27dc4c7535c7d92054c8e771e4c26e04e3a7dcbb342ed07994e0802d9564710",
+      "hash": "80924aa4745bd48744de2c2644d5c05636100130dc6566e85a67cb60a3b6af37",
       "mode": "0644"
     },
     {
@@ -4523,7 +4533,7 @@
     },
     {
       "path": "project/templates/\u9879\u76ee\u63a5\u5165.md",
-      "hash": "8197c77f465c8e05f16d625f8c3e2f5385532a8fc41fcbf6537344483aabaa90",
+      "hash": "d2d7c81679c74326ed41ab4df6dc7c60d12a55098032ccccf02d60adf5e91604",
       "mode": "0644"
     },
     {
@@ -4558,12 +4568,12 @@
     },
     {
       "path": "project/tests/delivery/checks.test.ts",
-      "hash": "b68bf0fe62836ee1fb83eb83fd5541fa51aafc82adcc306afad26993d4ec8211",
+      "hash": "b8d400053462d643034ef94b79e8a96493f180df24c93e115ecea993ccdc29b8",
       "mode": "0644"
     },
     {
       "path": "project/tests/delivery/commands.test.ts",
-      "hash": "c9eb3593c7a9ad3791112fda408f38a1077482065214df2a82210da5f6d76218",
+      "hash": "60d53978e6bd7600b8fab989f6371fb136475d4f5afefd62d19671c6fb2eb845",
       "mode": "0644"
     },
     {
@@ -4663,12 +4673,12 @@
     },
     {
       "path": "project/verification/README.md",
-      "hash": "1f2bc53e42bd1209be76621fe9c039b68e0d60831c19ae4a737018035909a703",
+      "hash": "dd7a479a3ccd2819a9db11e1abeb97bb8d32133c48e3fd27e0c1b4b9254d5b3f",
       "mode": "0644"
     },
     {
       "path": "project/verification/cases.json",
-      "hash": "3fda54ae6174473f3dd00413153719219ea3a68eb5c714ece2b0e611b28f06d0",
+      "hash": "f840be16d5a3abfdb59e9be18f659f735b22b9c2acc5284ac525f6c8eb2728a9",
       "mode": "0644"
     },
     {
@@ -4782,6 +4792,11 @@
       "mode": "0644"
     },
     {
+      "path": "project/verification/models/Flow.NoRetiredCoverageMerge.cfg",
+      "hash": "d63895d867e4b78b4de83e5b430181ac6f2ad4f33462763d8df7ca43d0eb6188",
+      "mode": "0644"
+    },
+    {
       "path": "project/verification/models/Flow.NoReviewedStatePlan.cfg",
       "hash": "474bf5d70c9f6f9b3f760ee82ccf47dea1ec74901da9d7f0f3581ad3a7c9a852",
       "mode": "0644"
@@ -4813,7 +4828,7 @@
     },
     {
       "path": "project/verification/models/Flow.cfg",
-      "hash": "b9f4041b8940bb803130c3ed897353719187028fadb132ed79a9684bb26dd81c",
+      "hash": "22cd031fdbf1b5fb2cc417feca11bb27adefb307cc61f021b84a6085b82c90c7",
       "mode": "0644"
     },
     {
@@ -4849,6 +4864,11 @@
     {
       "path": "project/verification/models/Flow.highHandoffTokens.cfg",
       "hash": "e8f85539e86e127794787340a935b91716c471171e13e81f50125009ead17451",
+      "mode": "0644"
+    },
+    {
+      "path": "project/verification/models/Flow.ignoreBehaviorEvidence.cfg",
+      "hash": "81aba17a9b8144b00008cfb547a47bd674c88ebacf7723118e1806711250c89b",
       "mode": "0644"
     },
     {
@@ -5008,7 +5028,7 @@
     },
     {
       "path": "project/verification/models/Flow.tla",
-      "hash": "fee8bf5873e4112b753ed1b0c0f1248702a778b75ad238c6afdde7db4825974b",
+      "hash": "00bef2033bef53babcc50538a05945847f55cfa941c759bf1366e5b682be1890",
       "mode": "0644"
     },
     {
@@ -5068,7 +5088,7 @@
     },
     {
       "path": "project/verification/models/Flow.view.mjs",
-      "hash": "74cd9a4b61e3b8cdbe4f4614dcf904d1eec8e427455c1e5fb8469ec187270a80",
+      "hash": "cb81412b51851979db9213cfd00e86a737b7c8aba86ccb604e80b409ecac5494",
       "mode": "0644"
     },
     {
@@ -5523,7 +5543,7 @@
     },
     {
       "path": "project/verification/models/diagnostic.mjs",
-      "hash": "304611560c4a89a8e14d7e20cf1ddbc42c9c7c888302390323c15a365d6f3f67",
+      "hash": "554fecfd4772d7cd12acb949dc3d8b61a173d961b80194cf9550171c0f3436b9",
       "mode": "0644"
     },
     {
@@ -5544,6 +5564,11 @@
     {
       "path": "project/verification/models/flow-NoProvisional.diagnostic.view.mjs",
       "hash": "205987442855eee187e4f25f6a8239105d1f670c7e171b40c2fd97415a896c29",
+      "mode": "0644"
+    },
+    {
+      "path": "project/verification/models/flow-NoRetiredCoverageMerge.view.mjs",
+      "hash": "19fc25587382690a6f596c953177b29ed8c1296b7595d0c767ce94dc2251fd56",
       "mode": "0644"
     },
     {
@@ -6093,7 +6118,7 @@
     },
     {
       "path": "project/verification/properties.json",
-      "hash": "acf470da047efa4e9be2173a737bf551d2500f12eef3ec39d73a26f8271ada31",
+      "hash": "dd910f8024ecd9aba78de2f5ec4e968cbcc667e7bc09d6eeb30d7da2f542d994",
       "mode": "0644"
     },
     {
@@ -7248,7 +7273,7 @@
     },
     {
       "path": "project/verification/templates/report.md",
-      "hash": "2315ab256c5c911730a509b70a8259b0b0fd1d7d4682d7f5fbf3f5af551fe36f",
+      "hash": "8a560e6e4ec01b276bc803f32b945b58f7e6196967d20399882d4c0166f2b59d",
       "mode": "0644"
     },
     {
@@ -7263,12 +7288,12 @@
     },
     {
       "path": "project/verification/\u53cd\u4f8b\u7d22\u5f15.md",
-      "hash": "668cb36a6e7e540662c52f5ad568e6c0ab460689aa53ccd6415d88a83620dcb9",
+      "hash": "a5501807d59b2370224b865c0ef7cee119b13c96294a559f3aacdbeacdc8ac2a",
       "mode": "0644"
     },
     {
       "path": "project/verification/\u6027\u8d28\u4e0e\u7ae0\u8282.md",
-      "hash": "7bbfdbbb4d77946af043b9c290958c926f4f89a8d5abcaeb4634e3057bed9581",
+      "hash": "ee0c06322dd8495fdc3d6f7cc41b26857a95da9f8e7af34f7a344d7d39ccb701",
       "mode": "0644"
     },
     {
@@ -7278,17 +7303,17 @@
     },
     {
       "path": "project/verification/\u6c47\u603b.json",
-      "hash": "662f395e99ae8b8a4eeac02be142dd421ca2acfe216417d5349ea143b62b1099",
+      "hash": "ad61867b7ee19dc6bbf75cd4035e7567b64f845f44260b66c8b9c3fbabcc0ffa",
       "mode": "0644"
     },
     {
       "path": "project/verification/\u72b6\u6001\u56fe.md",
-      "hash": "398509e5e9d65b1901a0b33cc3c4aed582151bad74ab964ceeda415d7db99e7f",
+      "hash": "5beef0633993eb40515356696a62adf0ac0ca766498134c1aecfc0b070e18ab4",
       "mode": "0644"
     },
     {
       "path": "project/verification/\u9a8c\u8bc1\u62a5\u544a.md",
-      "hash": "ed7f8fa5f792c034c4b3e54b60ec80a0a0a2d2cc56bbd2e1c9e38eb90ee35901",
+      "hash": "113fb74a541969231e4a21d4b7eaf2949c719c29b7764b6b85c216c2a69e4f97",
       "mode": "0644"
     }
   ],

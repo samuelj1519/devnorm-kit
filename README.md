@@ -6,7 +6,7 @@
 
 DevNorm gives coding agents a workflow for deciding when a change needs design, review, or further testing. It also includes standalone skills for debugging, design, review, and verification.
 
-**Package version in this checkout: `2.3.0`.** After installation, open `INSTALL.md` in the installed skill directory to see its version.
+**Package version in this checkout: `2.4.0`.** After installation, open `INSTALL.md` in the installed skill directory to see its version.
 
 ## Install
 
