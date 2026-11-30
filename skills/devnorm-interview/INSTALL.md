@@ -1,10 +1,10 @@
-# Install DevNorm 2.4.0
+# Install DevNorm 2.4.1
 
 This package provides the `devnorm` workflow skill and independently invocable helpers with the development standard, task-specific methods, runtime resources, and licenses. Ordinary method reading needs the agent's existing tools, not the source repository's Bun build environment.
 
 ## Verify the package
 
-Candidate: `60eb05b8040223553910b3f9d20d8e0b1685f2a520595211ff71069884bb8e20`. Check `artifact.json` and every entry in `SHA256SUMS` before loading. The skill's `provenance.json` and `THIRD_PARTY_NOTICES.md` identify original commits, adaptations, and licenses.
+Candidate: `cb4dc796f98aef8caaff4bd3a39d202b8370b25e14931a4ebbf9ffcfb5fe6932`. Check `artifact.json` and every entry in `SHA256SUMS` before loading. The skill's `provenance.json` and `THIRD_PARTY_NOTICES.md` identify original commits, adaptations, and licenses.
 
 | Location | Generated release | Delivery repository |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ claude plugin install devnorm@devnorm --scope user
 claude plugin list --json
 ```
 
-For the published Kit, add `samuelj1519/devnorm-kit#v2.4.0` as the marketplace source. Use the intended `CLAUDE_CONFIG_DIR` and choose the marketplace registration and plugin installation scopes separately. Check the ID, version and enablement with `claude plugin list`. A new session must discover `/devnorm:devnorm`. Choose either the native plugin or the standalone `.claude/skills/devnorm/` installation. [Claude plugin installation](https://code.claude.com/docs/en/plugins/install)
+For the published Kit, add `samuelj1519/devnorm-kit#v2.4.1` as the marketplace source. Use the intended `CLAUDE_CONFIG_DIR` and choose the marketplace registration and plugin installation scopes separately. Check the ID, version and enablement with `claude plugin list`. A new session must discover `/devnorm:devnorm`. Choose either the native plugin or the standalone `.claude/skills/devnorm/` installation. [Claude plugin installation](https://code.claude.com/docs/en/plugins/install)
 
 To replace `devnorm@devnorm-local`, add the new marketplace and disable the old plugin in its existing scope. Install `devnorm@devnorm` in that scope and verify the new version and skills before uninstalling the old ID with `--keep-data`. Remove the old marketplace after checking that it has no remaining installations. If the new installation fails, check which ID is enabled and restore the old plugin when the new one is inactive.
 

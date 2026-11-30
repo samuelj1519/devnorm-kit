@@ -74,6 +74,8 @@ Authors must not make checks pass by changing assertions, skipping tests, disabl
 
 ### 1.3.3 Root causes and related defects
 
+Before reproducing a defect, identify what the user needs to finish, through which entry point, and how to observe completion. If the failure affects their next action, include that action in acceptance. Trace how the error causes the user's task to fail and check which other entries rely on the same guarantee. Fix it within the existing responsibility when that is sufficient.
+
 Before judging causes, performance, or cost, first measure on real objects, record the numbers and the measurement method, and only then conclude or change anything; reproduce the defect, find the first incorrect operation, and check related paths. Explain why an added null check, retry, or default fixes the cause. Keep protection for legitimate failure states.
 
 Include recurring defects in periodic review and automate their detection where possible.

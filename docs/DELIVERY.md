@@ -1,5 +1,13 @@
 # Delivery evidence
 
+## Public delivery 2.4.1
+
+When a failure leaves state behind, reproduce the next action the user needs to complete. Trace the result to the code responsible for recovery or for deciding which requests may proceed. When several entry points make the same decision, check whether the existing owner can enforce the rule for all of them. A local repair is sufficient when it protects the affected behavior.
+
+Source acceptance commit `597b21bbdce5103d70d18cadfee63d7c96ee4d34`. Frozen candidate `cb4dc796f98aef8caaff4bd3a39d202b8370b25e14931a4ebbf9ffcfb5fe6932`. Acceptance record `6919f8a449d8e56797a6f3c4267399620d6265616f68abd21a8441c1f9046f3a`. Release artifact `b256fdd0283a2ce160477b7bcb8cf1471f15525ac5391c87f631b41996973fa3`. The export updated 72 generated paths, including the registry. All 9 skill entries matched the frozen declaration. The exporter preserved the repository-owned documentation.
+
+Independent review excluded an earlier workspace candidate that contained untracked logs. The first check of the clean candidate timed out during tests. The three timed-out cases passed on focused replay. The controlled rerun passed all 6 checks, including 309 tests, and the candidate passed independent review. Two tests also timed out on the first source integration run. Both passed on replay, followed by a successful full run on the same source tree. In an isolated preview trial, an agent reproduced a failed follow-up export despite a successful status query and traced it to the decision that blocked all pending exports. A second trial corrected a help typo and verified the public CLI. These trials exercised the instructions in synthetic projects.
+
 ## Public delivery 2.4.0
 
 Choose tests by the observable failure of affected behavior. Reuse existing proof when it catches that failure. Check coverage for missed paths and investigate the whole decline. A project may explicitly adopt a trusted rule for approved behavior retirement. Existing thresholds remain binding until the project changes its policy. Changes to unrelated coverage cannot offset lost protection.
