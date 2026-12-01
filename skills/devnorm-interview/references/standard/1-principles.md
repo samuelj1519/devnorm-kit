@@ -105,7 +105,7 @@ Reviewers focus on design and correctness. Tools handle style. Repair false posi
 
 Configure these commands or verified equivalents when adopting the standard, and prove they work. Before writes, check scope, protected files, and forbidden directories. Run commit hooks normally. Push only with authorization.
 
-Routine checks for small changes may cover only the affected areas. The table still applies before merge. Use [task classification](3-workflow/3.1-task-classification.md) to determine which tasks are simple. For rework and evidence reuse, follow [independent review](3-workflow/3.6-independent-review.md) and [records and evidence](3-workflow/evidence-retention.md).
+Routine checks for small changes may cover only the affected areas. The table still applies before merge. Keep the project's registered quick checks and pre-merge full checks separate. Do not bundle pre-merge full checks, including whole-repository coverage comparison, into write-time or commit-time quick checks. Run full checks under [integration](3-workflow/integration.md). Use [task classification](3-workflow/3.1-task-classification.md) to determine which tasks are simple. For rework and evidence reuse, follow [independent review](3-workflow/3.6-independent-review.md) and [records and evidence](3-workflow/evidence-retention.md).
 
 ### 1.5.1 Selecting checks
 

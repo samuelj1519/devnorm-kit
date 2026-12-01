@@ -1,5 +1,13 @@
 # Delivery evidence
 
+## Public delivery 2.5.0
+
+Bound formal-task goals to the current task record, read blanket authorization only within that record's acceptance and stop conditions, and do not start the next formal task automatically. After a distorted or interrupted session, check the current state before continuing in a new session. Tighten when a trusted-full check may be started again, keep registered quick checks separate from pre-merge full checks, and require a comparable measurement basis when coverage scope changes.
+
+Source acceptance commit `c1d97c930aa3d291d068a809813efd1953eb3d71`. Frozen candidate `684aa762fccb7ce6c3cdcb2b407dbd76c903dd36df77e4dba0c6c74d0812f458`. Acceptance record `58e381d39713857b9e55fab02866d8bf9116e8c6ca6b52da6efcbf6d7ed21867`. Release artifact `5d212c3463fcb87278e6d9c2f34203849d7423621d989f372ad440684000654a`. The export updated 90 generated paths, including the registry. All 9 skill entries matched the frozen declaration. The exporter preserved the repository-owned documentation.
+
+The source candidate passed all 6 required checks, including 339 project tests. Twenty-four model cases and the required agent witnesses passed. An independent cursor-agent source review and an independent glm-5.4 candidate review both reported pass with no blockers. Source integration coverage comparison passed on the exact staged acceptance tree. `make check` passed all 18 Kit tests on the exact tree. Package verification reported version 2.5.0 and release artifact `5d212c3463fcb87278e6d9c2f34203849d7423621d989f372ad440684000654a` for all 9 skill entries.
+
 ## Public delivery 2.4.1
 
 When a failure leaves state behind, reproduce the next action the user needs to complete. Trace the result to the code responsible for recovery or for deciding which requests may proceed. When several entry points make the same decision, check whether the existing owner can enforce the rule for all of them. A local repair is sufficient when it protects the affected behavior.
