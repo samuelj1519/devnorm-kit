@@ -1,5 +1,15 @@
 # Delivery evidence
 
+## Public delivery 2.8.0
+
+The main skill gives simple tasks direct check and closeout steps. Each auxiliary skill ships the documents, commands, runtime resources and license notices needed for its work. Verified accepted packages can be reused for build and export. Source maintenance adds an integration preflight and a read-only release handoff draft.
+
+Source acceptance commit `3a8bbbe72a805445594ecca4393a7c138ea200ed`. Frozen candidate `5c1219da7c17a4259dce51cb77c6394adc1b4017c334d42d97e898d025e6203d`. Acceptance record `71ec4c4185da903abcd2ed510a9d4c23e9460f88a7194bc2c6153661c22faf4e`. Release artifact `69dd536f8dbc4acfeb4941dade2a2c14d953ae2c7951c2186ac7ea492d6d9f9a`. The export removed 984 generated paths, added 0 and updated 42 registered paths. It preserved the Kit-owned documents for this release update. Each skill layout went from 1,794 to 810 files. All 9 skill entries matched the frozen declaration.
+
+All 6 final public candidate checks passed with 346 tests. The first coverage comparison caught a lower aggregate ratio without losing any previously covered lines. A new standalone runtime regression test covered the gap. All eight condition proofs were reused at identical scope from the first accepted public 2.8.0 candidate, where 22 TLC cases and four isolated native Agent scenarios passed. The formal review scenario held approval until the required check succeeded. Independent source review, coverage comparison and the locked dependency audit passed. An isolated local Claude Code profile installed `devnorm@devnorm` version `2.8.0`, and the main skill bytes matched the generated package.
+
+A same-model Codex comparison used 29 attempts and produced 7 complete pairs. Median total input tokens fell by 19.8% in four local edits, 16.9% in one risk routing pair and 8.6% in two independent review pairs. Review elapsed time rose in those pairs. Setup failures and timeouts were counted, and cached input differed. These observations apply to the tested fixtures. The comparison used a private preview with the same skill instructions and runtime files as the release, apart from installation and provenance metadata.
+
 ## Public delivery 2.7.0
 
 Use scoped trials to compare costly design choices, manage review and verification backlogs, exercise changed boundaries early, and verify the exact candidate through an actual usage scenario. Record adoption outcomes and compare elapsed time, waiting, rework, and related defects from existing task records. Projects approve trial scope under section 4.4. Existing review and acceptance requirements apply.

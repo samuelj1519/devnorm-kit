@@ -58,8 +58,8 @@
         "source": "delivery/entry/SKILL.md",
         "translated": "delivery/locales/en/entry/SKILL.md",
         "output": "SKILL.md",
-        "sourceHash": "f2365e48fe1d3b9a2c8350ad915f0fe6b7f996983ea2702edecf7959b7d5f48d",
-        "translatedHash": "2ce130a179da34268fca2ffde8257a288a229c88587a0cbd7421f71cbc59da44"
+        "sourceHash": "2faec135984feae4e428807f6e1b688f59b0303db8987a9217630434040b2a90",
+        "translatedHash": "0784b651041928dbf66d1e8ed333bf26f396fd31b1e79a5c98a1214db8270c1b"
       },
       {
         "source": "delivery/methods/actual-verification/METHOD.md",
@@ -338,8 +338,8 @@
         "source": "delivery/skills.json",
         "translated": "delivery/locales/en/skills.json",
         "output": "references/skill-entries.json",
-        "sourceHash": "ac0b45dffc264ad3e98d93a4fd49f7a79f1ec55dadba0cd874b2318beb6a3284",
-        "translatedHash": "afaa70caecfe3ccfe1e7bc7f8cbc65cf81d934140ebeb310651923cf93c9b4cc"
+        "sourceHash": "f305eb4ab4dbca40235bdad47be17335895e8141757167e47d55e7a778fa8fd9",
+        "translatedHash": "7d4d291a7523873f8f5dfbfdc7579e24451baab289e5920f9be8599dccee7b30"
       },
       {
         "source": "standard/1-\u5f00\u53d1\u539f\u5219.md",
@@ -513,8 +513,8 @@
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.1-\u4efb\u52a1\u5206\u7ea7.md",
         "translated": "delivery/locales/en/standard/3-workflow/3.1-task-classification.md",
         "output": "references/standard/3-workflow/3.1-task-classification.md",
-        "sourceHash": "e5050d9f9338b60df47f51de5c23379d6ffb824c4c1c64c10f8112e427fe012e",
-        "translatedHash": "cdfbe38868be90eb818d2fb136047da5372950f499a89d44638d066fff8f607e"
+        "sourceHash": "35b689cbb2d436b01b39e1f3f0968db2d9d457eced0e1c548a685aa05202c80b",
+        "translatedHash": "0292bafef206a0546b4c154dc3d0e58406cb98acccedd21c4caba30bf1514418"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.2-\u9700\u6c42\u4e0e\u65b9\u6848.md",
@@ -658,7 +658,7 @@
       }
     ]
   },
-  "candidateHash": "52f2aafdf85443fcc2fd8f91a87b373c414296ee72bdd01a90d9ec17213af169",
+  "candidateHash": "5c1219da7c17a4259dce51cb77c6394adc1b4017c334d42d97e898d025e6203d",
   "purpose": "public",
   "sources": [
     {
@@ -3109,12 +3109,12 @@
     },
     {
       "path": "project/.devnorm-test-baseline.json",
-      "hash": "0b736bf2d2dac9e270f096d978cb58ac0bb4ac70c52d9a2d0ed00708ada793eb",
+      "hash": "d992dacb5a663ffc7f9d4d099a7e2fb90e3bc3e7d7de69616dba3df32f8c17d7",
       "mode": "0644"
     },
     {
       "path": "project/.devnorm-toolchain.json",
-      "hash": "e2a5abb0dc36baf00b61f6485f433c7db73e83f7e324e1c0523b15e679ab8ca3",
+      "hash": "3acf131b866a8e00a198f08818e1e8e1ff30ca274abaa21acf1c33b61ea94fd0",
       "mode": "0644"
     },
     {
@@ -3134,7 +3134,7 @@
     },
     {
       "path": "project/README.md",
-      "hash": "7d99546f989accafa671197f8446fc251118bb8d5a26cebc9d6ec73c64f5a5d8",
+      "hash": "6f478922f8ba4f9a46cd421aebf35b21d28bb8c40725becb9fee4bed138428da",
       "mode": "0644"
     },
     {
@@ -3199,12 +3199,12 @@
     },
     {
       "path": "project/delivery/conditions.json",
-      "hash": "da7ff41f4df4ffa11c87fc15b2696f8f27d896b10de6f81037509c42864cf602",
+      "hash": "06135fdea9c09d9fab9b1a88436208d1b4ccb07ffeb2b5a91c78a0b6143e2e48",
       "mode": "0644"
     },
     {
       "path": "project/delivery/entry/SKILL.md",
-      "hash": "f2365e48fe1d3b9a2c8350ad915f0fe6b7f996983ea2702edecf7959b7d5f48d",
+      "hash": "2faec135984feae4e428807f6e1b688f59b0303db8987a9217630434040b2a90",
       "mode": "0644"
     },
     {
@@ -3299,12 +3299,12 @@
     },
     {
       "path": "project/delivery/locales/en/entry/SKILL.md",
-      "hash": "2ce130a179da34268fca2ffde8257a288a229c88587a0cbd7421f71cbc59da44",
+      "hash": "0784b651041928dbf66d1e8ed333bf26f396fd31b1e79a5c98a1214db8270c1b",
       "mode": "0644"
     },
     {
       "path": "project/delivery/locales/en/manifest.json",
-      "hash": "35755e4f351cd5c5beb2a060d246eafa483688f61819da616d2805641a34bb6f",
+      "hash": "8ddbf6318a595c126b5b3e89d4a08ffc96bfa3437f4e411d44b44255d2d9df7f",
       "mode": "0644"
     },
     {
@@ -3509,7 +3509,7 @@
     },
     {
       "path": "project/delivery/locales/en/skills.json",
-      "hash": "afaa70caecfe3ccfe1e7bc7f8cbc65cf81d934140ebeb310651923cf93c9b4cc",
+      "hash": "7d4d291a7523873f8f5dfbfdc7579e24451baab289e5920f9be8599dccee7b30",
       "mode": "0644"
     },
     {
@@ -3534,7 +3534,7 @@
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/3.1-task-classification.md",
-      "hash": "cdfbe38868be90eb818d2fb136047da5372950f499a89d44638d066fff8f607e",
+      "hash": "0292bafef206a0546b4c154dc3d0e58406cb98acccedd21c4caba30bf1514418",
       "mode": "0644"
     },
     {
@@ -3734,7 +3734,7 @@
     },
     {
       "path": "project/delivery/maintenance.md",
-      "hash": "9c2162062c92f5497212e5b10d548ca5766021fec8831f4cb0e624249ffb2100",
+      "hash": "add4faf66fcec932226528b18f7a818296d7ef4bccc754c14c702024399804af",
       "mode": "0644"
     },
     {
@@ -3969,7 +3969,7 @@
     },
     {
       "path": "project/delivery/skills.json",
-      "hash": "ac0b45dffc264ad3e98d93a4fd49f7a79f1ec55dadba0cd874b2318beb6a3284",
+      "hash": "f305eb4ab4dbca40235bdad47be17335895e8141757167e47d55e7a778fa8fd9",
       "mode": "0644"
     },
     {
@@ -3984,7 +3984,7 @@
     },
     {
       "path": "project/design/\u6280\u80fd\u4ea4\u4ed8/4-\u67b6\u6784\u8bbe\u8ba1.md",
-      "hash": "5bc956b7bfab88499f99492f3deec403937fda1f57e8206789600be868d19a3e",
+      "hash": "2c35485de2a3fe064b0ceb0754221edc861ea3828b69e7762a1ce42fc1ae3c11",
       "mode": "0644"
     },
     {
@@ -3999,7 +3999,7 @@
     },
     {
       "path": "project/evidence/catalog.json",
-      "hash": "97d5391e4b8971ebf39a0319347caadf5ea5184372be18de36a267f5de3aa7cc",
+      "hash": "d2bb8902f6781d7af1fdafbccaebf1632336f7c9e8fb1d82b77d556cd320cb67",
       "mode": "0644"
     },
     {
@@ -4113,6 +4113,11 @@
       "mode": "0644"
     },
     {
+      "path": "project/evidence/manifests/904abbb0f451c56e1902c429af6542b282ba8502bfaf3e1d9baefa954a3fbde6.json",
+      "hash": "904abbb0f451c56e1902c429af6542b282ba8502bfaf3e1d9baefa954a3fbde6",
+      "mode": "0644"
+    },
+    {
       "path": "project/evidence/manifests/a1c581df77d506532c34a75d8ed245e48ca099f4d3a0783f09b8cd66dbd607b1.json",
       "hash": "a1c581df77d506532c34a75d8ed245e48ca099f4d3a0783f09b8cd66dbd607b1",
       "mode": "0644"
@@ -4140,6 +4145,11 @@
     {
       "path": "project/evidence/manifests/af1acc6ea7301a4b336c276f2063e58993d88c0876164689709997abd0c8a0a6.json",
       "hash": "af1acc6ea7301a4b336c276f2063e58993d88c0876164689709997abd0c8a0a6",
+      "mode": "0644"
+    },
+    {
+      "path": "project/evidence/manifests/c616c12ff2b45abdcf860f19edfa6e19c6dbc5a78208e2381e5281505ef3026d.json",
+      "hash": "c616c12ff2b45abdcf860f19edfa6e19c6dbc5a78208e2381e5281505ef3026d",
       "mode": "0644"
     },
     {
@@ -4219,7 +4229,7 @@
     },
     {
       "path": "project/scripts/delivery/release-git.ts",
-      "hash": "c971896bcbb6859c775856510eb8f49a66f28da5fc37546891f55db6132e10fe",
+      "hash": "de0007df9a7edefd8d5259d3009158e0c62fcbf22c077097a06f6f7533147d9f",
       "mode": "0644"
     },
     {
@@ -4239,7 +4249,7 @@
     },
     {
       "path": "project/scripts/verification/integration.ts",
-      "hash": "bd5477311340007d6c7d56144f00f92ead9e5a6e6e3663ff664f825c8c4c8557",
+      "hash": "7b81707ce3dfd61fe107cf181b640ca74c202e128298cae59c710d5669e4c553",
       "mode": "0644"
     },
     {
@@ -4304,7 +4314,7 @@
     },
     {
       "path": "project/src/delivery/artifacts.ts",
-      "hash": "7e43c02526e3f53b245b2e880d40769bbcea4e317967100cc393f02429445b90",
+      "hash": "670123e208bc7eae17ecf4192f236b75dd0daceaf05182204980c0d573e3421d",
       "mode": "0644"
     },
     {
@@ -4314,17 +4324,17 @@
     },
     {
       "path": "project/src/delivery/checks.ts",
-      "hash": "2ee709bf2bf6a1e5c9cfc5378f540335782234ca61753ecd018397a2c23f73e1",
+      "hash": "6ec336c1e81d2b7a1e1f84e8d2a5495391926af049246593e1df85b91475d91c",
       "mode": "0644"
     },
     {
       "path": "project/src/delivery/commands.ts",
-      "hash": "67f299964764ad3f470f535dce67001081a6729c784d6aa0f2dc91fc6d7dd2fc",
+      "hash": "e47f14bb139a6050c2b72bb17f2e623d672c067dea1cefb587fe4fa8e241e49c",
       "mode": "0644"
     },
     {
       "path": "project/src/delivery/contracts.ts",
-      "hash": "1b4e275eb5bbb2192c0beb7354f489bf89195e206dfe254fd3fa496bc6701b40",
+      "hash": "f3631c1090345eb5cb99b594b8c3e2dc490564d6b1ad15910227c1ab878927f5",
       "mode": "0644"
     },
     {
@@ -4339,7 +4349,7 @@
     },
     {
       "path": "project/src/delivery/localization.ts",
-      "hash": "f8decf1c94b03922cdd6d86769f4e9ea1b0d2145d4685d2d34adbf95ee0cab99",
+      "hash": "d366d3b3438028378cd6a6c6d68fb84b04be18301421a39abb6f3bf18fde19ed",
       "mode": "0644"
     },
     {
@@ -4359,7 +4369,7 @@
     },
     {
       "path": "project/src/delivery/updates.ts",
-      "hash": "8f9cd471840b21105ed55a5efce941d38d3750938694845ef012f08869c1cc29",
+      "hash": "8f06ece2b5ba60355a21fbbf249c2c96236b8ef9885b57972f2886441dcf6752",
       "mode": "0644"
     },
     {
@@ -4409,7 +4419,7 @@
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/3.1-\u4efb\u52a1\u5206\u7ea7.md",
-      "hash": "e5050d9f9338b60df47f51de5c23379d6ffb824c4c1c64c10f8112e427fe012e",
+      "hash": "35b689cbb2d436b01b39e1f3f0968db2d9d457eced0e1c548a685aa05202c80b",
       "mode": "0644"
     },
     {
@@ -4639,7 +4649,7 @@
     },
     {
       "path": "project/tests/delivery/artifacts.test.ts",
-      "hash": "740e505c54dfe8bd3419c8b8bf2e70bfba6394ef13a09f85dd487d2e15616b99",
+      "hash": "cc6a2914510ce1691318201bd15de1daec5afbbfa4994bbda72509914e7b6885",
       "mode": "0644"
     },
     {
@@ -4669,7 +4679,7 @@
     },
     {
       "path": "project/tests/delivery/commands.test.ts",
-      "hash": "60d53978e6bd7600b8fab989f6371fb136475d4f5afefd62d19671c6fb2eb845",
+      "hash": "815622d986251fa96ccc4fa1a81d62a33033179586c813307263a10ff6633b96",
       "mode": "0644"
     },
     {
@@ -4709,7 +4719,7 @@
     },
     {
       "path": "project/tests/delivery/release-git.test.ts",
-      "hash": "166456dafca96dbe6107252a5f665ffeb40535c25a42f5d358bbada0c7169d04",
+      "hash": "1a1b7706c1841a1ee717311259c4cba1999556b9a1885b6bfb9e3aae8a6d344c",
       "mode": "0644"
     },
     {
@@ -4719,7 +4729,7 @@
     },
     {
       "path": "project/tests/delivery/skill-entries.test.ts",
-      "hash": "bd58b946e087cb4f36e755d6a80dac2b63a09ca97682e0539d3adb61748b5161",
+      "hash": "1fe385674d7abe80c90e65fd728af8a7df48f21777e1474c6a3d0e205c7fd5e9",
       "mode": "0644"
     },
     {
@@ -4779,7 +4789,7 @@
     },
     {
       "path": "project/verification/README.md",
-      "hash": "e959bc7dfd87507095132af8df3bd8f779fd82f0eae45663534e79178109257d",
+      "hash": "2a67a6acb67664bc61e701bd6b1624b424961ade62400f3b759d5f297f92ee39",
       "mode": "0644"
     },
     {
@@ -6369,7 +6379,7 @@
     },
     {
       "path": "project/verification/reviews/incremental-commits-20261118.md",
-      "hash": "2eaf8e8e91c2024d3f2feab78926339fb373a102cd80826f91214285b2989725",
+      "hash": "c386f94d95ed55f7f55f40e0b55470a3d6a636eff71892c8c411f38eedc24918",
       "mode": "0644"
     },
     {
