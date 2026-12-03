@@ -12,6 +12,12 @@ Use before reporting or acting on speed, throughput, latency, or resource measur
 4. Check throttling, error rates, tail latency, cold start, and the actual target environment. Explain unexpected numbers and inspect the measurement before changing the product.
 5. Report comparison method, sample size, distribution or interval, environment limits, and reproduction commands. Unexplained numbers cannot support a speedup claim. A local sample does not establish production behavior.
 
+### Agent task latency
+
+When diagnosing Agent task latency, first use existing logs to associate model requests, tools, and retries with each task. Use a monotonic clock to record any missing timestamps. Measure time from request to first user-visible output, the count and duration of model calls, time waiting on tools, the count and duration of retries, and the total time from task start to completion.
+
+Compare the same tasks, inputs, and acceptance conditions. Check task outcomes and acceptance quality for both versions, and report total time including retries. If the first output is the only measured improvement, limit the conclusion to the first output. If timing or quality evidence is missing, state the unverified scope.
+
 ## Completion and stopping
 
 Correctness matches, workloads are comparable, measurements repeat, and the limiting factor has evidence. Preserve failures. Discard conclusions from wrong baselines or incomplete work. Repair implementation or measurement, and record missing environment/budget.

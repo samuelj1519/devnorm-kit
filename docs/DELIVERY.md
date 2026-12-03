@@ -1,5 +1,13 @@
 # Delivery evidence
 
+## Public delivery 2.6.0
+
+Check hover interactions with a stable pointer target and replay important transitions with ordinary and reduced motion. Verify changed installation and upgrade examples in a clean environment and preserve published links that consumers depend on. Diagnose Agent latency using first visible output, model calls, tool waits, retries and total task time. Compare task outcomes under the same acceptance criteria. Updated upstream sources include the new TLA+ runtime, with the existing controlled entry.
+
+Source acceptance commit `49e39f0c436ba07d12df4fd0c40da72c79a59a52`. Frozen candidate `5787bafa2d5d6714f476b3df5d671211f72bc39cae9194cf3bb23d17b210ac5d`. Acceptance record `8a9ce8940f4d08492ef11d8046496c9e7311e956a67588251894b79096dddfb4`. Release artifact `ae626dfdb547477369c9ae8b16b9227eeb37a1bbe1c98df5fef6811bb379ce80`. Export changed 162 generated paths, including the registry, and preserved repository-owned documentation for its separate version update. Package verification matched all 9 skill entries.
+
+All 6 source candidate checks passed with 341 tests and 0 failures. Twenty-two model cases and four native Agent scenarios passed. The initial formal-review scenario did not establish that the pre-check verdict preceded execution. A recorded rerun confirmed the required order. Independent review, the exact source integration coverage comparison, and the locked dependency audit passed. The isolated Claude Code marketplace install confirmed `devnorm@devnorm` version `2.6.0` and the installed main skill bytes. The check used a temporary profile and the generated local marketplace.
+
 ## Public delivery 2.5.0
 
 Bound formal-task goals to the current task record, read blanket authorization only within that record's acceptance and stop conditions, and do not start the next formal task automatically. After a distorted or interrupted session, check the current state before continuing in a new session. Tighten when a trusted-full check may be started again, keep registered quick checks separate from pre-merge full checks, and require a comparable measurement basis when coverage scope changes.

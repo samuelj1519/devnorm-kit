@@ -86,8 +86,8 @@
         "source": "delivery/methods/benchmark/METHOD.md",
         "translated": "delivery/locales/en/methods/benchmark/METHOD.md",
         "output": "references/methods/benchmark/METHOD.md",
-        "sourceHash": "6de66f736e27884164fc61e9a5f53b22e8f9f97caa384d6a3124b8847041915f",
-        "translatedHash": "9245434d01dc2c4910dfa3c1467c0ad9c733f6d7aeec313881f0658ba2ed6777"
+        "sourceHash": "7bc90da0b9de0176c32d203b82896db0c3fcfa400b12305be977ca11668fbd82",
+        "translatedHash": "fb9660f3bf46b83048b8b1fb666c9dad6ae6ff05286e0059eb6d43e44be52f75"
       },
       {
         "source": "delivery/methods/code-review/METHOD.md",
@@ -198,8 +198,8 @@
         "source": "delivery/methods/interface-review/references/motion.md",
         "translated": "delivery/locales/en/methods/interface-review/references/motion.md",
         "output": "references/methods/interface-review/references/motion.md",
-        "sourceHash": "85914f9c27649aeac1fc3ebed64cdd53f00fa4e47c0ee89c72fd199a3bea29b3",
-        "translatedHash": "6f877bef1220dfe1b2336ccafd634b738a97a3f514700c24ff78f952bedcdd6c"
+        "sourceHash": "dee97203c983dd73ffb5f236c8235f92dcbc6df21a9b7fe06f6e63cbf1b53122",
+        "translatedHash": "0140a4a05ee9b56e2d5679aea69b26fe50b36dc1532357b6f8cfc78a8bdbc9cf"
       },
       {
         "source": "delivery/methods/interface-review/references/responsive.md",
@@ -562,8 +562,8 @@
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.8-\u96c6\u6210\u4e0e\u6536\u5c3e.md",
         "translated": "delivery/locales/en/standard/3-workflow/3.8-integration-and-completion.md",
         "output": "references/standard/3-workflow/3.8-integration-and-completion.md",
-        "sourceHash": "58a06519e36f5a43177abb2f864d2a649266a5c0ee1ee5298133095ecdc9dc49",
-        "translatedHash": "30e4c673127895344c8d8304226a45610501911c4d7e7b5d1824f8559e400b0c"
+        "sourceHash": "751bd2533ab0c68ae80b11bbc0b5df935f6c7761e89d81188dfc86c91e82ee75",
+        "translatedHash": "971e4c124f01b26f5a0db9d7a1efcb11b91a9ad40150ed3349bfb8d63db82098"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/\u5408\u5165.md",
@@ -658,13 +658,13 @@
       }
     ]
   },
-  "candidateHash": "684aa762fccb7ce6c3cdcb2b407dbd76c903dd36df77e4dba0c6c74d0812f458",
+  "candidateHash": "5787bafa2d5d6714f476b3df5d671211f72bc39cae9194cf3bb23d17b210ac5d",
   "purpose": "public",
   "sources": [
     {
       "sourceId": "anthropic",
       "repository": "https://github.com/anthropics/skills.git",
-      "commit": "2c5958ecac7cee2b583967a2c4981d0f4a75c579",
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "componentId": "frontend-design",
       "method": "references/methods/frontend-design/METHOD.md",
       "license": "Apache-2.0",
@@ -758,7 +758,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "statechart",
       "method": "references/methods/statechart/METHOD.md",
       "license": "MIT",
@@ -771,14 +771,14 @@
         {
           "original": "pstack/skills/statechart/SKILL.md",
           "output": "references/methods/statechart/METHOD.md",
-          "hash": "010b7b4532406739b1c3a426d1a45f02bb618a42561fc96b3976e064a7f8384d",
+          "hash": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
           "mode": "0644",
           "override": null
         },
         {
           "original": "pstack/skills/statechart/references/render.md",
           "output": "references/upstream/cursor-plugins/statechart/references/render.md",
-          "hash": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
+          "hash": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
           "mode": "0644",
           "override": "delivery/methods/statechart/references/render.md"
         },
@@ -792,7 +792,7 @@
         {
           "original": "pstack/skills/statechart/scripts/backends/mermaid.ts",
           "output": "references/upstream/cursor-plugins/statechart/scripts/backends/mermaid.ts",
-          "hash": "75704b2704a9399a39479ff704a580d5b9a1d0fede01fe771df28bf799b434b6",
+          "hash": "ce293d34ce3928d93329bd6d1a889d5722620008dae4339add79ef226c3f9b88",
           "mode": "0644",
           "override": null
         },
@@ -820,7 +820,7 @@
         {
           "original": "pstack/skills/statechart/scripts/frontends/dot.ts",
           "output": "references/upstream/cursor-plugins/statechart/scripts/frontends/dot.ts",
-          "hash": "4eef9ec848557dcd01ca8dbbec75b71c0653c1b73583108bafbb6f559f6d677b",
+          "hash": "cd2e681ff58c759ddeaa17c2f3d4af1f0c3e71273566be555187b5d0e7767dac",
           "mode": "0644",
           "override": null
         },
@@ -877,6 +877,27 @@
           "original": "pstack/skills/statechart/scripts/ir.ts",
           "output": "references/upstream/cursor-plugins/statechart/scripts/ir.ts",
           "hash": "5602beca4e4ac08421cfa07e4da989f0e75439f1d136cc923226909e771dc7ff",
+          "mode": "0644",
+          "override": null
+        },
+        {
+          "original": "pstack/skills/statechart/scripts/janitor.ts",
+          "output": "references/upstream/cursor-plugins/statechart/scripts/janitor.ts",
+          "hash": "defac41e4cbfca3044c5078c544a0667f857a610c500c5ec96cb3bfaeec7120b",
+          "mode": "0644",
+          "override": null
+        },
+        {
+          "original": "pstack/skills/statechart/scripts/kill.ts",
+          "output": "references/upstream/cursor-plugins/statechart/scripts/kill.ts",
+          "hash": "058df69d1184029e55d7e81b4fd37a6dc8557c9208979fb7032482d5ab0db448",
+          "mode": "0644",
+          "override": null
+        },
+        {
+          "original": "pstack/skills/statechart/scripts/lean/ir.ts",
+          "output": "references/upstream/cursor-plugins/statechart/scripts/lean/ir.ts",
+          "hash": "98cd1b1ee803e6ff91610e630dd371330571664ae2053c64cf932b6dd84a0503",
           "mode": "0644",
           "override": null
         },
@@ -953,7 +974,7 @@
         {
           "original": "pstack/skills/statechart/scripts/run.ts",
           "output": "references/upstream/cursor-plugins/statechart/scripts/run.ts",
-          "hash": "f330e0a3b0a9f8181c2e52252c4a47db3f0a64f79a7cca5490263e33a5f13c72",
+          "hash": "fb6ec4a1835a15e6e72df28bb932b8df5a4c04c5de6f9c270fd63ff5cd148dc7",
           "mode": "0644",
           "override": null
         },
@@ -967,7 +988,7 @@
         {
           "original": "pstack/skills/statechart/scripts/statechart.ts",
           "output": "references/upstream/cursor-plugins/statechart/scripts/statechart.ts",
-          "hash": "1c653f05d0cd0f3298455701f36e3d7d1f837f93e6e642f7c20afb5d613c2d12",
+          "hash": "52c00116bfb1a956882f00923c14c88c560a0fb6989953da746447cae25649a6",
           "mode": "0644",
           "override": null
         },
@@ -981,9 +1002,9 @@
         {
           "original": "pstack/skills/statechart/scripts/worker.ts",
           "output": "references/upstream/cursor-plugins/statechart/scripts/worker.ts",
-          "hash": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b",
+          "hash": "9a2ef071a41d68a93d67b4723558307d09bfbf9ff7c17591d5d797710a589f58",
           "mode": "0644",
-          "override": null
+          "override": "delivery/overrides/statechart/worker.ts"
         },
         {
           "original": "pstack/LICENSE",
@@ -997,7 +1018,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "benchmark",
       "method": "references/methods/benchmark/METHOD.md",
       "license": "MIT",
@@ -1006,7 +1027,7 @@
         {
           "original": "pstack/skills/benchmark-checklist/SKILL.md",
           "output": "references/methods/benchmark/METHOD.md",
-          "hash": "ba109e96c8f6c1c391baccf19e5d11e14370df7b3f2605e1572cd565a6c0fca0",
+          "hash": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6",
           "mode": "0644",
           "override": null
         },
@@ -1022,7 +1043,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "control-cli",
       "method": "references/methods/actual-verification/METHOD.md",
       "license": "MIT",
@@ -1047,7 +1068,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "control-ui",
       "method": "references/methods/actual-verification/METHOD.md",
       "license": "MIT",
@@ -1072,7 +1093,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "verify-this",
       "method": "references/methods/actual-verification/METHOD.md",
       "license": "MIT",
@@ -1097,7 +1118,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "change-impact",
       "method": "references/methods/code-review/METHOD.md",
       "license": "MIT",
@@ -1106,7 +1127,7 @@
         {
           "original": "pstack/skills/blast-radius/SKILL.md",
           "output": "references/methods/code-review/METHOD.md",
-          "hash": "2e10745b97f5862323dcda3b29ca60d56b5c3c98e37020085d26b48efbe0a436",
+          "hash": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f",
           "mode": "0644",
           "override": null
         },
@@ -1122,7 +1143,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "verification-authoring",
       "method": "references/methods/actual-verification/METHOD.md",
       "license": "MIT",
@@ -1147,7 +1168,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "verification-maintenance",
       "method": "references/methods/actual-verification/METHOD.md",
       "license": "MIT",
@@ -1172,7 +1193,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "formal-maintenance",
       "method": "references/methods/statechart/METHOD.md",
       "license": "MIT",
@@ -1197,7 +1218,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "context-recovery",
       "method": "references/methods/context-recovery/METHOD.md",
       "license": "MIT",
@@ -1206,7 +1227,7 @@
         {
           "original": "pstack/skills/recall/SKILL.md",
           "output": "references/methods/context-recovery/METHOD.md",
-          "hash": "b0ceb996259c3404532f61e4b010df4e3d80d7ddbed85b3c302895723eb62a89",
+          "hash": "1f4eda450650a7bd3948f44489a94f6c692f6a14ab9ce56ab9ed6f60c50e2258",
           "mode": "0644",
           "override": null
         },
@@ -1222,7 +1243,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "work-recap",
       "method": "references/methods/context-recovery/METHOD.md",
       "license": "MIT",
@@ -1247,7 +1268,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "task-refinement",
       "method": "references/methods/task-refinement/METHOD.md",
       "license": "MIT",
@@ -1256,7 +1277,7 @@
         {
           "original": "pstack/skills/sharpen/SKILL.md",
           "output": "references/methods/task-refinement/METHOD.md",
-          "hash": "563dfc460c605d311e650726288e2f1cbd61eab817db178d6e7e29643e07e7a2",
+          "hash": "aac4f8e6a1ffd70e3763314db37d3c2eb0cfea08bc63e98907aca6dae0343031",
           "mode": "0644",
           "override": null
         },
@@ -1272,7 +1293,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "delivery-explanation",
       "method": "references/methods/delivery-writing/METHOD.md",
       "license": "MIT",
@@ -1281,7 +1302,7 @@
         {
           "original": "pstack/skills/teach/SKILL.md",
           "output": "references/methods/delivery-writing/METHOD.md",
-          "hash": "bd286e5a6290673be2cd28aef7af2ec7f1fb138e6bce156ea657368c7e7fc8a4",
+          "hash": "2c17f3c0a79536ca2fa3c20983def027ffd8abb4063d9bb3c97778b77557600d",
           "mode": "0644",
           "override": null
         },
@@ -1297,7 +1318,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "structural-prevention",
       "method": "references/methods/periodic-review/METHOD.md",
       "license": "MIT",
@@ -1322,7 +1343,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "code-simplification",
       "method": "references/methods/code-simplification/METHOD.md",
       "license": "MIT",
@@ -1347,7 +1368,7 @@
     {
       "sourceId": "cursor-plugins",
       "repository": "https://github.com/cursor/plugins.git",
-      "commit": "24621dbcc59e205a7faadb0e06d540f91712b5cc",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "componentId": "reader-load",
       "method": "references/methods/code-simplification/METHOD.md",
       "license": "MIT",
@@ -1356,7 +1377,7 @@
         {
           "original": "pstack/skills/principle-minimize-reader-load/SKILL.md",
           "output": "references/methods/code-simplification/METHOD.md",
-          "hash": "1ea2b7fef2391cae5844c4efdbd59031f775e8a52d06b7495d707229a200dcca",
+          "hash": "22d27deffb0a3726858d0d4b02d71acd4a3eb4d44e218bc89b66e49dc9823937",
           "mode": "0644",
           "override": null
         },
@@ -1372,7 +1393,7 @@
     {
       "sourceId": "impeccable",
       "repository": "https://github.com/pbakaus/impeccable.git",
-      "commit": "c8891a9ae865d6ee311836ae5199bfce0fe115b1",
+      "commit": "85c3eeb74b44bf31aa9a3e88f29d92eb166b41c1",
       "componentId": "interface-review",
       "method": "references/methods/interface-review/METHOD.md",
       "license": "Apache-2.0",
@@ -1381,7 +1402,7 @@
         {
           "original": "skill/reference/audit.md",
           "output": "references/upstream/impeccable/interface-review/audit.md",
-          "hash": "6f2850794a8e74fd07ab9410104f99e3f20dee5490d5e82c98880852203341d0",
+          "hash": "90d74f1be2ba057b0ebb54440f29c6c0859b9b3d24d19f3ba5118d1b10a95525",
           "mode": "0644",
           "override": "delivery/methods/interface-review/references/audit.md"
         },
@@ -1395,14 +1416,14 @@
         {
           "original": "skill/reference/craft-floor.md",
           "output": "references/upstream/impeccable/interface-review/craft-floor.md",
-          "hash": "086e731940b72db13d9693b575db377a7b102729a56da5c79a21461635695c87",
+          "hash": "1f7cbb5f8efc05ad84bf6df1fcc0821b367a946fc3b153808993301fa5dfe0f1",
           "mode": "0644",
           "override": "delivery/methods/interface-review/references/craft-floor.md"
         },
         {
           "original": "skill/reference/critique.md",
           "output": "references/upstream/impeccable/interface-review/critique.md",
-          "hash": "f2ece6380e378ab644d0508adf10e213eb2d6e241e3d7339727fb8e61cd2d39b",
+          "hash": "1f51110e2dbc23cc2067050100955c7bec551e656ec23f3bdd004459c57303fa",
           "mode": "0644",
           "override": "delivery/methods/interface-review/references/critique.md"
         },
@@ -1423,7 +1444,7 @@
         {
           "original": "NOTICE.md",
           "output": "references/upstream/impeccable/interface-review/NOTICE.md",
-          "hash": "c60a093c2845fd9fb82f9c6f742ece31f379f8190b535309d32d66c45ccffdcb",
+          "hash": "01bf53e5d24d64e19e9e1c33b24c37cef0d314323df7bf678c6ba22d4528a115",
           "mode": "0644",
           "override": null
         }
@@ -1432,7 +1453,7 @@
     {
       "sourceId": "impeccable",
       "repository": "https://github.com/pbakaus/impeccable.git",
-      "commit": "c8891a9ae865d6ee311836ae5199bfce0fe115b1",
+      "commit": "85c3eeb74b44bf31aa9a3e88f29d92eb166b41c1",
       "componentId": "interface-specialists",
       "method": "references/methods/interface-review/METHOD.md",
       "license": "Apache-2.0",
@@ -1441,14 +1462,14 @@
         {
           "original": "skill/reference/adapt.md",
           "output": "references/upstream/impeccable/interface-specialists/adapt.md",
-          "hash": "004b339416187222206adee5ff08ef1fa9bc346d4ceba2932f770d640449ec6d",
+          "hash": "614f628b90feaaa6b0758182ecad6abd61d7d711bdfc8df6575af3c7c638a8e5",
           "mode": "0644",
           "override": "delivery/methods/interface-review/references/responsive.md"
         },
         {
           "original": "skill/reference/animate.md",
           "output": "references/upstream/impeccable/interface-specialists/animate.md",
-          "hash": "59f38d50c799aa47ecd7288c69dce0245d8c3e3e2368b29499d583996b5030b3",
+          "hash": "21a7a4719ba26d5a19464b9a9531de0a56c4c59bcffc9e3d023762cd953788da",
           "mode": "0644",
           "override": "delivery/methods/interface-review/references/motion.md"
         },
@@ -1469,7 +1490,7 @@
         {
           "original": "skill/reference/typeset.md",
           "output": "references/upstream/impeccable/interface-specialists/typeset.md",
-          "hash": "925720c1d610d2a08a6811001303f395e4b2c971ef3d2506fbce43b2a1303152",
+          "hash": "9663c2538a315224cd388935f2affa55aa7355374e037d9a98b7ea3d527932f5",
           "mode": "0644",
           "override": "delivery/methods/interface-review/references/typography.md"
         },
@@ -1483,7 +1504,7 @@
         {
           "original": "NOTICE.md",
           "output": "references/upstream/impeccable/interface-specialists/NOTICE.md",
-          "hash": "c60a093c2845fd9fb82f9c6f742ece31f379f8190b535309d32d66c45ccffdcb",
+          "hash": "01bf53e5d24d64e19e9e1c33b24c37cef0d314323df7bf678c6ba22d4528a115",
           "mode": "0644",
           "override": null
         }
@@ -1492,7 +1513,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "research",
       "method": "references/methods/research/METHOD.md",
       "license": "MIT",
@@ -1517,7 +1538,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "agent-writing",
       "method": "references/methods/agent-writing/METHOD.md",
       "license": "MIT",
@@ -1549,7 +1570,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "module-design",
       "method": "references/methods/module-design/METHOD.md",
       "license": "MIT",
@@ -1588,7 +1609,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "debugging",
       "method": "references/methods/debugging/METHOD.md",
       "license": "MIT",
@@ -1620,7 +1641,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "code-review",
       "method": "references/methods/code-review/METHOD.md",
       "license": "MIT",
@@ -1645,7 +1666,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "requirements-interview",
       "method": "references/methods/requirements/METHOD.md",
       "license": "MIT",
@@ -1670,7 +1691,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "specification",
       "method": "references/methods/requirements/METHOD.md",
       "license": "MIT",
@@ -1695,7 +1716,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "domain-modeling",
       "method": "references/methods/module-design/METHOD.md",
       "license": "MIT",
@@ -1720,7 +1741,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "task-planning",
       "method": "references/methods/task-planning/METHOD.md",
       "license": "MIT",
@@ -1729,7 +1750,7 @@
         {
           "original": "skills/engineering/to-tickets/SKILL.md",
           "output": "references/methods/task-planning/METHOD.md",
-          "hash": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
+          "hash": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
           "mode": "0644",
           "override": null
         },
@@ -1745,7 +1766,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "periodic-review",
       "method": "references/methods/periodic-review/METHOD.md",
       "license": "MIT",
@@ -1770,7 +1791,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "feedback-triage",
       "method": "references/methods/feedback-triage/METHOD.md",
       "license": "MIT",
@@ -1795,7 +1816,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "human-guidance",
       "method": "references/methods/project-tooling/METHOD.md",
       "license": "MIT",
@@ -1820,7 +1841,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "plain-explanation",
       "method": "references/methods/delivery-writing/METHOD.md",
       "license": "MIT",
@@ -1845,7 +1866,7 @@
     {
       "sourceId": "mattpocock",
       "repository": "https://github.com/mattpocock/skills.git",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "componentId": "tdd",
       "method": "references/methods/tdd/METHOD.md",
       "license": "MIT",
@@ -1974,7 +1995,7 @@
       "componentId": "statechart",
       "original": "pstack/skills/statechart/SKILL.md",
       "output": "references/methods/statechart/METHOD.md",
-      "originalHash": "010b7b4532406739b1c3a426d1a45f02bb618a42561fc96b3976e064a7f8384d",
+      "originalHash": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
       "adaptedHash": "1c0503810c0ac8e325e1399146df200e786e8f86baa44647bbf0cb7b2354da66",
       "license": "MIT",
       "override": null
@@ -1984,7 +2005,7 @@
       "componentId": "statechart",
       "original": "pstack/skills/statechart/references/render.md",
       "output": "references/upstream/cursor-plugins/statechart/references/render.md",
-      "originalHash": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
+      "originalHash": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
       "adaptedHash": "47511623e17451335317a25f2b346e8bdcccf782c4b0c939e2a85a3446256722",
       "license": "MIT",
       "override": "delivery/methods/statechart/references/render.md"
@@ -2004,8 +2025,8 @@
       "componentId": "statechart",
       "original": "pstack/skills/statechart/scripts/backends/mermaid.ts",
       "output": "references/upstream/cursor-plugins/statechart/scripts/backends/mermaid.ts",
-      "originalHash": "75704b2704a9399a39479ff704a580d5b9a1d0fede01fe771df28bf799b434b6",
-      "adaptedHash": "75704b2704a9399a39479ff704a580d5b9a1d0fede01fe771df28bf799b434b6",
+      "originalHash": "ce293d34ce3928d93329bd6d1a889d5722620008dae4339add79ef226c3f9b88",
+      "adaptedHash": "ce293d34ce3928d93329bd6d1a889d5722620008dae4339add79ef226c3f9b88",
       "license": "MIT",
       "override": null
     },
@@ -2044,8 +2065,8 @@
       "componentId": "statechart",
       "original": "pstack/skills/statechart/scripts/frontends/dot.ts",
       "output": "references/upstream/cursor-plugins/statechart/scripts/frontends/dot.ts",
-      "originalHash": "4eef9ec848557dcd01ca8dbbec75b71c0653c1b73583108bafbb6f559f6d677b",
-      "adaptedHash": "4eef9ec848557dcd01ca8dbbec75b71c0653c1b73583108bafbb6f559f6d677b",
+      "originalHash": "cd2e681ff58c759ddeaa17c2f3d4af1f0c3e71273566be555187b5d0e7767dac",
+      "adaptedHash": "cd2e681ff58c759ddeaa17c2f3d4af1f0c3e71273566be555187b5d0e7767dac",
       "license": "MIT",
       "override": null
     },
@@ -2126,6 +2147,36 @@
       "output": "references/upstream/cursor-plugins/statechart/scripts/ir.ts",
       "originalHash": "5602beca4e4ac08421cfa07e4da989f0e75439f1d136cc923226909e771dc7ff",
       "adaptedHash": "5602beca4e4ac08421cfa07e4da989f0e75439f1d136cc923226909e771dc7ff",
+      "license": "MIT",
+      "override": null
+    },
+    {
+      "sourceId": "cursor-plugins",
+      "componentId": "statechart",
+      "original": "pstack/skills/statechart/scripts/janitor.ts",
+      "output": "references/upstream/cursor-plugins/statechart/scripts/janitor.ts",
+      "originalHash": "defac41e4cbfca3044c5078c544a0667f857a610c500c5ec96cb3bfaeec7120b",
+      "adaptedHash": "defac41e4cbfca3044c5078c544a0667f857a610c500c5ec96cb3bfaeec7120b",
+      "license": "MIT",
+      "override": null
+    },
+    {
+      "sourceId": "cursor-plugins",
+      "componentId": "statechart",
+      "original": "pstack/skills/statechart/scripts/kill.ts",
+      "output": "references/upstream/cursor-plugins/statechart/scripts/kill.ts",
+      "originalHash": "058df69d1184029e55d7e81b4fd37a6dc8557c9208979fb7032482d5ab0db448",
+      "adaptedHash": "058df69d1184029e55d7e81b4fd37a6dc8557c9208979fb7032482d5ab0db448",
+      "license": "MIT",
+      "override": null
+    },
+    {
+      "sourceId": "cursor-plugins",
+      "componentId": "statechart",
+      "original": "pstack/skills/statechart/scripts/lean/ir.ts",
+      "output": "references/upstream/cursor-plugins/statechart/scripts/lean/ir.ts",
+      "originalHash": "98cd1b1ee803e6ff91610e630dd371330571664ae2053c64cf932b6dd84a0503",
+      "adaptedHash": "98cd1b1ee803e6ff91610e630dd371330571664ae2053c64cf932b6dd84a0503",
       "license": "MIT",
       "override": null
     },
@@ -2234,8 +2285,8 @@
       "componentId": "statechart",
       "original": "pstack/skills/statechart/scripts/run.ts",
       "output": "references/upstream/cursor-plugins/statechart/scripts/run.ts",
-      "originalHash": "f330e0a3b0a9f8181c2e52252c4a47db3f0a64f79a7cca5490263e33a5f13c72",
-      "adaptedHash": "f330e0a3b0a9f8181c2e52252c4a47db3f0a64f79a7cca5490263e33a5f13c72",
+      "originalHash": "fb6ec4a1835a15e6e72df28bb932b8df5a4c04c5de6f9c270fd63ff5cd148dc7",
+      "adaptedHash": "fb6ec4a1835a15e6e72df28bb932b8df5a4c04c5de6f9c270fd63ff5cd148dc7",
       "license": "MIT",
       "override": null
     },
@@ -2254,8 +2305,8 @@
       "componentId": "statechart",
       "original": "pstack/skills/statechart/scripts/statechart.ts",
       "output": "references/upstream/cursor-plugins/statechart/scripts/statechart.ts",
-      "originalHash": "1c653f05d0cd0f3298455701f36e3d7d1f837f93e6e642f7c20afb5d613c2d12",
-      "adaptedHash": "1c653f05d0cd0f3298455701f36e3d7d1f837f93e6e642f7c20afb5d613c2d12",
+      "originalHash": "52c00116bfb1a956882f00923c14c88c560a0fb6989953da746447cae25649a6",
+      "adaptedHash": "52c00116bfb1a956882f00923c14c88c560a0fb6989953da746447cae25649a6",
       "license": "MIT",
       "override": null
     },
@@ -2274,10 +2325,10 @@
       "componentId": "statechart",
       "original": "pstack/skills/statechart/scripts/worker.ts",
       "output": "references/upstream/cursor-plugins/statechart/scripts/worker.ts",
-      "originalHash": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b",
-      "adaptedHash": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b",
+      "originalHash": "9a2ef071a41d68a93d67b4723558307d09bfbf9ff7c17591d5d797710a589f58",
+      "adaptedHash": "1a922e9dd0403fb909cf44f972d8ed62fb93f3c04dc9eece5d723e989ba99711",
       "license": "MIT",
-      "override": null
+      "override": "delivery/overrides/statechart/worker.ts"
     },
     {
       "sourceId": "cursor-plugins",
@@ -2294,8 +2345,8 @@
       "componentId": "benchmark",
       "original": "pstack/skills/benchmark-checklist/SKILL.md",
       "output": "references/methods/benchmark/METHOD.md",
-      "originalHash": "ba109e96c8f6c1c391baccf19e5d11e14370df7b3f2605e1572cd565a6c0fca0",
-      "adaptedHash": "9245434d01dc2c4910dfa3c1467c0ad9c733f6d7aeec313881f0658ba2ed6777",
+      "originalHash": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6",
+      "adaptedHash": "fb9660f3bf46b83048b8b1fb666c9dad6ae6ff05286e0059eb6d43e44be52f75",
       "license": "MIT",
       "override": null
     },
@@ -2374,7 +2425,7 @@
       "componentId": "change-impact",
       "original": "pstack/skills/blast-radius/SKILL.md",
       "output": "references/methods/code-review/METHOD.md",
-      "originalHash": "2e10745b97f5862323dcda3b29ca60d56b5c3c98e37020085d26b48efbe0a436",
+      "originalHash": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f",
       "adaptedHash": "a67d276b7b24b95857157e24b90dad3b5c633c1b06f03fbb38a130cfbcce68c6",
       "license": "MIT",
       "override": null
@@ -2454,7 +2505,7 @@
       "componentId": "context-recovery",
       "original": "pstack/skills/recall/SKILL.md",
       "output": "references/methods/context-recovery/METHOD.md",
-      "originalHash": "b0ceb996259c3404532f61e4b010df4e3d80d7ddbed85b3c302895723eb62a89",
+      "originalHash": "1f4eda450650a7bd3948f44489a94f6c692f6a14ab9ce56ab9ed6f60c50e2258",
       "adaptedHash": "2b0b875ef0bcca3def5a496f1fddddf62e385f673974b3596adaa1768080db61",
       "license": "MIT",
       "override": null
@@ -2494,7 +2545,7 @@
       "componentId": "task-refinement",
       "original": "pstack/skills/sharpen/SKILL.md",
       "output": "references/methods/task-refinement/METHOD.md",
-      "originalHash": "563dfc460c605d311e650726288e2f1cbd61eab817db178d6e7e29643e07e7a2",
+      "originalHash": "aac4f8e6a1ffd70e3763314db37d3c2eb0cfea08bc63e98907aca6dae0343031",
       "adaptedHash": "6c87c5c83cdb88388741b96a5eecbc7c20c2a4f39209b6c0eed14c079e352384",
       "license": "MIT",
       "override": null
@@ -2514,7 +2565,7 @@
       "componentId": "delivery-explanation",
       "original": "pstack/skills/teach/SKILL.md",
       "output": "references/methods/delivery-writing/METHOD.md",
-      "originalHash": "bd286e5a6290673be2cd28aef7af2ec7f1fb138e6bce156ea657368c7e7fc8a4",
+      "originalHash": "2c17f3c0a79536ca2fa3c20983def027ffd8abb4063d9bb3c97778b77557600d",
       "adaptedHash": "8281cbe2be33fdd090d587b8e911b623b7b19181d65dc36eea2b31916ddee9d5",
       "license": "MIT",
       "override": null
@@ -2574,7 +2625,7 @@
       "componentId": "reader-load",
       "original": "pstack/skills/principle-minimize-reader-load/SKILL.md",
       "output": "references/methods/code-simplification/METHOD.md",
-      "originalHash": "1ea2b7fef2391cae5844c4efdbd59031f775e8a52d06b7495d707229a200dcca",
+      "originalHash": "22d27deffb0a3726858d0d4b02d71acd4a3eb4d44e218bc89b66e49dc9823937",
       "adaptedHash": "98ee1fbd61329f989c1bb1cffc3f056420ca2cf9d8c603bc66e3adbb905fdbfb",
       "license": "MIT",
       "override": null
@@ -2594,7 +2645,7 @@
       "componentId": "interface-review",
       "original": "skill/reference/audit.md",
       "output": "references/upstream/impeccable/interface-review/audit.md",
-      "originalHash": "6f2850794a8e74fd07ab9410104f99e3f20dee5490d5e82c98880852203341d0",
+      "originalHash": "90d74f1be2ba057b0ebb54440f29c6c0859b9b3d24d19f3ba5118d1b10a95525",
       "adaptedHash": "69cbb352358be2a57bcd899ce9e584cfbcc4131412e4f44a1e4fdb4bf763fa7e",
       "license": "Apache-2.0",
       "override": "delivery/methods/interface-review/references/audit.md"
@@ -2614,7 +2665,7 @@
       "componentId": "interface-review",
       "original": "skill/reference/craft-floor.md",
       "output": "references/upstream/impeccable/interface-review/craft-floor.md",
-      "originalHash": "086e731940b72db13d9693b575db377a7b102729a56da5c79a21461635695c87",
+      "originalHash": "1f7cbb5f8efc05ad84bf6df1fcc0821b367a946fc3b153808993301fa5dfe0f1",
       "adaptedHash": "388e7005100cd5cb3f4342adbcb926a11b6bba35cfd335fda83dd13f7401e1ec",
       "license": "Apache-2.0",
       "override": "delivery/methods/interface-review/references/craft-floor.md"
@@ -2624,7 +2675,7 @@
       "componentId": "interface-review",
       "original": "skill/reference/critique.md",
       "output": "references/upstream/impeccable/interface-review/critique.md",
-      "originalHash": "f2ece6380e378ab644d0508adf10e213eb2d6e241e3d7339727fb8e61cd2d39b",
+      "originalHash": "1f51110e2dbc23cc2067050100955c7bec551e656ec23f3bdd004459c57303fa",
       "adaptedHash": "75cde49bf8e19854ac4add49a184162bf26da63232d3efc2b24878cec82d95d2",
       "license": "Apache-2.0",
       "override": "delivery/methods/interface-review/references/critique.md"
@@ -2654,8 +2705,8 @@
       "componentId": "interface-review",
       "original": "NOTICE.md",
       "output": "references/upstream/impeccable/interface-review/NOTICE.md",
-      "originalHash": "c60a093c2845fd9fb82f9c6f742ece31f379f8190b535309d32d66c45ccffdcb",
-      "adaptedHash": "c60a093c2845fd9fb82f9c6f742ece31f379f8190b535309d32d66c45ccffdcb",
+      "originalHash": "01bf53e5d24d64e19e9e1c33b24c37cef0d314323df7bf678c6ba22d4528a115",
+      "adaptedHash": "01bf53e5d24d64e19e9e1c33b24c37cef0d314323df7bf678c6ba22d4528a115",
       "license": "Apache-2.0",
       "override": null
     },
@@ -2664,7 +2715,7 @@
       "componentId": "interface-specialists",
       "original": "skill/reference/adapt.md",
       "output": "references/upstream/impeccable/interface-specialists/adapt.md",
-      "originalHash": "004b339416187222206adee5ff08ef1fa9bc346d4ceba2932f770d640449ec6d",
+      "originalHash": "614f628b90feaaa6b0758182ecad6abd61d7d711bdfc8df6575af3c7c638a8e5",
       "adaptedHash": "29dce30e4548dc6a94aba8c2615e7f55b180dce74c7eb1371a06a6ae2ecc97b2",
       "license": "Apache-2.0",
       "override": "delivery/methods/interface-review/references/responsive.md"
@@ -2674,8 +2725,8 @@
       "componentId": "interface-specialists",
       "original": "skill/reference/animate.md",
       "output": "references/upstream/impeccable/interface-specialists/animate.md",
-      "originalHash": "59f38d50c799aa47ecd7288c69dce0245d8c3e3e2368b29499d583996b5030b3",
-      "adaptedHash": "6f877bef1220dfe1b2336ccafd634b738a97a3f514700c24ff78f952bedcdd6c",
+      "originalHash": "21a7a4719ba26d5a19464b9a9531de0a56c4c59bcffc9e3d023762cd953788da",
+      "adaptedHash": "0140a4a05ee9b56e2d5679aea69b26fe50b36dc1532357b6f8cfc78a8bdbc9cf",
       "license": "Apache-2.0",
       "override": "delivery/methods/interface-review/references/motion.md"
     },
@@ -2704,7 +2755,7 @@
       "componentId": "interface-specialists",
       "original": "skill/reference/typeset.md",
       "output": "references/upstream/impeccable/interface-specialists/typeset.md",
-      "originalHash": "925720c1d610d2a08a6811001303f395e4b2c971ef3d2506fbce43b2a1303152",
+      "originalHash": "9663c2538a315224cd388935f2affa55aa7355374e037d9a98b7ea3d527932f5",
       "adaptedHash": "bbf30ceeeb040ca458934d5f749d200a91e0bc01bc7b339f0f98f7d626eb35fe",
       "license": "Apache-2.0",
       "override": "delivery/methods/interface-review/references/typography.md"
@@ -2724,8 +2775,8 @@
       "componentId": "interface-specialists",
       "original": "NOTICE.md",
       "output": "references/upstream/impeccable/interface-specialists/NOTICE.md",
-      "originalHash": "c60a093c2845fd9fb82f9c6f742ece31f379f8190b535309d32d66c45ccffdcb",
-      "adaptedHash": "c60a093c2845fd9fb82f9c6f742ece31f379f8190b535309d32d66c45ccffdcb",
+      "originalHash": "01bf53e5d24d64e19e9e1c33b24c37cef0d314323df7bf678c6ba22d4528a115",
+      "adaptedHash": "01bf53e5d24d64e19e9e1c33b24c37cef0d314323df7bf678c6ba22d4528a115",
       "license": "Apache-2.0",
       "override": null
     },
@@ -2934,7 +2985,7 @@
       "componentId": "task-planning",
       "original": "skills/engineering/to-tickets/SKILL.md",
       "output": "references/methods/task-planning/METHOD.md",
-      "originalHash": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
+      "originalHash": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
       "adaptedHash": "f40e1b88bb93685230ade62c892879ac04e99603a93b009c7f6d1617c3d67506",
       "license": "MIT",
       "override": null
@@ -3058,12 +3109,12 @@
     },
     {
       "path": "project/.devnorm-test-baseline.json",
-      "hash": "2524d265e77ff6807ee6d7fc4a391d01f5176f8691cba464420361fe89f085f1",
+      "hash": "bc6a57b0e193474f99120b37017e57e09b255e47b58458143a80143d7ff21fd0",
       "mode": "0644"
     },
     {
       "path": "project/.devnorm-toolchain.json",
-      "hash": "ea0119c440668e6d19901bc40d37b8262dadb6e1ce218e5e2d1a77a62a8cf565",
+      "hash": "71457d40ed2bf9f1305cab9becee4e266df59531be8534dcfb10b2a2c8098e40",
       "mode": "0644"
     },
     {
@@ -3253,7 +3304,7 @@
     },
     {
       "path": "project/delivery/locales/en/manifest.json",
-      "hash": "bc689570f824f5619c309b424f49cde6e2b788b822341fa7a76a73a78f980b84",
+      "hash": "f0826e72adb50c32c61b1b85f479f487a52145d8606b1caffcb060bef65e55ce",
       "mode": "0644"
     },
     {
@@ -3278,7 +3329,7 @@
     },
     {
       "path": "project/delivery/locales/en/methods/benchmark/METHOD.md",
-      "hash": "9245434d01dc2c4910dfa3c1467c0ad9c733f6d7aeec313881f0658ba2ed6777",
+      "hash": "fb9660f3bf46b83048b8b1fb666c9dad6ae6ff05286e0059eb6d43e44be52f75",
       "mode": "0644"
     },
     {
@@ -3358,7 +3409,7 @@
     },
     {
       "path": "project/delivery/locales/en/methods/interface-review/references/motion.md",
-      "hash": "6f877bef1220dfe1b2336ccafd634b738a97a3f514700c24ff78f952bedcdd6c",
+      "hash": "0140a4a05ee9b56e2d5679aea69b26fe50b36dc1532357b6f8cfc78a8bdbc9cf",
       "mode": "0644"
     },
     {
@@ -3518,7 +3569,7 @@
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/3.8-integration-and-completion.md",
-      "hash": "30e4c673127895344c8d8304226a45610501911c4d7e7b5d1824f8559e400b0c",
+      "hash": "971e4c124f01b26f5a0db9d7a1efcb11b91a9ad40150ed3349bfb8d63db82098",
       "mode": "0644"
     },
     {
@@ -3683,7 +3734,7 @@
     },
     {
       "path": "project/delivery/maintenance.md",
-      "hash": "3ab1a56c32b4a63f1399202456687ca40209dd0420f9e4a62c859985f2d1b56a",
+      "hash": "9c2162062c92f5497212e5b10d548ca5766021fec8831f4cb0e624249ffb2100",
       "mode": "0644"
     },
     {
@@ -3708,7 +3759,7 @@
     },
     {
       "path": "project/delivery/methods/benchmark/METHOD.md",
-      "hash": "6de66f736e27884164fc61e9a5f53b22e8f9f97caa384d6a3124b8847041915f",
+      "hash": "7bc90da0b9de0176c32d203b82896db0c3fcfa400b12305be977ca11668fbd82",
       "mode": "0644"
     },
     {
@@ -3798,7 +3849,7 @@
     },
     {
       "path": "project/delivery/methods/interface-review/references/motion.md",
-      "hash": "85914f9c27649aeac1fc3ebed64cdd53f00fa4e47c0ee89c72fd199a3bea29b3",
+      "hash": "dee97203c983dd73ffb5f236c8235f92dcbc6df21a9b7fe06f6e63cbf1b53122",
       "mode": "0644"
     },
     {
@@ -3902,6 +3953,11 @@
       "mode": "0644"
     },
     {
+      "path": "project/delivery/overrides/statechart/worker.ts",
+      "hash": "1a922e9dd0403fb909cf44f972d8ed62fb93f3c04dc9eece5d723e989ba99711",
+      "mode": "0644"
+    },
+    {
       "path": "project/delivery/schemas/plugin.json",
       "hash": "0a4aad95ce337878ad38802ebf0daa3fde76abe3f65400c86bcbb1ec0b3ab883",
       "mode": "0644"
@@ -3918,7 +3974,7 @@
     },
     {
       "path": "project/delivery/sources.json",
-      "hash": "dc943c5613137d7d16e9bd0ab5a20f7ad884ec152fc6d17de65c0345ce771ac3",
+      "hash": "eaf824036d59923de0b226fb2ccb0029ad6fd5f0569f0228719d738c207f2dc3",
       "mode": "0644"
     },
     {
@@ -3943,7 +3999,7 @@
     },
     {
       "path": "project/evidence/catalog.json",
-      "hash": "33f32b38b77459cca5ee19a585e044f0ce2ddc4d24af24712c586b3c3f04c752",
+      "hash": "8c92285e67b1472a20a4243f228fd5b0ed71474a2e7ad62fcdcaf3bb38221fcc",
       "mode": "0644"
     },
     {
@@ -3969,6 +4025,11 @@
     {
       "path": "project/evidence/manifests/14c92a3f17b7fdc0dcbfab3dd1a4991a9d059704c0120d0fba7436fadb4610d2.json",
       "hash": "14c92a3f17b7fdc0dcbfab3dd1a4991a9d059704c0120d0fba7436fadb4610d2",
+      "mode": "0644"
+    },
+    {
+      "path": "project/evidence/manifests/2114d977e6f3f1b738932f13c19311c1724d619357da85c859a40155a5984909.json",
+      "hash": "2114d977e6f3f1b738932f13c19311c1724d619357da85c859a40155a5984909",
       "mode": "0644"
     },
     {
@@ -4243,7 +4304,7 @@
     },
     {
       "path": "project/src/delivery/check-plan.ts",
-      "hash": "3584e24855300ed2f2d1e9d277d86a50eb9fa31521a4a94bbb3c1bfd8be4a8aa",
+      "hash": "ad2f7570d88b8ea95e0a5786efa4a5fb7eda87dc8416673583be2d67c4114ea3",
       "mode": "0644"
     },
     {
@@ -4293,7 +4354,7 @@
     },
     {
       "path": "project/src/delivery/updates.ts",
-      "hash": "7bd43fb327baff8f2348a04e2f36e3a7c9329c8accb3bf6b9acaac66f0191db2",
+      "hash": "8f9cd471840b21105ed55a5efce941d38d3750938694845ef012f08869c1cc29",
       "mode": "0644"
     },
     {
@@ -4303,7 +4364,7 @@
     },
     {
       "path": "project/src/verification/models.ts",
-      "hash": "5fa5365cec62fe209ef995e0c8ed636eabb422bc8af2eeb07299a255754df4f8",
+      "hash": "4686b6140be68079105c83ae02ab7491071275cdf3a1c41155a7626b536bad48",
       "mode": "0644"
     },
     {
@@ -4378,7 +4439,7 @@
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/3.8-\u96c6\u6210\u4e0e\u6536\u5c3e.md",
-      "hash": "58a06519e36f5a43177abb2f864d2a649266a5c0ee1ee5298133095ecdc9dc49",
+      "hash": "751bd2533ab0c68ae80b11bbc0b5df935f6c7761e89d81188dfc86c91e82ee75",
       "mode": "0644"
     },
     {
@@ -4608,7 +4669,7 @@
     },
     {
       "path": "project/tests/delivery/conditions.test.ts",
-      "hash": "af525863b1cf5f024e5b5534d694880776a79855d0398ac37bfc7dae146d2cb3",
+      "hash": "eb5c56a6eae725b2f49ef365b2a7ce3e54a6e6ee18b7665ad245be70dcefa9ad",
       "mode": "0644"
     },
     {

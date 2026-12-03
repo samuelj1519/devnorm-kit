@@ -4,7 +4,7 @@ Source files and adaptations are identified in provenance.json. Original license
 
 ## anthropic/frontend-design
 
-Fixed commit: 2c5958ecac7cee2b583967a2c4981d0f4a75c579
+Fixed commit: 6e83444ffacecd38b93d1be8381967de84a427f6
 
 License: Apache-2.0; redistribution: allowed.
 
@@ -24,7 +24,7 @@ Authoritative DevNorm method: references/methods/chinese-writing/METHOD.md.
 
 ## cursor-plugins/statechart
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -34,7 +34,7 @@ Authoritative DevNorm method: references/methods/statechart/METHOD.md.
 
 ## cursor-plugins/benchmark
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -44,7 +44,7 @@ Authoritative DevNorm method: references/methods/benchmark/METHOD.md.
 
 ## cursor-plugins/control-cli
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -54,7 +54,7 @@ Authoritative DevNorm method: references/methods/actual-verification/METHOD.md.
 
 ## cursor-plugins/control-ui
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -64,7 +64,7 @@ Authoritative DevNorm method: references/methods/actual-verification/METHOD.md.
 
 ## cursor-plugins/verify-this
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -74,7 +74,7 @@ Authoritative DevNorm method: references/methods/actual-verification/METHOD.md.
 
 ## cursor-plugins/change-impact
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -84,7 +84,7 @@ Authoritative DevNorm method: references/methods/code-review/METHOD.md.
 
 ## cursor-plugins/verification-authoring
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -94,7 +94,7 @@ Authoritative DevNorm method: references/methods/actual-verification/METHOD.md.
 
 ## cursor-plugins/verification-maintenance
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -104,7 +104,7 @@ Authoritative DevNorm method: references/methods/actual-verification/METHOD.md.
 
 ## cursor-plugins/formal-maintenance
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -114,7 +114,7 @@ Authoritative DevNorm method: references/methods/statechart/METHOD.md.
 
 ## cursor-plugins/context-recovery
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -124,7 +124,7 @@ Authoritative DevNorm method: references/methods/context-recovery/METHOD.md.
 
 ## cursor-plugins/work-recap
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -134,7 +134,7 @@ Authoritative DevNorm method: references/methods/context-recovery/METHOD.md.
 
 ## cursor-plugins/task-refinement
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -144,7 +144,7 @@ Authoritative DevNorm method: references/methods/task-refinement/METHOD.md.
 
 ## cursor-plugins/delivery-explanation
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -154,7 +154,7 @@ Authoritative DevNorm method: references/methods/delivery-writing/METHOD.md.
 
 ## cursor-plugins/structural-prevention
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -164,7 +164,7 @@ Authoritative DevNorm method: references/methods/periodic-review/METHOD.md.
 
 ## cursor-plugins/code-simplification
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -174,7 +174,7 @@ Authoritative DevNorm method: references/methods/code-simplification/METHOD.md.
 
 ## cursor-plugins/reader-load
 
-Fixed commit: 24621dbcc59e205a7faadb0e06d540f91712b5cc
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
 
 License: MIT; redistribution: allowed.
 
@@ -184,7 +184,7 @@ Authoritative DevNorm method: references/methods/code-simplification/METHOD.md.
 
 ## impeccable/interface-review
 
-Fixed commit: c8891a9ae865d6ee311836ae5199bfce0fe115b1
+Fixed commit: 85c3eeb74b44bf31aa9a3e88f29d92eb166b41c1
 
 License: Apache-2.0; redistribution: allowed.
 
@@ -195,7 +195,7 @@ Authoritative DevNorm method: references/methods/interface-review/METHOD.md.
 
 ## impeccable/interface-specialists
 
-Fixed commit: c8891a9ae865d6ee311836ae5199bfce0fe115b1
+Fixed commit: 85c3eeb74b44bf31aa9a3e88f29d92eb166b41c1
 
 License: Apache-2.0; redistribution: allowed.
 
@@ -206,7 +206,7 @@ Authoritative DevNorm method: references/methods/interface-review/METHOD.md.
 
 ## mattpocock/research
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -216,7 +216,7 @@ Authoritative DevNorm method: references/methods/research/METHOD.md.
 
 ## mattpocock/agent-writing
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -226,7 +226,7 @@ Authoritative DevNorm method: references/methods/agent-writing/METHOD.md.
 
 ## mattpocock/module-design
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -236,7 +236,7 @@ Authoritative DevNorm method: references/methods/module-design/METHOD.md.
 
 ## mattpocock/debugging
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -246,7 +246,7 @@ Authoritative DevNorm method: references/methods/debugging/METHOD.md.
 
 ## mattpocock/code-review
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -256,7 +256,7 @@ Authoritative DevNorm method: references/methods/code-review/METHOD.md.
 
 ## mattpocock/requirements-interview
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -266,7 +266,7 @@ Authoritative DevNorm method: references/methods/requirements/METHOD.md.
 
 ## mattpocock/specification
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -276,7 +276,7 @@ Authoritative DevNorm method: references/methods/requirements/METHOD.md.
 
 ## mattpocock/domain-modeling
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -286,7 +286,7 @@ Authoritative DevNorm method: references/methods/module-design/METHOD.md.
 
 ## mattpocock/task-planning
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -296,7 +296,7 @@ Authoritative DevNorm method: references/methods/task-planning/METHOD.md.
 
 ## mattpocock/periodic-review
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -306,7 +306,7 @@ Authoritative DevNorm method: references/methods/periodic-review/METHOD.md.
 
 ## mattpocock/feedback-triage
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -316,7 +316,7 @@ Authoritative DevNorm method: references/methods/feedback-triage/METHOD.md.
 
 ## mattpocock/human-guidance
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -326,7 +326,7 @@ Authoritative DevNorm method: references/methods/project-tooling/METHOD.md.
 
 ## mattpocock/plain-explanation
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 
@@ -336,7 +336,7 @@ Authoritative DevNorm method: references/methods/delivery-writing/METHOD.md.
 
 ## mattpocock/tdd
 
-Fixed commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
 
 License: MIT; redistribution: allowed.
 

@@ -7,9 +7,10 @@ import { checkView } from "./frontends/view.ts";
 import { compile } from "./pipeline.ts";
 import { check, messageOf } from "./run.ts";
 
-const [stage, specFile, configFile, viewFile] = process.argv.slice(2);
+const [mode, stage, specFile, configFile, viewFile] = process.argv.slice(2);
 
 try {
+  if (mode !== "tla") throw new Error("DevNorm statechart supports only TLA+.");
   const view = checkView(
     viewFile ? await import(pathToFileURL(path.resolve(viewFile)).href) : {},
     inspect,
