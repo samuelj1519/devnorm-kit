@@ -1,5 +1,13 @@
 # Delivery evidence
 
+## Public delivery 2.7.0
+
+Use scoped trials to compare costly design choices, manage review and verification backlogs, exercise changed boundaries early, and verify the exact candidate through an actual usage scenario. Record adoption outcomes and compare elapsed time, waiting, rework, and related defects from existing task records. Projects approve trial scope under section 4.4. Existing review and acceptance requirements apply.
+
+Source acceptance commit `2c97f7b8bd70f5513c25db2d8f9087b51d4ae2d1`. Frozen candidate `52f2aafdf85443fcc2fd8f91a87b373c414296ee72bdd01a90d9ec17213af169`. Acceptance record `2bc9a3cb9cfacf47467939f8c7b376f74e9eb92e88cf94f88dd282e1a7ddd32c`. Release artifact `b600a0dbb357b4fb1c53100b3d7a5d64c47ff1764018fc7d1ed2d46641e3da71`. The export changed 72 generated paths and preserved repository-owned documentation. Package verification matched all 9 skill entries.
+
+All 6 source candidate checks passed with 341 tests and 0 failures. Seven targeted TLC cases and the native Git delivery scenario passed. Five condition proofs reused matching scope and environment evidence from 2.6.0. Independent review, like-for-like source integration coverage comparison, and the locked dependency audit passed. The older coverage receipt had a different installed-dependency fingerprint, so the 2.6.0 baseline was recollected with matching dependencies. A private preview test timed out on its first full run. The focused replay and full retry passed. An isolated Claude Code profile installed `devnorm@devnorm` version `2.7.0` from the generated local marketplace, and the installed main skill bytes matched the Kit. Real-project trial outcomes remain pending.
+
 ## Public delivery 2.6.0
 
 Check hover interactions with a stable pointer target and replay important transitions with ordinary and reduced motion. Verify changed installation and upgrade examples in a clean environment and preserve published links that consumers depend on. Diagnose Agent latency using first visible output, model calls, tool waits, retries and total task time. Compare task outcomes under the same acceptance criteria. Updated upstream sources include the new TLA+ runtime, with the existing controlled entry.

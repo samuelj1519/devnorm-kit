@@ -373,8 +373,8 @@
         "source": "standard/4-\u5b9a\u671f\u68c0\u67e5.md",
         "translated": "delivery/locales/en/standard/4-periodic-review.md",
         "output": "references/standard/4-periodic-review.md",
-        "sourceHash": "bee183115e0e047d61e569e10c6babb0e557024f5f9384ee3d13460f2a5af83c",
-        "translatedHash": "af9434f6c6d56bf927cfe9443a4bf8d7d05ea01ca67dec0b47f2961e6662a6c9"
+        "sourceHash": "cafef1b2f2beecdf07d5f2e29d421fe9c690597f57f15ab2c63ac190733b6e79",
+        "translatedHash": "b241930bedcb5163726f216604845bbb867e3cb4cfa3c72a66142a206c2af93a"
       },
       {
         "source": "standard/5-\u4ea4\u4e92\u4e0e\u754c\u9762.md",
@@ -520,15 +520,15 @@
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.2-\u9700\u6c42\u4e0e\u65b9\u6848.md",
         "translated": "delivery/locales/en/standard/3-workflow/3.2-requirements-and-design.md",
         "output": "references/standard/3-workflow/3.2-requirements-and-design.md",
-        "sourceHash": "6f4583b8667f8dcdf3be31c4977ce9ba12e78c613144dbbf3b51768c0506ad2c",
-        "translatedHash": "21198d6c76a9068a7bc48afb0f26e2f429a1abf72ff9262b86428f7f26b440c8"
+        "sourceHash": "9471d2800181ed3cd6a429ca57ac44e800ff725c7e39762c2b1ed84631eed76c",
+        "translatedHash": "b56bbdfde6645f2146e52463d07475f67649275cbe330cdc47c393655ead2cc4"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.3-\u4efb\u52a1\u5b89\u6392.md",
         "translated": "delivery/locales/en/standard/3-workflow/3.3-task-planning.md",
         "output": "references/standard/3-workflow/3.3-task-planning.md",
-        "sourceHash": "31a6bd8b1b9e48cadfeac81878702a84eb76f743504409f35b5bc3514a6232e5",
-        "translatedHash": "e3470c009028bf300b2c01d7404834741ecc707b7cd477f31d92cf38f61276c9"
+        "sourceHash": "fab4553601f27f8cb18ba58948abb5abdd3fe0de6a7604da655f58ad30499f51",
+        "translatedHash": "f3b97f14c5a7207dc2889539d08d88c915cdde063b2078a14ceb5613ea91cefc"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.4-\u6267\u884c\u73af\u5883.md",
@@ -541,8 +541,8 @@
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.5-\u5b9e\u73b0\u4e0e\u81ea\u68c0.md",
         "translated": "delivery/locales/en/standard/3-workflow/3.5-implementation.md",
         "output": "references/standard/3-workflow/3.5-implementation.md",
-        "sourceHash": "bcd7cadd60f46853a1237cfec3f1c68f05c3ccc35e3c9b89c4fb4b04eb876b3f",
-        "translatedHash": "d82f3d8b5f1733417f6a35d31dbc9c310ab25c6aa773a573049f8bc8e58b85b7"
+        "sourceHash": "ef1601e78c91fa177c83fde170afe5e9da83d97312dd26d49a4f44e4696826b9",
+        "translatedHash": "b6b736bb348010ca50bff3346ca061dcad2acaa834bdb82b8d9dd62fa9c56f3c"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.6-\u72ec\u7acb\u590d\u6838.md",
@@ -555,8 +555,8 @@
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.7-\u9a8c\u8bc1\u4e0e\u9a8c\u6536.md",
         "translated": "delivery/locales/en/standard/3-workflow/3.7-verification-and-acceptance.md",
         "output": "references/standard/3-workflow/3.7-verification-and-acceptance.md",
-        "sourceHash": "2637ee446fa1509498f2745da3521cb319126c617b5c7b657caa2a8f9ad64645",
-        "translatedHash": "762ae552fa627abbe8254a56c634d78a0691c79c07b6116e1d499b9b7ba358aa"
+        "sourceHash": "872c9feff5fc9e65a25553b3adb83bcfb4bbf9eb0186f79e1e874409866af478",
+        "translatedHash": "21c69e57270969043d1dd29bcaeb9bb9cf635c4c26c05099a2744c81d9041e96"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.8-\u96c6\u6210\u4e0e\u6536\u5c3e.md",
@@ -658,7 +658,7 @@
       }
     ]
   },
-  "candidateHash": "5787bafa2d5d6714f476b3df5d671211f72bc39cae9194cf3bb23d17b210ac5d",
+  "candidateHash": "52f2aafdf85443fcc2fd8f91a87b373c414296ee72bdd01a90d9ec17213af169",
   "purpose": "public",
   "sources": [
     {
@@ -3109,12 +3109,12 @@
     },
     {
       "path": "project/.devnorm-test-baseline.json",
-      "hash": "bc6a57b0e193474f99120b37017e57e09b255e47b58458143a80143d7ff21fd0",
+      "hash": "0b736bf2d2dac9e270f096d978cb58ac0bb4ac70c52d9a2d0ed00708ada793eb",
       "mode": "0644"
     },
     {
       "path": "project/.devnorm-toolchain.json",
-      "hash": "71457d40ed2bf9f1305cab9becee4e266df59531be8534dcfb10b2a2c8098e40",
+      "hash": "e2a5abb0dc36baf00b61f6485f433c7db73e83f7e324e1c0523b15e679ab8ca3",
       "mode": "0644"
     },
     {
@@ -3304,7 +3304,7 @@
     },
     {
       "path": "project/delivery/locales/en/manifest.json",
-      "hash": "f0826e72adb50c32c61b1b85f479f487a52145d8606b1caffcb060bef65e55ce",
+      "hash": "35755e4f351cd5c5beb2a060d246eafa483688f61819da616d2805641a34bb6f",
       "mode": "0644"
     },
     {
@@ -3539,12 +3539,12 @@
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/3.2-requirements-and-design.md",
-      "hash": "21198d6c76a9068a7bc48afb0f26e2f429a1abf72ff9262b86428f7f26b440c8",
+      "hash": "b56bbdfde6645f2146e52463d07475f67649275cbe330cdc47c393655ead2cc4",
       "mode": "0644"
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/3.3-task-planning.md",
-      "hash": "e3470c009028bf300b2c01d7404834741ecc707b7cd477f31d92cf38f61276c9",
+      "hash": "f3b97f14c5a7207dc2889539d08d88c915cdde063b2078a14ceb5613ea91cefc",
       "mode": "0644"
     },
     {
@@ -3554,7 +3554,7 @@
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/3.5-implementation.md",
-      "hash": "d82f3d8b5f1733417f6a35d31dbc9c310ab25c6aa773a573049f8bc8e58b85b7",
+      "hash": "b6b736bb348010ca50bff3346ca061dcad2acaa834bdb82b8d9dd62fa9c56f3c",
       "mode": "0644"
     },
     {
@@ -3564,7 +3564,7 @@
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/3.7-verification-and-acceptance.md",
-      "hash": "762ae552fa627abbe8254a56c634d78a0691c79c07b6116e1d499b9b7ba358aa",
+      "hash": "21c69e57270969043d1dd29bcaeb9bb9cf635c4c26c05099a2744c81d9041e96",
       "mode": "0644"
     },
     {
@@ -3589,7 +3589,7 @@
     },
     {
       "path": "project/delivery/locales/en/standard/4-periodic-review.md",
-      "hash": "af9434f6c6d56bf927cfe9443a4bf8d7d05ea01ca67dec0b47f2961e6662a6c9",
+      "hash": "b241930bedcb5163726f216604845bbb867e3cb4cfa3c72a66142a206c2af93a",
       "mode": "0644"
     },
     {
@@ -3999,7 +3999,7 @@
     },
     {
       "path": "project/evidence/catalog.json",
-      "hash": "8c92285e67b1472a20a4243f228fd5b0ed71474a2e7ad62fcdcaf3bb38221fcc",
+      "hash": "97d5391e4b8971ebf39a0319347caadf5ea5184372be18de36a267f5de3aa7cc",
       "mode": "0644"
     },
     {
@@ -4170,6 +4170,11 @@
     {
       "path": "project/evidence/manifests/f38e663defc823fcf236fe93981cc2a3cadd98fbffa2c4fc9028788011777bcf.json",
       "hash": "f38e663defc823fcf236fe93981cc2a3cadd98fbffa2c4fc9028788011777bcf",
+      "mode": "0644"
+    },
+    {
+      "path": "project/evidence/manifests/f9e256ca035482164f868f6cd03f097741a89620ec8eebc9d759fb943a4b979a.json",
+      "hash": "f9e256ca035482164f868f6cd03f097741a89620ec8eebc9d759fb943a4b979a",
       "mode": "0644"
     },
     {
@@ -4409,12 +4414,12 @@
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/3.2-\u9700\u6c42\u4e0e\u65b9\u6848.md",
-      "hash": "6f4583b8667f8dcdf3be31c4977ce9ba12e78c613144dbbf3b51768c0506ad2c",
+      "hash": "9471d2800181ed3cd6a429ca57ac44e800ff725c7e39762c2b1ed84631eed76c",
       "mode": "0644"
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/3.3-\u4efb\u52a1\u5b89\u6392.md",
-      "hash": "31a6bd8b1b9e48cadfeac81878702a84eb76f743504409f35b5bc3514a6232e5",
+      "hash": "fab4553601f27f8cb18ba58948abb5abdd3fe0de6a7604da655f58ad30499f51",
       "mode": "0644"
     },
     {
@@ -4424,7 +4429,7 @@
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/3.5-\u5b9e\u73b0\u4e0e\u81ea\u68c0.md",
-      "hash": "bcd7cadd60f46853a1237cfec3f1c68f05c3ccc35e3c9b89c4fb4b04eb876b3f",
+      "hash": "ef1601e78c91fa177c83fde170afe5e9da83d97312dd26d49a4f44e4696826b9",
       "mode": "0644"
     },
     {
@@ -4434,7 +4439,7 @@
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/3.7-\u9a8c\u8bc1\u4e0e\u9a8c\u6536.md",
-      "hash": "2637ee446fa1509498f2745da3521cb319126c617b5c7b657caa2a8f9ad64645",
+      "hash": "872c9feff5fc9e65a25553b3adb83bcfb4bbf9eb0186f79e1e874409866af478",
       "mode": "0644"
     },
     {
@@ -4464,7 +4469,7 @@
     },
     {
       "path": "project/standard/4-\u5b9a\u671f\u68c0\u67e5.md",
-      "hash": "bee183115e0e047d61e569e10c6babb0e557024f5f9384ee3d13460f2a5af83c",
+      "hash": "cafef1b2f2beecdf07d5f2e29d421fe9c690597f57f15ab2c63ac190733b6e79",
       "mode": "0644"
     },
     {
