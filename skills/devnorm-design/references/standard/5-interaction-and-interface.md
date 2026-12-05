@@ -2,7 +2,7 @@
 
 Read this chapter when a task involves user interaction or an interface. It applies to web, mobile, desktop, and terminal products, including internal tools, and covers requirement design, prototype review, and delivery acceptance. "Must" marks a delivery requirement when the item applies; "should" marks a design default that may change with evidence. Projects select applicable items by users, task risk, and platform constraints; stricter project requirements still apply, and exceptions follow section 2.1.
 
-Sections 5.1 through 5.7 state product requirements. For acceptance, record applicability, results, and evidence for the section 5.8 checklist in the [task brief](../../assets/templates/task.md). Cases and references are in section 5.9.
+Sections 5.1 through 5.7 state product requirements. During acceptance, use section 5.8 to map applicable requirements to actual user paths and evidence in the existing [task brief](../../assets/templates/task.md). See section 5.9 for cases and references.
 
 ## 5.1 User tasks and flows
 
@@ -48,7 +48,7 @@ Verifiable authorization, retractable effects, and a stable machine contract for
 
 ## 5.8 UI acceptance
 
-Checklist items 5.8.1 through 5.8.11, task-card observation, and post-launch monitoring.
+Checklist items 5.8.1 through 5.8.11, observed user tasks, and post-launch monitoring.
 
 [Read this section](5-interaction-and-interface/5.8-ui-acceptance.md).
 

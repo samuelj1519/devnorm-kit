@@ -5,7 +5,7 @@ description: "Verify actual CLI, service, browser, and native behavior."
 
 # devnorm-verify
 
-Reuse existing controls for normal acceptance. Create or maintain verification tooling only when explicitly requested; missing tools are not a pass.
+Reuse existing controls for normal acceptance. Create or maintain verification tooling only when explicitly requested; missing tools are not a pass. For manual activation or automatic deployment affecting production, follow [release verification and recovery](references/standard/3-workflow/3.7-verification-and-acceptance.md#verification-and-recovery-after-production-deployment). If the result is unknown, pause expansion and query the original operation.
 
 Read the target project's current rules and exact task inputs. Preserve its scope, existing authorization, cumulative budget, and required verification. Use [the method](references/methods/actual-verification/METHOD.md) for this capability. Read related resources only when needed.
 

@@ -71,6 +71,40 @@ def document_paths(payload):
     return paths
 
 
+def verify_guides(root, artifact, release):
+    version = release['version']
+    tag = 'v' + version
+    repository = 'samuelj1519/devnorm-kit'
+    tag_url = f'https://github.com/{repository}/tree/{tag}'
+    readme = (root / 'README.md').read_text()
+    install = (root / 'INSTALL.md').read_text()
+
+    def expect_values(pattern, source, expected, field):
+        values = re.findall(pattern, source, re.M)
+        require(values and all(value == expected for value in values), f'wrong or missing {field}')
+
+    expect_values(r'Package version in this checkout:\s*`([^`]+)`', readme, version, 'README package version')
+    expect_values(r'\[!\[[^\]\n]*\]\(https://img\.shields\.io/badge/tagged%20release-(.+)-[^/? )]+(?:\?[^)]*)?\)\]\(([^)]+)\)',
+                  readme, (tag, tag_url), 'release badge')
+    expect_values(r'\[`([^`]+)` tag\]\(([^)]+)\)', install, (tag, tag_url), 'installation tag link')
+    expect_values(r'`devnorm@devnorm` at version `([^`]+)`', install, version, 'expected installed version')
+    for name, text in [('README', readme), ('INSTALL', install)]:
+        shell = '\n'.join(re.findall(r'^```(?:sh|bash) *\n(.*?)^``` *$', text, re.M | re.S))
+        expect_values(r'^npx\s+(?:--yes\s+)?skills(?:@[^\s]+)?\s+add\s+([^\s]+)', shell,
+                      f'{repository}@{tag}', f'{name} Skills CLI install ref')
+        expect_values(r'^claude\s+plugin\s+marketplace\s+add\s+["\']?([^\'"\s]+)', shell,
+                      f'{repository}#{tag}', f'{name} Claude marketplace ref')
+
+    delivery = (root / 'docs/DELIVERY.md').read_text()
+    sections = re.split(r'^## Public delivery ([^\n]+)\s*$', delivery, flags=re.M)
+    require(len(sections) >= 3 and sections[1] == version, 'current delivery record version mismatch')
+    current = sections[2]
+    for label, expected in [('Frozen candidate', release['candidateHash']),
+                            ('Acceptance record', release['recordHash']),
+                            ('Release artifact', artifact['artifactHash'])]:
+        expect_values(re.escape(label) + r' `([^`]+)`', current, expected, 'current ' + label)
+
+
 def release_source(name, documents):
     if name == 'plugin/README.md':
         return documents['README.md']
@@ -210,7 +244,8 @@ def main():
     args = parser.parse_args()
     try:
         if args.command == 'verify':
-            artifact, _, skills = verify(args.root)
+            artifact, release, skills = verify(args.root)
+            verify_guides(args.root, artifact, release)
             print(json.dumps({'result': 'PASS', 'version': artifact['version'],
                               'release': artifact['artifactHash'], 'skills': skills}))
         else:

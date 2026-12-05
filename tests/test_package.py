@@ -144,6 +144,42 @@ class PackageTests(unittest.TestCase):
         self.assertEqual((destination / 'user.txt').read_text(), 'preserve')
 
 
+class GuideTests(unittest.TestCase):
+    def test_current_guides_follow_artifact_including_all_install_commands(self):
+        release = package.load(package.ROOT, 'release-artifact.json')
+        artifact = package.load(package.ROOT, 'artifact.json')
+        version = release['version']
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'docs').mkdir()
+            names = ('README.md', 'INSTALL.md', 'docs/DELIVERY.md')
+            original = {name: (package.ROOT / name).read_text() for name in names}
+            for name, text in original.items():
+                (root / name).write_text(text)
+            package.verify_guides(root, artifact, release)
+            for name, needle, replacement in [
+                ('README.md', 'tagged%20release-v' + version, 'tagged%20release-v0.0.0'),
+                ('README.md', 'tree/v' + version, 'tree/v0.0.0'),
+                ('README.md', 'checkout: `' + version + '`', 'checkout: `0.0.0`'),
+                ('INSTALL.md', 'devnorm-kit@v' + version, 'devnorm-kit@v0.0.0'),
+                ('INSTALL.md', 'devnorm-kit#v' + version, 'devnorm-kit#v0.0.0'),
+                ('INSTALL.md', 'at version `' + version + '`', 'at version `0.0.0`'),
+                ('docs/DELIVERY.md', '## Public delivery ' + version, '## Public delivery 0.0.0'),
+                ('docs/DELIVERY.md', release['candidateHash'], 'a' * 64),
+                ('docs/DELIVERY.md', release['recordHash'], 'b' * 64),
+                ('docs/DELIVERY.md', artifact['artifactHash'], 'c' * 64),
+            ]:
+                with self.subTest(name=name, field=needle):
+                    self.assertIn(needle, original[name])
+                    (root / name).write_text(original[name].replace(needle, replacement, 1))
+                    with self.assertRaises(ValueError):
+                        package.verify_guides(root, artifact, release)
+                    (root / name).write_text(original[name])
+            with (root / 'docs/DELIVERY.md').open('a') as doc:
+                doc.write('\n## Public delivery historical\nOld acceptance and artifact.\n')
+            package.verify_guides(root, artifact, release)
+
+
 class PathTests(unittest.TestCase):
     def test_unsafe_and_duplicate_paths_fail(self):
         row = {'path': '../outside', 'mode': '0644', 'hash': 'a' * 64}

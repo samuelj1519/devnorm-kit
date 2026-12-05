@@ -1,5 +1,15 @@
 # Delivery evidence
 
+## Public delivery 3.0.0
+
+Start from the user task and agree on critical behavior and the evidence needed before implementing a change. Review now gives separate decisions for design, implementation, acceptance and integration. Coverage changes prompt investigation. Missing protection for a supported behavior or a failed project threshold blocks integration.
+
+Source acceptance commit `78505a273716567f432ab024aba0d7d01fb180c4`. Frozen candidate `d55326c97d47f2cc37fd0104c4d60498f5fa9be856090757e9768843c583d60c`. Acceptance record `b32d607dfdd2f07500e1c804383244af6b3b936987a4c7c8eb4ed6a1b153b338`. Release artifact `f155a9d34bbf35b1cb89dcc1fc83b07f59ec7c39928ea402f4ccd3f8dcf69235`. The export updated 250 registered paths, added 0 and removed 0. Both release layouts contain all 9 declared skills.
+
+All 6 public candidate checks passed, including 358 tests with zero failures. The public release evidence covers five model conditions and five agent conditions. All 22 distinct TLC cases produced their expected results. In the isolated Git scenario, the agent created two verified commits, merged them, pushed the expected commit to the local remote and read it back. This succeeded on the third attempt after a startup failure and a timed-out run.
+
+In an isolated Codex project, Skills CLI 1.8.1 installed the public candidate over 2.8.0 and restored 2.8.0. At each step all nine skills matched the selected package in bytes and permissions. This verifies the local upgrade and rollback route. Client discovery after an installation from GitHub requires its own observation.
+
 ## Public delivery 2.8.0
 
 The main skill gives simple tasks direct check and closeout steps. Each auxiliary skill ships the documents, commands, runtime resources and license notices needed for its work. Verified accepted packages can be reused for build and export. Source maintenance adds an integration preflight and a read-only release handoff draft.

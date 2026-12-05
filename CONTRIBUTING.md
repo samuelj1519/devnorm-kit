@@ -12,11 +12,17 @@ cd devnorm-kit
 make check
 ```
 
-The verifier checks bytes, executable modes, checksum coverage, accepted release identity, skill names, entry links, invocation policies, and plugin versions. Tests exercise corruption, extra runtime files, unsafe paths, symlinks, and exact release reconstruction. These checks do not prove that a running client has loaded a skill.
+The verifier checks bytes, executable modes, checksum coverage, accepted release identity, skill names, entry links, invocation policies, and plugin versions. It also checks the current version badge, install refs and expected installed version in the root guides, and the frozen candidate, acceptance record and artifact in the newest delivery entry. Tests exercise corruption, extra runtime files, unsafe paths, symlinks, and exact release reconstruction. These checks do not prove that a running client has loaded a skill.
 
 ## Change and review
 
-Keep `main` as the only long-lived branch. Work from current `main` in a temporary branch or isolated checkout. Keep changes focused and use descriptive commits such as `chore(repo): add delivery validation`. Run `make check` on the exact combination and inspect `git diff` and `git diff --cached` before committing. Formal tasks require independent review of the complete candidate. Merge completed work directly into `main` without a pull request, following the configured remote rules. When authorized to clean up, remove only merged, unreferenced branches. Keep branches with unique commits or records. Check authorization separately for local commits, merges and pushes.
+Keep `main` as the only long-lived branch. Work from current `main` in a temporary branch or isolated checkout. Keep changes focused and use descriptive commits such as `chore(repo): add delivery validation`. Stage the intended files and inspect the exact change. For a release handoff, run the following from the trusted DevNorm source checkout. Choose a new evidence directory outside the Kit. The command runs `make check` in an isolated copy of the staged tree and records the main baseline, checked tree, command, exit code and original log. Give the resulting `kit-check.json` and log to the independent reviewer.
+
+```sh
+bun run release:git check-kit /absolute/path/to/devnorm-kit /absolute/path/to/new-evidence-directory
+```
+
+The reviewer records the author, their own identity, the receipt digest and the observed behavior of the changed package. Retain a failed run in its own evidence directory, then rerun on the repaired tree. Formal tasks require independent review of the complete candidate. Merge completed work directly into `main` without a pull request, following the configured remote rules. When authorized to clean up, remove only merged, unreferenced branches. Keep branches with unique commits or records. Check authorization separately for local commits, merges and pushes.
 
 Edit root `README.md`, root `INSTALL.md`, and other repository-owned documentation in this repository. The exporter owns every path in `.devnorm-files.json`, including the accepted documentation copies in `docs/generated/`. Regenerate those files from an accepted source release. Each helper includes the resources needed for independent installation.
 

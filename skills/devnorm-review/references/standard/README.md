@@ -1,12 +1,12 @@
 # Development standard 1.0 draft
 
-Help developers and agents deliver efficiently, correctly, and at low total cost. Select preparation, implementation, and verification by task risk to reduce waiting, duplicate work, and rework. Continue within existing authorization. Clarify material gaps in goal, scope, or permission. Prove completion with actual results.
+This standard helps developers and agents select design, implementation and acceptance methods by risk. Identify critical behaviors from the user task, then check actual outcomes.
 
 ## Common decisions
 
 - **Can I make this change directly?** Proceed when the goal, scope and authorization are clear, the impact is known, bounded and recoverable, existing contracts and critical guarantees stay intact, and you can run an effective check independently. [Task classification](3-workflow/3.1-task-classification.md)
 - **What if I do not know the impact yet?** Pause affected writes, trace callers and investigate the actual impact, then classify the work. [Requirements and design](3-workflow/3.2-requirements-and-design.md#32-requirements-and-design)
-- **When does the architecture need another review?** A non-author must review the design, applicable architecture and test design before affected implementation changes critical guarantees or causes irreversible real effects. [Design and test design review](3-workflow/3.2-requirements-and-design.md#design-and-test-design-review)
+- **When is prior review required?** Material changes to a core user journey, a product commitment or critical guarantee, or irreversible real effects, need non-author review of the design, applicable architecture and test design. [Design review](3-workflow/3.2-requirements-and-design.md#design-and-test-design-review)
 - **What is still needed to merge after workspace checks pass?** Confirm authorization, the current target and the exact combination. Obtain trusted full-check results for that combination. [Integration](3-workflow/integration.md)
 
 ## Chapter index

@@ -5,7 +5,7 @@ description: "Design additions and changes to modules, interface contracts and s
 
 # devnorm-design
 
-Define responsibilities, contracts and recovery for the current design. For complex transitions, event interleavings or critical consistency risks, use [section 3.2.1](references/standard/3-workflow/3.2-requirements-and-design.md#321-plan-state-modeling-and-review) and the [bundled state-modeling method](references/methods/statechart/METHOD.md) to verify existing tools and run applicable checks. Do not delegate automatically.
+Identify the user goal, constraints and critical outcomes. Define branches, effects, observations and the stage that needs each result before implementation. Check ownership, contracts and recovery. For consequential ordering or state risks use [plan state modeling](references/standard/3-workflow/3.2-requirements-and-design.md#321-plan-state-modeling-and-review) and the [packaged method](references/methods/statechart/METHOD.md). Delegate only when authorized. Follow [prior design review](references/standard/3-workflow/3.2-requirements-and-design.md#design-and-test-design-review) before implementing a change to a core user journey.
 
 Read the target project's current rules and exact task inputs. Preserve its scope, existing authorization, cumulative budget, and required verification. Use [the method](references/methods/module-design/METHOD.md) for this capability. Read related resources only when needed.
 

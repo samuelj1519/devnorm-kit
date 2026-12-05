@@ -1,8 +1,8 @@
 # 1. Development principles
 
-Deliver development work efficiently, correctly, and at low total cost. Build what the current task needs. Keep code understandable, verifiable, and maintainable. Count communication, tools, rework, and maintenance as costs. Correctness and safety come first, followed by maintainability and simplicity. Meet agreed performance requirements. Automate requirements that tools can check.
+Protect correctness and safety and meet agreed performance requirements. Within those constraints, choose an approach that is easy to understand, verify and change. Count communication, tools, rework and maintenance in its cost. Automate requirements that tools can check.
 
-Start with the result the user or caller needs and the situation in which they need it. Distinguish hard constraints, acceptable criteria and goals to optimize. When goals conflict, compare the cost of reducing scope, delivering in stages, choosing a different approach or changing the commitment. The authorized owner decides whether to change a hard constraint already promised. Use section 1.2 to choose the simplest design that satisfies the constraints and supports later changes. If the trade-off remains unclear, try one representative follow-up change to find what must be understood and modified.
+Identify the outcome a user or caller needs in context. Distinguish hard constraints, acceptance criteria and optimization goals. When goals conflict, compare the costs of narrowing scope, delivering in stages, choosing an alternative and changing a commitment. The authorized owner decides changes to commitments. Apply section 1.2 to choose the simplest viable design. If maintenance cost is unclear, compare the changes required for one plausible follow-up.
 
 Use the [development workflow](3-development-workflow.md) and the [check schedule](#15-automated-check-schedule).
 
@@ -16,7 +16,7 @@ Refactoring, tests, and build checks are maintenance work. The absence of a new 
 
 ### 1.1.2 Task boundaries and independent review
 
-Give each task a clear goal and acceptance criteria. Plan large changes first. For the standard workflow, a non-author primary reviewer starts in a fresh session to review the task brief, complete semantic unit, and evidence, then continues incremental re-verification under section 3.6. Resolve findings that affect correctness.
+Give each task a goal and acceptance outcome. Plan large changes first. For a [formal task](3-workflow/3.1-task-classification.md), a non-author primary reviewer checks the complete behavior and evidence. Follow [independent review](3-workflow/3.6-independent-review.md) for the initial review, rechecks and blockers.
 
 ## 1.2 Code design and maintainability
 
@@ -60,27 +60,27 @@ Verify end-to-end idempotency before retrying. Query the original operation when
 
 ### 1.3.1 Behavior tests and defect detection
 
-Test results and side effects, rather than copying the algorithm or only counting internal calls. Tests must survive a structural change that preserves behavior and fail when behavior is wrong.
+Derive assertions about results and side effects from the key behaviors in the design. They must detect incorrect behavior and allow internal changes that preserve it. Copying the algorithm or only counting internal calls cannot establish the expected business outcome.
 
 Keep evidence of the original failure and successful repair. Verify critical protection against a runnable incorrect version. A compilation failure is not proof that a behavior check detected the defect. Use mutation testing at milestones where applicable.
 
 ### 1.3.2 Evidence and test protection
 
-Record actual commands, exit codes, and raw logs. UI work needs corresponding real interactions and screenshots. Fast checks provide feedback. They do not replace full checks before merge, applicable runtime acceptance, or independent review in the standard workflow.
+Retain commands, exit codes and raw logs. For UI behavior, include corresponding interactions and screenshots. Record the applicable quick check, formal independent review, actual acceptance and pre-merge full check at their respective stages.
 
-Authors must not make checks pass by changing assertions, skipping tests, disabling rules, or raising limits. Explain every test change for separate review. Explain new exemptions and obtain approval where required. Missing evidence or an unrun required check prevents completion.
+Explain every test change. On a simple task that only adds effective assertions and preserves existing protection, the author reviews the change and runs the registered test-diff check. For changes to existing expectations, skipped tests or relaxed rules or thresholds, follow [implementation](3-workflow/3.5-implementation.md) and section 1.5.2. Pause actions that depend on missing required evidence.
 
-**In process · Long-term**: The diff gate registered during project adoption machine-enforces test protection; manual review still applies. Map actual commands to the project toolchain without requiring Bun or this repository's scripts. A missing required gate remains unconfigured, not replaced by manual approval.
+At adoption, register a test-diff check for the project toolchain. Run the machine check and applicable human review. Record an unavailable required check as unrun.
 
 ### 1.3.3 Root causes and related defects
 
 Before reproducing a defect, identify what the user needs to finish, through which entry point, and how to observe completion. If the failure affects their next action, include that action in acceptance. Trace how the error causes the user's task to fail and check which other entries rely on the same guarantee. Fix it within the existing responsibility when that is sufficient.
 
-Before judging causes, performance, or cost, first measure on real objects, record the numbers and the measurement method, and only then conclude or change anything; reproduce the defect, find the first incorrect operation, and check related paths. Explain why an added null check, retry, or default fixes the cause. Keep protection for legitimate failure states.
+Measure existing bottlenecks, performance and cost benefits on the actual subject and record the numbers and method. For a new capability, specify load, environment and target, and test assumptions that determine feasibility. Reproduce a defect, find the first wrong behavior and check related paths. Explain how any added null check, retry or default addresses the cause and protects legitimate failure states.
 
 Include recurring defects in periodic review and automate their detection where possible.
 
-After two substantive repairs based on the same premise fail, state that premise and test it with a minimal experiment per [measure before judging](#133-root-causes-and-related-defects) before continuing. This does not reset the rework budget. See [task-specific methods](3-workflow/3.5-implementation.md#351-task-specific-methods).
+After two substantive repairs based on the same premise fail, state the premise and test it in a minimal experiment. Continue under the original rework budget. See [task-specific methods](3-workflow/3.5-implementation.md#351-task-specific-methods).
 
 ## 1.4 Documentation and standard maintenance
 
@@ -105,7 +105,7 @@ Reviewers focus on design and correctness. Tools handle style. Repair false posi
 
 Configure these commands or verified equivalents when adopting the standard, and prove they work. Before writes, check scope, protected files, and forbidden directories. Run commit hooks normally. Push only with authorization.
 
-Routine checks for small changes may cover only the affected areas. The table still applies before merge. Keep the project's registered quick checks and pre-merge full checks separate. Do not bundle pre-merge full checks, including whole-repository coverage comparison, into write-time or commit-time quick checks. Run full checks under [integration](3-workflow/integration.md). Use [task classification](3-workflow/3.1-task-classification.md) to determine which tasks are simple. For rework and evidence reuse, follow [independent review](3-workflow/3.6-independent-review.md) and [records and evidence](3-workflow/evidence-retention.md).
+Run checks for the affected scope on a task branch. Before updating an integration target, run [trusted full checks](3-workflow/integration.md). For rechecks, use [evidence retention](3-workflow/evidence-retention.md) to establish whether an existing result still applies.
 
 ### 1.5.1 Selecting checks
 
@@ -140,7 +140,7 @@ Choose tools for actual project needs. Verify versions and options, prove reject
 
 ## 1.7 Manual review checklist
 
-Reviewers check each applicable item in the standard workflow and cite locations or evidence for the conclusion, blockers, and unverified items in the existing task record. Use [independent review](3-workflow/3.6-independent-review.md#approval-and-blockers) to determine approval and blockers. Style suggestions are nonblocking. Resolve failures in required automated checks. Simple tasks need no separate review.
+For formal work, the reviewer selects the questions relevant to the behavior and impact. Record the conclusion, blockers, required but unverified items and evidence in the original task record. Apply [independent review](3-workflow/3.6-independent-review.md#approval-and-blockers) to decide approval. Style suggestions are optional. Resolve failed mandatory checks.
 
 1. The change serves the current requirement without hypothetical features.
 2. Interfaces are clear and hide implementation details from callers.
@@ -150,18 +150,18 @@ Reviewers check each applicable item in the standard workflow and cite locations
 6. Tests cover side-effect retries and recovery. Unknown results are queried first.
 7. Tests detect incorrect behavior. Critical incorrect versions can run.
 8. Actual commands, exit codes, raw output, and applicable UI evidence exist.
-9. Original tests and assertions remain protected. Test changes receive separate review, and reductions have approval.
+9. Each test change has a rationale and its existing protection has been checked. Changes to existing expectations or weaker guarantees have the required approval and review.
 10. Defects have reproduction, root-cause analysis, and related-path checks.
 11. Current decisions are documented and superseded decisions no longer guide execution.
 12. Checkable defects have automation tasks. Other findings have specific reasons why automation is unsuitable.
 
 ## 1.8 Milestone checks
 
-At each milestone, run full checks for the current version. Review dependencies, mutation testing, duplication and complexity changes, stale documents, exemptions, recurring defects, and four task metrics: rework count, review findings, post-merge regressions, and duplicate-code growth. In the execution contract, record 3–5 architecture health checks, comparison baselines and measurement rules in the same [periodic checklist](4-periodic-review.md#41-scheduled-checks). Section 1.5 uses that checklist for scheduled checks.
+Run full checks for the milestone version. Use the [periodic checklist](4-periodic-review.md#41-scheduled-checks) in the project execution contract to check dependencies, mutation tests, duplication and complexity, stale docs, exemptions and recurring defects. Summarize rework, review finding count, post-merge regressions and growth in duplicated code. Register 3–5 architecture checks, their baselines and measurement rules in the same checklist.
 
 Keep unrun checks pending and unknown data unknown. Repair and recheck ordinary low-risk findings directly. Use a task brief and the main workflow for other findings.
 
-**Key checkpoint · Long-term**: Projects agree and record a mutation survival rate threshold (the share of mutants that no test kills) for key modules when adopting the standard. Exceeding the threshold requires a task brief that adds tests; do not clear the failure by relaxing the threshold, and any relaxation still needs requirements-owner approval. Mutation tools are project dependencies and go through dependency approval at adoption.
+At adoption, agree on a mutation survival threshold for key modules and obtain the required dependency approval for the tool. Survival rate is the share of mutants that tests do not detect. If the rate exceeds the threshold, open a task to add tests. Relaxing the threshold requires requirements-owner approval.
 
 ## 1.9 Sources and applicability
 

@@ -37,11 +37,11 @@ Project rules add or strengthen requirements. Exceptions need exact requirements
 | Product/plan authority | <goal documents, module versions, historical boundary> |
 | Prohibitions and authorization | <real data, credentials, network, install, Git operations, exact approvals; no expansion> |
 | Roles and skills | <implementation/review/coordination, disabled executors, actual models, quota checks> |
-| UI applicability | <map [5.8.1 through 5.8.11](../../references/standard/5-interaction-and-interface/5.8-ui-acceptance.md) to project requirements and evidence. Use defaults for gaps. List old/new, risks, replacement protection, and approval before reducing requirements> |
+| UI applicability | <Record project-specific requirements and evidence locations under [UI acceptance](../../references/standard/5-interaction-and-interface/5.8-ui-acceptance.md). Use defaults for gaps. Record old and new requirements, risks, replacement safeguards and requirements-owner approval for a reduction.> |
 | Standard and method resources | <accessible main entry and every standalone skill, adopted identities, dependencies, and licenses; no sibling skill or maintainer-local path dependency> |
-| Verification commands | <actual quick, affected, and full commands and scope; test-diff protection, static/public/native/real-service behavior; trusted toolchain and comparison-baseline origins; coverage baseline, scope, trusted decision point, and applicable hard thresholds or approved rules for retired behavior; gaps are not run, never an empty successful check> |
+| Verification commands | <Quick, affected and full commands and scope, test-diff protection, applicable real entry points, trusted toolchain and baseline. Record coverage scope, behavioral review of diagnostic differences and registered hard thresholds. Mark missing required evidence pending.> |
 | State-model review | <section 3.2.1 applicability, statechart/TLC entry, plan/model records, chart-review owner, implementation counterexamples> |
-| Continuous production deployment, where applicable | <existing release procedure, owner and record; exact artifact, configuration and authorization; initial actual exposure, applicable sample, observation window, signals and thresholds; pause conditions, query for unknown outcomes, containment or compatible recovery rehearsal, and evidence for restored behavior, affected data and external effects. See [verification and acceptance](../../references/standard/3-workflow/3.7-verification-and-acceptance.md)> |
+| Changes affecting production | <For manual or automated changes affecting real users, production data or external systems, identify the release entry, owner, artifact, configuration and authorization. Record initial exposure, sample, window, signals, stop conditions, result lookup, containment or recovery rehearsal, and rechecks of behavior, data and external effects. See [verification and acceptance](../../references/standard/3-workflow/3.7-verification-and-acceptance.md).> |
 | Task classification and checks | <criteria for handling simple tasks directly, one formal-task record and non-author primary reviewer, applicable prior review, models and actual acceptance, and approved project trials> |
 | Writers | <single owners of shared interfaces, generated content, locks, aggregate state> |
 | Git/checkouts | <per the [collaboration standard](../../references/standard/6-version-control.md), record branches and their writers, commit format and language, merge method, actual approval accounts, tag and evidence retention, cleanup and history exceptions. Refer to Verification commands for checks and the next row for targets and authorization. State platform gaps and replacement safeguards> |
@@ -57,7 +57,7 @@ Project rules add or strengthen requirements. Exceptions need exact requirements
 - <Responsibilities, dependency rules, invariants, and current approved decisions>
 - <Dependency guard, actionable errors, 3–5 architecture checks with baselines/limits, milestone security scan, tool choice without forced installation>
 - <Milestone/interval, review owner, findings, task creation, main-workflow repair, return and recheck>
-- <Four task metrics and new-check tasks/limitations, mandatory registration by a second similar reviewer finding>
+- <Periodic quality data and sources. Combine duplicate reports of one incident. A separate incident with the same failure mechanism requires checking the existing prevention task or the documented automation limit.>
 - <Long-term and temporary requirements, native-equivalent/repeated-live/approval removal conditions>
 
 ## Exceptions

@@ -15,5 +15,4 @@ Add applicable lessons to the original task or phase record under [standard main
 - Category: <long-term requirement / temporary measure; split mixed rules>
 - Architecture prevention and post-merge regressions: <facts, check, original failure, repair task>
 - Temporary-measure removal: <native equivalent, predetermined repeated live checks and evidence, and exact owner approval. Replay the original fault and valid paths. Where applicable, verify status lookup and recovery after interruption. Retain the measure if any condition is missing>
-- Quality metrics: <rework, review findings, post-merge regressions, duplicate growth; unknown where unavailable>
-- New-check record: <defect class/count/source, automation task or specific limitation; must exist by the second reviewer finding; original defect rejected, normal case accepted, activation status and observed prevention, independent review and evidence link>
+- Prevention check: <Combine reports and evidence for the same incident. At the second distinct incident with the same failure mechanism, reference the prevention task or the specific automation limitation. Link failing and valid examples, independent review and the result of enabling the check.>

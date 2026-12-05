@@ -12,15 +12,13 @@ Use two task types: simple and formal. Handle a simple task directly when the go
 
 Use the formal route for tasks that do not qualify as simple. Only formal tasks follow the standard workflow. Derive the necessary design, prior review, models, checks and actual acceptance from the change. One non-author primary reviewer checks the exact candidate.
 
-For a simple task, run necessary checks, update affected docs, and complete applicable Git closeout. For an authorized ordinary local commit, use the [commit procedure](references/standard/6-version-control/6.3-staging-and-commits.md) or the short steps in the skill entry. For integration, remote delivery, release, tagging, deployment, installation, or further closeout details, read [Git closeout](references/standard/3-workflow/3.8-integration-and-completion.md#git-closeout). Briefly report results and unverified limits. Reserve the full workflow, capability index, and task brief for formal work as applicable. If simple-task conditions cease to hold, stop affected writes, switch to the formal workflow, and invalidate affected evidence. Investigate unknown impact and stop actions lacking authorization. Stricter project rules and trusted full checks before integration still apply.
-Regressions or repeated failure require the standard workflow and inclusion in quality statistics.
+For simple tasks, run the necessary checks, update affected documentation, and report results and limits. Follow the [commit procedure](references/standard/6-version-control/6.3-staging-and-commits.md) for an authorized local commit. For integration, remote delivery, release, installation or deployment, follow [Git closeout](references/standard/3-workflow/3.8-integration-and-completion.md#git-closeout). If impact exceeds the original scope, pause affected writes, investigate, reclassify and update the evidence.
+Classify failures by cause. Escalate to the formal route and quality statistics for a confirmed regression or repeated failure of the same behavior after substantive repair. Environment failures consume budget and leave required checks pending. For a planned negative test, confirm that the intended assertion failed.
 <!-- devnorm:condition:simple-route:end -->
 
 ## Current action
 
-For simple tasks, make the local change, run applicable checks, then close out.
-
-For formal tasks, start with [planning](references/standard/3-workflow/3.3-task-planning.md) and determine [prior review](references/standard/3-workflow/3.2-requirements-and-design.md#design-and-test-design-review). Complete it before implementing changes to critical guarantees or irreversible effects. Read the current stage: [implement](references/standard/3-workflow/3.5-implementation.md), [review](references/standard/3-workflow/3.6-independent-review.md), or [verify](references/standard/3-workflow/3.7-verification-and-acceptance.md). Use the [method index](references/methods/README.md) when needed.
+For formal tasks, define [critical behaviors and criteria](references/standard/3-workflow/3.2-requirements-and-design.md#design-and-test-design-review) in the existing [task record](references/standard/3-workflow/3.3-task-planning.md). Obtain prior non-author review for material changes to core journeys, commitments or critical guarantees, or for irreversible real effects. Read the current stage: [implementation](references/standard/3-workflow/3.5-implementation.md), [review](references/standard/3-workflow/3.6-independent-review.md) or [acceptance](references/standard/3-workflow/3.7-verification-and-acceptance.md). Use the [method index](references/methods/README.md) as needed.
 
 ## Closeout
 

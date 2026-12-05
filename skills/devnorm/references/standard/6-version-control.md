@@ -1,10 +1,10 @@
 # 6. Git and GitHub collaboration
 
-Read this chapter for staging, commits, branches, pushes, pull requests (PRs), merges, or history editing. It applies throughout the [development workflow](3-development-workflow.md) without adding a stage. Simple low-risk tasks may still proceed directly, without a mandatory new branch, PR, or review.
+Use this chapter for staging, commits, branches, pushes, pull requests (PRs), merges and history changes throughout the [development workflow](3-development-workflow.md). Simple tasks can proceed directly. Use branches and PRs according to project needs.
 
 ## 6.1 Scope and project policy
 
-Protect existing work, follow authorization, check the exact version, and retain traceable results. Recommendations apply where a project has no existing convention. Record project choices once in the [adoption template](../../assets/templates/project-adoption.md); tasks record only their differences. Stricter project rules still apply. Exceptions to common safeguards follow section 2.1.
+Protect existing work, verify the actual version and authorization, and retain traceable results. Record project policy in the [adoption template](../../assets/templates/project-adoption.md) and task-specific differences in the task record. Use existing policy first and the recommendations below where needed. Projects may tighten requirements. Follow section 2.1 for exceptions to common safeguards.
 
 | Project policy | Recommendation or selection criteria |
 | --- | --- |

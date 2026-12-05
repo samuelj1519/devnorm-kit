@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "devnorm-sources",
-  "candidateHash": "5c1219da7c17a4259dce51cb77c6394adc1b4017c334d42d97e898d025e6203d",
+  "candidateHash": "d55326c97d47f2cc37fd0104c4d60498f5fa9be856090757e9768843c583d60c",
   "purpose": "public",
   "sources": [],
   "adaptations": [],
@@ -13,7 +13,7 @@
     },
     {
       "path": "project/delivery/entry/SKILL.md",
-      "hash": "2faec135984feae4e428807f6e1b688f59b0303db8987a9217630434040b2a90",
+      "hash": "346de7c2711da6ae7ea3ab23d579d36060ad24e58cec1452291996e2ec2d7c2e",
       "mode": "0644"
     },
     {
@@ -40,8 +40,8 @@
         "source": "delivery/entry/SKILL.md",
         "translated": "delivery/locales/en/entry/SKILL.md",
         "output": "SKILL.md",
-        "sourceHash": "2faec135984feae4e428807f6e1b688f59b0303db8987a9217630434040b2a90",
-        "translatedHash": "0784b651041928dbf66d1e8ed333bf26f396fd31b1e79a5c98a1214db8270c1b"
+        "sourceHash": "346de7c2711da6ae7ea3ab23d579d36060ad24e58cec1452291996e2ec2d7c2e",
+        "translatedHash": "1b74e22329b8f70cc7c4bc6ce4d92272f6e030bbfd5df252c2623267eab63561"
       },
       {
         "source": "delivery/methods/source-maintenance/METHOD.md",

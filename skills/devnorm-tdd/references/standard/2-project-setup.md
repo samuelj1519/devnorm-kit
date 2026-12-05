@@ -4,9 +4,9 @@ Check this chapter when first adopting the standard, changing its version, or ch
 
 ## 2.1 Standard version and project rules
 
-The common standard defines collaboration, authorization, verification, and delivery. Project rules define product facts, commands, role limits, runtime, and cleanup. Task briefs fix the task's exact input, files, people or agents, checks, and authorization.
+The common standard covers collaboration, authorization, verification and delivery. Project rules specify product facts, commands, responsibilities, environment and cleanup. Task records identify the exact inputs, files, executor, checks and authorization.
 
-Project rules record the outcome users or callers need, the hard constraints and acceptance criteria, and applicable default methods. Formal tasks apply those rules and add the current goal, trade-offs and verification approach to the existing task record. When goals conflict, compare options under chapter 1. The authorized owner decides whether to change a hard constraint already promised.
+Project rules specify user goals, hard constraints, acceptance criteria and default methods. For formal tasks add the current goals, trade-offs and verification method. Compare conflicting goals under chapter 1. Refer changes to existing hard constraints to the authorized owner.
 
 Project rules may add or strengthen requirements. For an exception, record the conflicting clause, reason, exact scope, risks, replacement checks, expiry, and revocation. Obtain requirements-owner approval. One project's permission does not authorize another project. Apply existing exact approvals within their original scope.
 
@@ -14,9 +14,11 @@ Reference the [standard](README.md) from `AGENTS.md` or an equivalent entry. Rec
 
 ## 2.2 Plans and architecture decisions
 
-Maintain a complete current plan so implementers can find the goals, scope, interfaces, states, failure handling and recovery in one version. When a prototype or detailed design changes requirements, write the confirmed decisions into the plan first, state their scope, and update the task, implementation, and tests.
+The current plan identifies goals, scope, interfaces, states, failure and recovery behavior. When a prototype or detailed design changes requirements, update the plan with the confirmed decision and scope before updating tasks, implementation and tests.
 
-Record key architecture choices in a [decision record](../../assets/templates/architecture-decision.md) approved by the requirements owner. Provide only current decisions relevant to the task. For a missing version, obsolete goal, or conflicting decision, stop the affected action. The coordinator presents the differences to the authorized decision-maker. Continue other authorized work.
+Refer changes to approved decisions, product commitments, trust boundaries, write ownership, migration or rollback responsibilities, or authorized resources to the authorized owner. Record key architecture choices in a [decision record](../../assets/templates/architecture-decision.md) approved by the requirements owner. The implementer may make reversible engineering choices within the approved contract and authorization.
+
+Give implementers the current relevant decisions. If a version is missing, the goal is obsolete or decisions conflict, the coordinator presents the differences to the authorized owner. Pause affected actions and continue independent authorized work.
 
 ## 2.3 Tooling and environment
 
@@ -28,7 +30,7 @@ Follow the [Git collaboration standard](6-version-control.md) for Git operations
 
 ## 2.4 Task records and evidence
 
-Read the task brief, project prohibitions, and one or two related records. Avoid repeatedly loading unchanged standards or shared material. Read full plans and full approval requests rather than summaries alone. Save long output within task scope. Report conclusions, commands, exit codes, blockers, and evidence paths in conversation.
+Read the task record, project prohibitions and relevant topic records, usually one or two. Read the relevant full plan and approval request. Reference unchanged standards and records. Save long output in an authorized directory and report results, commands, exit codes, blockers and evidence locations.
 
 Use [records and evidence](3-workflow/evidence-retention.md) to plan how to record, retain and reuse evidence.
 

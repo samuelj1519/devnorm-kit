@@ -4,7 +4,7 @@ Maintain the current plan under the [workflow](../../references/standard/3-devel
 
 ## Current decision (<version>, <date>)
 
-<Incorporate confirmed changes into the current plan so implementers can find the complete goal, scope, decisions, state owners, interfaces and data, failure handling, unknown outcomes and recovery in this version. Keep prior decisions in their original records.>
+<Identify the user, situation, task, current obstacle and expected improvement. State the scope, applicable product principles, known facts and constraints.>
 
 - Standard: <approved DevNorm version and package artifactHash or source commit>; project rules: <path and version>
 - Status: <approved / pending / draft>; approval source and scope: <exact reference or unknown>
@@ -12,11 +12,11 @@ Maintain the current plan under the [workflow](../../references/standard/3-devel
 
 ## Contracts
 
-<Reason, behavior protection, inputs, outputs, errors, exclusions, cross-module dependencies, and owner for each decision.>
+<Explain each decision. For product trade-offs, compare the steps, feedback and recovery on the same user path. Identify ownership of state and writes, affected interfaces, and handling for failures and unknown outcomes.>
 
 ## Verification and unresolved issues
 
-<Key commitments, actual paths, violations, pass criteria, original evidence and owners. For compatibility or recovery, name supported parties, formats and mixed-version reads and writes. For a shared hot path, record load, baseline and regression criteria.>
+<For each new, changed or retained critical behavior, record starting conditions, action, expected results and effects, observation point and stage requiring evidence. Identify relevant data and versions for compatibility or recovery, and the load, environment and threshold for a performance target. Verify assumptions that determine whether work can start. Add actual evidence to this record as it becomes available.>
 
 ## State modeling and design review
 

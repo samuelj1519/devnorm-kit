@@ -2,7 +2,7 @@
 
 Use [task classification](3-workflow/3.1-task-classification.md) to select a workflow. Locate the current stage in the [overview](3-workflow-overview.md). Complete [project setup](2-project-setup.md) for a new adoption.
 
-For formal tasks, follow the evidence dependencies in sections 3.2 through 3.8. Complete applicable design, test design and state-model review before the affected implementation. After self-check, hand over the exact candidate. Proceed with review, acceptance and integration as their dependencies allow. Set limits on waiting and rework under [task planning](3-workflow/3.3-task-planning.md) before starting. At the limit, preserve progress, notify the coordinator, stop and report `BLOCKED`. Send approval decisions to the requirements owner. Before resuming, recheck versions, inputs and permissions, then continue from the same step within the original authorization.
+Formal work follows evidence dependencies. Design approval allows dependent implementation. Implementation review checks the candidate against the plan. Acceptance confirms users can finish the task in the agreed environment. Integration checks the exact target and candidate. Record pass, failure or pending for each applicable stage and share valid evidence. When the agreed waiting or rework limit is reached, record `BLOCKED`, notify the coordinator and keep the recovery conditions.
 
 ## 3.1 Task classification
 
@@ -10,7 +10,7 @@ Decide whether the change can proceed directly. If impact is unknown, pause affe
 
 ## 3.2 Requirements and design
 
-Determine impact, design and acceptance criteria. Check whether critical guarantees are affected and which implementation needs prior review. [Requirements and design](3-workflow/3.2-requirements-and-design.md) · [Design and test design review](3-workflow/3.2-requirements-and-design.md#design-and-test-design-review)
+Define critical behaviors, expectations and verification methods. Identify the design decisions that require prior non-author review. [Requirements and design](3-workflow/3.2-requirements-and-design.md#design-and-test-design-review)
 
 ### 3.2.1 Plan state modeling and review
 

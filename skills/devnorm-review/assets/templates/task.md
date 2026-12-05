@@ -7,7 +7,7 @@ Use under the [development workflow](../../references/standard/3-development-wor
 - Status: <pending / active / independent review / recheck / approval / completed scope>
 - Standard: DevNorm <approved version> at <package artifactHash or full source commit>; project rules: <path/version>
 - Task type: <design / prototype / implementation / review / recheck / integration>
-- Change impact  <changed contracts or critical guarantees, evidence of recoverability and checks, applicable prior review, and classifier. Investigate unknown impact first>
+- Change impact: <affected core user workflow, product commitment, contract or critical guarantee, evidence of impact and recoverability, applicable prior review>
 - Checks: <link the [verification plan](#verification-plan), stricter project rules and any applicable exception approvals>
 - Milestone: <name/boundary or N/A>
 - Implementer: <one role/session>; primary reviewer: <non-author ID; fresh first review, then continuation; or pending assignment>
@@ -23,12 +23,11 @@ Use under the [development workflow](../../references/standard/3-development-wor
 - Architecture/current decisions: <paths, hashes, approval scope>
 - Plan state review: <section 3.2.1 applicability, plan/model versions, TLC and chart review; complete applicable checks before implementation dispatch>
 - Rework/wait limits: <agree rounds, runtime, and resources beforehand; failures/timeouts/recovery/replacements accumulate; no copied model-example budgets>
-- Architecture/security: <milestone 3–5 health checks, commands, owner; identify missing configuration>
 - Test changes: <none or location/reason/original protection; preserve protection and review separately>
 
 ## Goal and scope
 
-<Goal, failures, unknown results, recovery, observable acceptance, exclusions.>
+<User or caller, actual task, current obstacle, intended improvement, applicable product principles and scope.>
 
 ## Integration contracts
 
@@ -47,27 +46,24 @@ The coordinator defines:
 
 ## Verification plan
 
-Use [task planning](../../references/standard/3-workflow/3.3-task-planning.md) and the [check schedule](../../references/standard/1-principles.md#15-automated-check-schedule) to determine the check scope. At design review, record key commitments, scenarios, observations, expected results and environment. Identify contracts to check early and quick checks for task-branch commits. Record the command, pass condition and owner for each subtask or group in the table, then add actual evidence after implementation. Record applicable [call-path checks](../../references/standard/3-workflow/3.5-implementation.md).
+Use [task planning](../../references/standard/3-workflow/3.3-task-planning.md) to choose scenarios for new, changed and retained critical behavior. Before implementation, agree on the initial conditions, action, expected results and side effects, observation point and stage requiring evidence. Record the command, pass condition and owner for each subtask or shared constraint. Add actual evidence to the same row.
 
 Use applicable [task-specific methods](../../references/standard/3-workflow/3.5-implementation.md#351-task-specific-methods). Record a refactor behavior baseline, batch sample, or performance comparison only when applicable. For observable uncertainty, record a minimal experiment's input, expectation, and observation.
 
-| Required behavior/risk | Method | Exact command/action and expectation | Owner/log |
+| Critical behavior and conditions | Action and observation point | Expected result, side effects or prohibited outcome | Required stage, owner and evidence |
 | --- | --- | --- | --- |
-| <scope/version/permission/sample> | Constraint | <command/exit> | <role/path> |
-| <normal/boundary/failure/recovery> | Empirical | <public result, sample, actual side effects> | <role/path> |
-| <old defect/protection> | Empirical | <runnable incorrect version fails, repair passes, or N/A reason> | <independent source/build directories> |
-| <plan state/implementation mapping> | Formal and empirical | <review, properties, mapping, executable counterexamples/replay, or N/A> | <owner/path> |
-| <trusted full checks before updating the integration target (when applicable)> | [Integration](../../references/standard/3-workflow/integration.md) | <trusted entry point, full-check command, fixed target baseline and exact tested tree> | <one initiator, run or shared result location, and reason for any rerun> |
-| <UI/real host/actual artifact> | Empirical | <pointer/keyboard/focus/scroll, platform/prototype comparison, or N/A> | <role/path> |
+| <user situation or caller subject to the constraint> | <real action, command or assertion> | <observable differences between success, failure and recovery> | <implementation review or actual acceptance, exact inputs, actual result and raw log> |
 
-For UI, record applicability, requirement, result, evidence, and repair task for [5.8.1 through 5.8.11](../../references/standard/5-interaction-and-interface/5.8-ui-acceptance.md). Use defaults for missing project requirements, explain N/A, and mark unrun checks `not_run`.
+For defects and critical protections, keep applicable faulty examples and replay results after repair. For applicable models, record property checks, code correspondence and public-entry replay. Before updating an integration target, use [integration](../../references/standard/3-workflow/integration.md) to record the exact combination, full-check command, one initiator and trusted result.
+
+For UI work, map the applicable [acceptance checks](../../references/standard/5-interaction-and-interface/5.8-ui-acceptance.md) to affected user paths and share evidence where valid. Explain inapplicable scope and mark required unrun checks `not_run`.
 
 Obtain approval for additional check reductions. For real models or real data, record authorization, usage counts, input and output limits, timeout and how failures count. Without authorization, use fictional samples or test substitutes.
 
 ## Independent review and acceptance
 
-- <One non-author primary reviewer, fresh first review then continuation; applicable rules, complete semantic unit, personally run critical behavior; attributed conclusions/evidence allowlist in original record; replace after implementation edits>
-- <PASS criteria, required-unrun stop point, applicable P0/P1/behavior blockers; exact approval for any review waiver>
+- <Reviewer, independence, critical paths run personally, executor of cited results and exact tested version.>
+- <Record separate decisions for design, implementation, actual acceptance and integration, with the evidence for each. A mandatory violation or failed required check fails the stage. Missing required evidence leaves it pending.>
 - <Recheck owner, exact combined tree, local integration scope, recheck after source/environment change or conflict>
 - <Separate delivered artifact, native app, real backend, and model checks; keep missing execution not_run>
 
@@ -80,14 +76,7 @@ Obtain approval for additional check reductions. For real models or real data, r
 - Stop conditions: <scope/version conflict, missing dependency, uncertain identity, unknown side effect, failed checks or isolation>
 - GUI authorization: <project per-action CUA scope or N/A; no automatic renewal>
 
-## Periodic review and metrics
-
-- Origin: <ordinary work or review finding ID; reclassify review repairs>
-- Rework/review findings: <actual counts or unknown>
-- Post-merge regressions/observation: <count or unknown, linked repair tasks; do not rewrite old PASS>
-- Duplicate-code growth: <baseline, current value, tool, or unknown>
-- Dependency/architecture rejection: <edge, check, repair, original failure/recheck>
-- Temporary-measure removal proposal: <native equivalent, predetermined repeated-live criteria/evidence, exact approval; retain incomplete requirements>
+For work arising from a periodic review, link the original finding and follow-up. Aggregate quality measures under [periodic review](../../references/standard/4-periodic-review.md).
 
 ## Acceptance result
 
@@ -97,8 +86,7 @@ Obtain approval for additional check reductions. For real models or real data, r
 - Unrun/unknown/N/A: <item, reason, effect, next owner>
 - Outcome/next step: <verified scope, pending approval/integration/delivery>
 - Temporary resources: <actual cleanup, retained items, owners>
-- Lessons: <symptom, cause, protection, source, applicability, pending verification; or no new findings>
-- New-check registration: <class/count/source, automation task or specific limitation; required by the second similar reviewer finding; old error rejected, normal accepted, independent review, evidence>
+- Lessons: <For a fault or recurring problem, use [lessons](lessons.md) to record its failure mechanism and prevention check.>
 
 Update owner and progress when executors change. Link original logs.
 
@@ -114,4 +102,4 @@ After a plan changes implementation, acceptance, or permissions, record the new 
 
 ## Applicable pre-implementation review
 
-When section 3.2 requires prior review of the current increment, record the exact design, architecture and test design inputs, reviewer, conclusion, blockers and actual review evidence before substantive implementation. Check data ownership, async changes, validation at final commit, and the initial, failure and retry paths. Record expected results, observable side effects and evidence for affected guarantees. Implementation review cannot retroactively satisfy this step. Direct low-risk tasks need no brief.
+When a change affects a core user workflow, product commitment or critical guarantee, or introduces irreversible real effects, obtain non-author review first under [requirements and design](../../references/standard/3-workflow/3.2-requirements-and-design.md). Reference the exact design, applicable architecture, test design, conclusions and open issues in this brief. Start dependent implementation after blockers are resolved.
