@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "devnorm-design",
-  "candidateHash": "d55326c97d47f2cc37fd0104c4d60498f5fa9be856090757e9768843c583d60c",
+  "candidateHash": "6b0027f18207666a8d0877c7131df8082654f5250a67459033a232ee4a4ddc44",
   "purpose": "public",
   "sources": [
     {
@@ -1424,7 +1424,7 @@
     },
     {
       "path": "project/delivery/entry/SKILL.md",
-      "hash": "346de7c2711da6ae7ea3ab23d579d36060ad24e58cec1452291996e2ec2d7c2e",
+      "hash": "fe610aaa781312f50de02b8a2e8b3601f282c1d731d97751a67418d50d941028",
       "mode": "0644"
     },
     {
@@ -1534,7 +1534,7 @@
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/3.3-task-planning.md",
-      "hash": "0a312b26ddbc21b511b729558bc58185bc67fc6c75ced402a6e91b927e69cb5c",
+      "hash": "52ba2b47b62b5340201c8eac22df5341025d4b7640b23174b4528911f258b984",
       "mode": "0644"
     },
     {
@@ -1544,12 +1544,12 @@
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/3.5-implementation.md",
-      "hash": "7237d2dbb43646fd5c11a7f54264c4998496716fe6ce3dcb70278e953e4736e3",
+      "hash": "b568f841e0f6c00413254567e611f12702b9bebb4d3605d043777ed9e6fd8ff5",
       "mode": "0644"
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/3.6-independent-review.md",
-      "hash": "4062f5a80760fa0eab4d5736b3287d5f7e07fdb537372e3e94ff2f1de5dc816d",
+      "hash": "e472fcdd1c1aa9ed2e79b2f92b5677242ad3bead58b24a621bd9511e8e683d53",
       "mode": "0644"
     },
     {
@@ -1564,7 +1564,7 @@
     },
     {
       "path": "project/delivery/locales/en/standard/3-workflow/evidence-retention.md",
-      "hash": "3c9f708a98ad1eb80a57e26a30e370b493ba5d7bc1af0754bdbf146d76d840a2",
+      "hash": "d5e593a1d7504ed0cd89a1b67dda6b783dbd860c4afabab924baabd220d90e8e",
       "mode": "0644"
     },
     {
@@ -1669,7 +1669,7 @@
     },
     {
       "path": "project/delivery/locales/en/standard/README.md",
-      "hash": "b65a1850a24222d14ae5b7a76a2dcd2763097f6b66c31275a4576add71110574",
+      "hash": "925843891e02d7c849d68e122bfbdcac0ada1d780f1c1268c345df98bcc3a799",
       "mode": "0644"
     },
     {
@@ -1693,6 +1693,11 @@
       "mode": "0644"
     },
     {
+      "path": "project/delivery/locales/en/templates/examples/upgrade-checks.md",
+      "hash": "ae9aa2fa7f343fea521a9b9cd644e831bf1eeff48f157664aab80c95a4cf7f38",
+      "mode": "0644"
+    },
+    {
       "path": "project/delivery/locales/en/templates/lessons.md",
       "hash": "c86417bd2dd96473f8246e4f3668605ceb8037d488f8a05310830478df9037b9",
       "mode": "0644"
@@ -1704,7 +1709,7 @@
     },
     {
       "path": "project/delivery/locales/en/templates/project-adoption.md",
-      "hash": "d004f5c462c9d0146b5d982ede47f30f5613fe4d546baa1ca5dff251105186e0",
+      "hash": "7bbcc737240d67349cb17e1402b7d997cc1945b99480ce678583302135b73af2",
       "mode": "0644"
     },
     {
@@ -1714,12 +1719,12 @@
     },
     {
       "path": "project/delivery/locales/en/templates/task-short.md",
-      "hash": "3f2d53798eaa2c9fb5a43ce6c10b6febb8386b98b5e6d97c4a717758c9c6c5d6",
+      "hash": "8f058f127e0b44bcdc8cfe34d495463e3174d53bd916fc5bbeec9b29816af75f",
       "mode": "0644"
     },
     {
       "path": "project/delivery/locales/en/templates/task.md",
-      "hash": "524ac8eaa682abd6255564ea5006c596d34d72c635c4da99cb2f5fa3b2f39322",
+      "hash": "95fe1ec667bec617c4611938d4aa7ff9e9b603d2aea0cd46d203fc1afd92698d",
       "mode": "0644"
     },
     {
@@ -1824,7 +1829,7 @@
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/3.3-\u4efb\u52a1\u5b89\u6392.md",
-      "hash": "80726aa645a4ad162b21e6c639af3336aaaf05da651bccb5a0ea6043e74cb44d",
+      "hash": "418d20cafdca49a3064d23041a485333ba7f4c610b1877cafec3fccdb39908dd",
       "mode": "0644"
     },
     {
@@ -1834,12 +1839,12 @@
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/3.5-\u5b9e\u73b0\u4e0e\u81ea\u68c0.md",
-      "hash": "b53b6140fdad6f4b8c63767c95b693265b2b9a7c6c233164879e738ec9103212",
+      "hash": "544aa2c785ba21bea395f4e42fc8fff0098dd94dd10d16b8c676a3a6ffc094d9",
       "mode": "0644"
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/3.6-\u72ec\u7acb\u590d\u6838.md",
-      "hash": "84eb812250f9f4acbbeb0db282a9b95c8c2c956bb911f963d6a995575284f26a",
+      "hash": "dd07e8c2abd78d2c341424cbd04458dce72294f0e1e8ceeee61b378d387335cd",
       "mode": "0644"
     },
     {
@@ -1864,7 +1869,7 @@
     },
     {
       "path": "project/standard/3-\u5f00\u53d1\u6d41\u7a0b/\u8bc1\u636e\u4fdd\u7559.md",
-      "hash": "b171103c3ada7883f3da2f7e7ab9a46fa82afbc9acf7799c087abc9081f7a01d",
+      "hash": "dfcc6982387c3b3d08387b1ae26d7461bc83deb69d2d118e2db65b48bbf1aa1d",
       "mode": "0644"
     },
     {
@@ -1964,7 +1969,7 @@
     },
     {
       "path": "project/standard/README.md",
-      "hash": "4f83d1ae15020273fabbf67a6bb606d94982007540b942aa6e20f6808cffcdf4",
+      "hash": "3dbf6ef02dfac560f109af9a6f34f630fddbaf0f50666786e34860cdaa054ce4",
       "mode": "0644"
     },
     {
@@ -1998,8 +2003,13 @@
       "mode": "0644"
     },
     {
+      "path": "project/templates/examples/upgrade-checks.md",
+      "hash": "54e2421a4ee058c4bdeb0395a006e13e6f0af86f205c6c5c0f437c8fbfa65cb8",
+      "mode": "0644"
+    },
+    {
       "path": "project/templates/\u4efb\u52a1\u5355.md",
-      "hash": "ae2ab0125700394ccf5dc173bc4fed8a18abfe535f11138e47d47312b4e8af98",
+      "hash": "a0798112b04a92bc6888d1b95acaa0b7e983ec9c673dcbbd036ec7aaaa545bc3",
       "mode": "0644"
     },
     {
@@ -2024,7 +2034,7 @@
     },
     {
       "path": "project/templates/\u7b80\u4efb\u52a1\u5355.md",
-      "hash": "87a8a79d827dbc45d9b23ee14d0586b4b8c6285cf16cbfa31239c7f70a3418a5",
+      "hash": "22e19ba0463e6f481b0ff19d1d25b509f404f40003525b92ab78e0d742f04691",
       "mode": "0644"
     },
     {
@@ -2034,7 +2044,7 @@
     },
     {
       "path": "project/templates/\u9879\u76ee\u63a5\u5165.md",
-      "hash": "c0a9e586324c7c16ab96949bb08678edd8734c4c95a2c72bd4358fbd480cf0d2",
+      "hash": "4468866d0abdf35afca35d0b0689f4ae3f24b138ecd4cea9f95bf9353afa859d",
       "mode": "0644"
     },
     {
@@ -2326,8 +2336,8 @@
         "source": "delivery/entry/SKILL.md",
         "translated": "delivery/locales/en/entry/SKILL.md",
         "output": "SKILL.md",
-        "sourceHash": "346de7c2711da6ae7ea3ab23d579d36060ad24e58cec1452291996e2ec2d7c2e",
-        "translatedHash": "1b74e22329b8f70cc7c4bc6ce4d92272f6e030bbfd5df252c2623267eab63561"
+        "sourceHash": "fe610aaa781312f50de02b8a2e8b3601f282c1d731d97751a67418d50d941028",
+        "translatedHash": "7b96ae3f9bfea017ef322789c4109f33434038e4857633de0747bce87aab0984"
       },
       {
         "source": "delivery/methods/actual-verification/METHOD.md",
@@ -2543,15 +2553,15 @@
         "source": "standard/README.md",
         "translated": "delivery/locales/en/standard/README.md",
         "output": "references/standard/README.md",
-        "sourceHash": "4f83d1ae15020273fabbf67a6bb606d94982007540b942aa6e20f6808cffcdf4",
-        "translatedHash": "b65a1850a24222d14ae5b7a76a2dcd2763097f6b66c31275a4576add71110574"
+        "sourceHash": "3dbf6ef02dfac560f109af9a6f34f630fddbaf0f50666786e34860cdaa054ce4",
+        "translatedHash": "925843891e02d7c849d68e122bfbdcac0ada1d780f1c1268c345df98bcc3a799"
       },
       {
         "source": "templates/\u4efb\u52a1\u5355.md",
         "translated": "delivery/locales/en/templates/task.md",
         "output": "assets/templates/task.md",
-        "sourceHash": "ae2ab0125700394ccf5dc173bc4fed8a18abfe535f11138e47d47312b4e8af98",
-        "translatedHash": "524ac8eaa682abd6255564ea5006c596d34d72c635c4da99cb2f5fa3b2f39322"
+        "sourceHash": "a0798112b04a92bc6888d1b95acaa0b7e983ec9c673dcbbd036ec7aaaa545bc3",
+        "translatedHash": "95fe1ec667bec617c4611938d4aa7ff9e9b603d2aea0cd46d203fc1afd92698d"
       },
       {
         "source": "templates/\u5ba1\u6838\u62a5\u544a.md",
@@ -2592,8 +2602,8 @@
         "source": "templates/\u9879\u76ee\u63a5\u5165.md",
         "translated": "delivery/locales/en/templates/project-adoption.md",
         "output": "assets/templates/project-adoption.md",
-        "sourceHash": "c0a9e586324c7c16ab96949bb08678edd8734c4c95a2c72bd4358fbd480cf0d2",
-        "translatedHash": "d004f5c462c9d0146b5d982ede47f30f5613fe4d546baa1ca5dff251105186e0"
+        "sourceHash": "4468866d0abdf35afca35d0b0689f4ae3f24b138ecd4cea9f95bf9353afa859d",
+        "translatedHash": "7bbcc737240d67349cb17e1402b7d997cc1945b99480ce678583302135b73af2"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.1-\u4efb\u52a1\u5206\u7ea7.md",
@@ -2613,8 +2623,8 @@
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.3-\u4efb\u52a1\u5b89\u6392.md",
         "translated": "delivery/locales/en/standard/3-workflow/3.3-task-planning.md",
         "output": "references/standard/3-workflow/3.3-task-planning.md",
-        "sourceHash": "80726aa645a4ad162b21e6c639af3336aaaf05da651bccb5a0ea6043e74cb44d",
-        "translatedHash": "0a312b26ddbc21b511b729558bc58185bc67fc6c75ced402a6e91b927e69cb5c"
+        "sourceHash": "418d20cafdca49a3064d23041a485333ba7f4c610b1877cafec3fccdb39908dd",
+        "translatedHash": "52ba2b47b62b5340201c8eac22df5341025d4b7640b23174b4528911f258b984"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.4-\u6267\u884c\u73af\u5883.md",
@@ -2627,15 +2637,15 @@
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.5-\u5b9e\u73b0\u4e0e\u81ea\u68c0.md",
         "translated": "delivery/locales/en/standard/3-workflow/3.5-implementation.md",
         "output": "references/standard/3-workflow/3.5-implementation.md",
-        "sourceHash": "b53b6140fdad6f4b8c63767c95b693265b2b9a7c6c233164879e738ec9103212",
-        "translatedHash": "7237d2dbb43646fd5c11a7f54264c4998496716fe6ce3dcb70278e953e4736e3"
+        "sourceHash": "544aa2c785ba21bea395f4e42fc8fff0098dd94dd10d16b8c676a3a6ffc094d9",
+        "translatedHash": "b568f841e0f6c00413254567e611f12702b9bebb4d3605d043777ed9e6fd8ff5"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.6-\u72ec\u7acb\u590d\u6838.md",
         "translated": "delivery/locales/en/standard/3-workflow/3.6-independent-review.md",
         "output": "references/standard/3-workflow/3.6-independent-review.md",
-        "sourceHash": "84eb812250f9f4acbbeb0db282a9b95c8c2c956bb911f963d6a995575284f26a",
-        "translatedHash": "4062f5a80760fa0eab4d5736b3287d5f7e07fdb537372e3e94ff2f1de5dc816d"
+        "sourceHash": "dd07e8c2abd78d2c341424cbd04458dce72294f0e1e8ceeee61b378d387335cd",
+        "translatedHash": "e472fcdd1c1aa9ed2e79b2f92b5677242ad3bead58b24a621bd9511e8e683d53"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/3.7-\u9a8c\u8bc1\u4e0e\u9a8c\u6536.md",
@@ -2662,8 +2672,8 @@
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/\u8bc1\u636e\u4fdd\u7559.md",
         "translated": "delivery/locales/en/standard/3-workflow/evidence-retention.md",
         "output": "references/standard/3-workflow/evidence-retention.md",
-        "sourceHash": "b171103c3ada7883f3da2f7e7ab9a46fa82afbc9acf7799c087abc9081f7a01d",
-        "translatedHash": "3c9f708a98ad1eb80a57e26a30e370b493ba5d7bc1af0754bdbf146d76d840a2"
+        "sourceHash": "dfcc6982387c3b3d08387b1ae26d7461bc83deb69d2d118e2db65b48bbf1aa1d",
+        "translatedHash": "d5e593a1d7504ed0cd89a1b67dda6b783dbd860c4afabab924baabd220d90e8e"
       },
       {
         "source": "standard/3-\u5f00\u53d1\u6d41\u7a0b/\u7528\u6237\u6c9f\u901a.md",
@@ -2718,8 +2728,8 @@
         "source": "templates/\u7b80\u4efb\u52a1\u5355.md",
         "translated": "delivery/locales/en/templates/task-short.md",
         "output": "assets/templates/task-short.md",
-        "sourceHash": "87a8a79d827dbc45d9b23ee14d0586b4b8c6285cf16cbfa31239c7f70a3418a5",
-        "translatedHash": "3f2d53798eaa2c9fb5a43ce6c10b6febb8386b98b5e6d97c4a717758c9c6c5d6"
+        "sourceHash": "22e19ba0463e6f481b0ff19d1d25b509f404f40003525b92ab78e0d742f04691",
+        "translatedHash": "8f058f127e0b44bcdc8cfe34d495463e3174d53bd916fc5bbeec9b29816af75f"
       },
       {
         "source": "templates/examples/local-doc-anchor.md",
@@ -2734,6 +2744,13 @@
         "output": "assets/templates/examples/persist-before-ack.md",
         "sourceHash": "5dff26e8cc03185bbf5a6f48de7f0899dd1c0c76eeee4f87d13125f9680f908b",
         "translatedHash": "03b93f355fcb1d675b31c876176a38311895d2ec3d08034f2d02c203c4ac7d56"
+      },
+      {
+        "source": "templates/examples/upgrade-checks.md",
+        "translated": "delivery/locales/en/templates/examples/upgrade-checks.md",
+        "output": "assets/templates/examples/upgrade-checks.md",
+        "sourceHash": "54e2421a4ee058c4bdeb0395a006e13e6f0af86f205c6c5c0f437c8fbfa65cb8",
+        "translatedHash": "ae9aa2fa7f343fea521a9b9cd644e831bf1eeff48f157664aab80c95a4cf7f38"
       }
     ]
   },

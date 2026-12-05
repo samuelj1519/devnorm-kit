@@ -1,12 +1,12 @@
 # Minimum formal-task record
 
-For formal tasks, update this same record throughout. Simple tasks need no brief. Add applicable fields from the [full brief](task.md) when more detail is required. Reference project policy once and retain review conclusions and evidence here rather than in duplicate ledgers. Reuse an existing task record covering these six items instead of rewriting this form; the items specify content, not a format to refill every round.
+Handle simple tasks directly. For formal work, update the original record when it covers these six items. Reference project policy once. Use fields from the [full brief](task.md) as needed.
 
-1. **Goal and impact** <User or caller, actual task, expected improvement, product principles, constraints and trade-offs. Does this change a core workflow, product commitment or critical guarantee? Record applicable prior review and approval. See [task planning](../../references/standard/3-workflow/3.3-task-planning.md) for delegated scope.>
-2. **Scope:** <allowed files/interfaces, existing work ownership, authorization and prohibited actions>
-3. **Exact inputs:** <candidate/base/hashes; project version, checks and policy references>
-4. **Checks and stopping** <For new, changed and retained critical behavior, specify initial conditions, action, expected result and effects, observation point and stage requiring the evidence. Identify required commands, owners and stop conditions for each subtask or shared constraint. Record the cumulative task budget. Add actual results, raw evidence and original-failure replay in the same place.>
-5. **Independent review** <Non-author reviewer, exact inputs, personally run and cited evidence. Record separate decisions on starting work, candidate conformance, actual acceptance and integration of the exact combination. Confirmed violations or mandatory-check failures fail the stage. Missing required evidence leaves it pending. Identify the dependent action.>
-6. **Result and limits:** <changes, actual checks, unverified items/next action; Git operation and objects or N/A>
+1. **Goal and impact** — User task, intended improvement, product principles and trade-offs, affected journeys, commitments, guarantees and applicable prior review.
+2. **Scope** — Files, interfaces, existing work ownership, authorized and prohibited actions.
+3. **Inputs** — Candidate, base, versions or digests, applicable project policy.
+4. **Checks and stopping** — For each critical behavior or shared constraint, give starting conditions, action, expected outcome and effects, observation point, stage, command, owner, remaining budget and stop condition. Add actual results, executor, logs and original-failure replay to the same item.
+5. **Independent review** — Record the non-author’s stage decisions on the exact candidate and distinguish firsthand from cited evidence. Failed mandatory checks or rules fail the stage. Missing required evidence leaves it pending.
+6. **Result and limits** — State verified scope, untested or unknown items, impact, owner, next action and completed Git operations with their targets.
 
-Choose checks at each stage based on the affected behavior. Run quick checks on the exact staged version before task-branch commits. Before updating an integration target, run [trusted full checks](../../references/standard/3-workflow/3.8-integration-and-completion.md) on the exact combination. Record who triggers the check, the trusted entry point, the fixed target baseline, and where to find the result. Before restarting full checks, read the original failure report and record the reason and the change. Review, acceptance, and integration reference the same result while it remains valid. Expand controls when real models, terminal input, installation or cleanup apply. A short brief cannot omit an actual risk.
+Quick-check the exact staged version before a task-branch commit. Verify the exact combination before [integration](../../references/standard/3-workflow/integration.md) and reuse valid full results. Add applicable authorization and isolation details for real models, shared terminals, installation or cleanup.

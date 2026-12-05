@@ -19,11 +19,7 @@ This standard helps developers and agents select design, implementation and acce
 | [4. Periodic review](4-periodic-review.md) | Accumulated issues, new automated checks, and temporary measures | Each milestone or agreed interval |
 | [5. Interaction and interface](5-interaction-and-interface.md) | Interaction and interface requirements, acceptance checklist, and evidence | UI tasks |
 
-For Git operations, read [6. Git and GitHub collaboration](6-version-control.md) on demand: starting work, commits, pushes, merges, undo, and cleanup. It does not add a workflow stage.
-
-Use [requirements and design](3-workflow/3.2-requirements-and-design.md#32-requirements-and-design) and [task-specific methods](3-workflow/3.5-implementation.md#351-task-specific-methods). Read templates and verification material on demand.
-
-Use [task classification](3-workflow/3.1-task-classification.md) to start work. Complete applicable [documentation and Git closeout](3-workflow/3.8-integration-and-completion.md) when finishing.
+For Git operations, see [version control](6-version-control.md). Consult [methods](3-workflow/3.5-implementation.md#351-task-specific-methods) as needed. Before delivery, check [documentation and Git closeout](3-workflow/3.8-integration-and-completion.md).
 
 | Role | Responsibility |
 | --- | --- |

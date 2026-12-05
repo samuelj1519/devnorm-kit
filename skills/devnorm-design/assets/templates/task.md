@@ -80,15 +80,7 @@ For work arising from a periodic review, link the original finding and follow-up
 
 ## Acceptance result
 
-- Tested inputs: <link the recorded task base, candidate or combination tree. Add actual input hashes, executor/session, start/end times and time zone>
-- Execution results: <cite the actual commands or actions, exit codes, original logs, initial failures and reruns in each applicable verification-plan item>
-- Independent review/recheck: <reports, tested-tree/artifact relation; state incompleteness>
-- Unrun/unknown/N/A: <item, reason, effect, next owner>
-- Outcome/next step: <verified scope, pending approval/integration/delivery>
-- Temporary resources: <actual cleanup, retained items, owners>
-- Lessons: <For a fault or recurring problem, use [lessons](lessons.md) to record its failure mechanism and prevention check.>
-
-Update owner and progress when executors change. Link original logs.
+Complete the original verification rows with tested versions and their relation to the deliverable, executor, timing and time zone, exit codes, initial failures and replay logs. Cite the independent review. Report the verified scope alongside failed, unrun, unknown or inapplicable items, with reasons, impact, next owner and action. Record resource cleanup or retention. Link [lessons](lessons.md) when follow-up prevention is needed.
 
 ## Return conditions for delegated work
 

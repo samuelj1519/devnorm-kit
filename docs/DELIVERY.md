@@ -1,5 +1,13 @@
 # Delivery evidence
 
+## Public delivery 3.0.1
+
+The adoption template now traces the checks that actually govern integration. The implementation guide shows when to stop adding tests, verify coverage collection and keep unmet acceptance conditions visible. An [optional worked example](../skills/devnorm/assets/templates/examples/upgrade-checks.md) follows a coverage change through diagnosis and handoff. With the o200k_base tokenizer, one read of the packaged English main entry takes 742 tokens, down from 826. Opening the example adds 307 tokens.
+
+Source acceptance commit `2beeeba33840e45d07172e871c38ec5a5b797dc5`. Frozen candidate `6b0027f18207666a8d0877c7131df8082654f5250a67459033a232ee4a4ddc44`. Acceptance record `1d92a444b2798dade112c192b52755e188e49158f73ab24f4f528c135fc987fa`. Release artifact `52f147a8b58259b1eeabfa0c57aad99bbdc8e917aac9190fb900aabc04fe991e`. The export updated 68 registered paths, added 6 and removed 0. All 9 skill entries matched the frozen declaration.
+
+All 6 public candidate checks passed, including 358 tests with zero failures. Independent review verified the packaged scenario routes and the test protection check on an isolated original, deleted and restored counterexample. All required model and Agent proofs were reviewed before acceptance.
+
 ## Public delivery 3.0.0
 
 Start from the user task and agree on critical behavior and the evidence needed before implementing a change. Review now gives separate decisions for design, implementation, acceptance and integration. Coverage changes prompt investigation. Missing protection for a supported behavior or a failed project threshold blocks integration.

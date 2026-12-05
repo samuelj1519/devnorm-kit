@@ -1,0 +1,8 @@
+# CI still blocks a coverage drop after an upgrade
+
+Suppose a required main-branch check fails after the project adopts the new standard.
+
+1. Trace the branch rule and failed run to the script comparing repository-wide coverage. The commit hook runs only quick checks. Record the difference in the adoption record. The owner confirms the hard gate will stay.
+2. The risk is a [duplicate write when a lost acknowledgment triggers a retry](persist-before-ack.md). The original log shows the persisted result and write count after retry. Check that the tested code, call path, sample, method and environment still apply, then cite the evidence.
+3. The CLI exit code, output and stored result are recorded, but the report covers only the parent process. After confirming the child data was omitted, remeasure the baseline and candidate with the same collection settings. The test directory has also moved. Run the CI test-protection check separately in a temporary copy. It passes on the original and still passes after deleting the critical counterexample. Fix its path scope and verify that it accepts the original, rejects the deletion because that counterexample is missing and passes after restoration.
+4. Coverage still falls below the threshold. Record: “17 test targets passed. Five recovery scenarios lack the required environment. Two are mandatory at this stage, so recovery acceptance is pending.” Stop adding tests for the percentage. Carry the remaining budget into handoff. Resume the required checks when the environment is available. Integration needs both those scenarios and the active gate to pass.

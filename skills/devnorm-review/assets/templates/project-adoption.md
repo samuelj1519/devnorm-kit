@@ -4,9 +4,7 @@ Record the adopted version, project differences, and actual check commands under
 
 ## AGENTS.md or equivalent entry
 
-Replace placeholders with approved project versions and paths.
-
-See the [local documentation link repair](examples/local-doc-anchor.md) for a routing example.
+Use the approved versions and paths. See [local link repair](examples/local-doc-anchor.md) for a routing example.
 
 ```markdown
 This project adopts DevNorm version <version>.
@@ -17,14 +15,13 @@ Project differences: <path and version>
 Execution contract: <table below or existing project rules: resources, checks, trusted origins, isolation, evidence>
 If required resources, command mappings, or authorization are missing, stop dependent actions and report the gaps.
 
-At task start, read this entry, the task, and relevant plan/progress records.
-On adoption or version change, check the standard entry and project differences.
-Classify the task under section 3.1. Handle simple tasks directly and run necessary checks. For formal tasks, read the applicable requirements for the current stage and complete the required design review, checks, independent review and acceptance. Read interaction and interface for UI work. Verify the exact combination under the integration procedure before updating an integration target.
-Use Git closeout in section 3.8 on both routes. Commit independently verifiable increments after their checks within existing authorization. Finish and verify required delivery before reporting completion.
-Recheck working location on session start or change. Read section 3.4 before input or approval.
-Use periodic review for scheduled checks and improvements.
-Project rules add or strengthen requirements. Exceptions need exact requirements-owner approval.
+At startup read this entry, the task and relevant plan and progress records. Confirm the working location when changing sessions.
+On adoption or upgrade, check the standard entry and project differences. Classify under section 3.1. Check simple tasks directly. Follow applicable design, review, implementation and acceptance stages for formal tasks. Use chapter 5 for UI, section 3.4 before input or approval, and chapter 4 for periodic checks.
+Commit checked, complete increments within authorization and verify the SHA. Validate the exact target and candidate combination before integration. Use section 3.8 for authorized delivery and its results.
+Project rules may add or strengthen requirements. Relaxing a baseline requirement needs explicit requirements-owner approval.
 ```
+
+On adoption or upgrade, follow the actual integration path. For configured CI and hooks, check target-branch requirements, triggers, commands and thresholds against a recent applicable run or an authorized probe. Record discrepancies and unknowns. The owner retains the gate or authorizes a change; apply the current gate until its replacement is verified. See the [coverage example](examples/upgrade-checks.md) if needed.
 
 ## Roles and existing interfaces
 

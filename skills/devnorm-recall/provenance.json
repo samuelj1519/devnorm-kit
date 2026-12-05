@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "devnorm-recall",
-  "candidateHash": "d55326c97d47f2cc37fd0104c4d60498f5fa9be856090757e9768843c583d60c",
+  "candidateHash": "6b0027f18207666a8d0877c7131df8082654f5250a67459033a232ee4a4ddc44",
   "purpose": "public",
   "sources": [
     {
@@ -105,7 +105,7 @@
     },
     {
       "path": "project/delivery/entry/SKILL.md",
-      "hash": "346de7c2711da6ae7ea3ab23d579d36060ad24e58cec1452291996e2ec2d7c2e",
+      "hash": "fe610aaa781312f50de02b8a2e8b3601f282c1d731d97751a67418d50d941028",
       "mode": "0644"
     },
     {
@@ -142,8 +142,8 @@
         "source": "delivery/entry/SKILL.md",
         "translated": "delivery/locales/en/entry/SKILL.md",
         "output": "SKILL.md",
-        "sourceHash": "346de7c2711da6ae7ea3ab23d579d36060ad24e58cec1452291996e2ec2d7c2e",
-        "translatedHash": "1b74e22329b8f70cc7c4bc6ce4d92272f6e030bbfd5df252c2623267eab63561"
+        "sourceHash": "fe610aaa781312f50de02b8a2e8b3601f282c1d731d97751a67418d50d941028",
+        "translatedHash": "7b96ae3f9bfea017ef322789c4109f33434038e4857633de0747bce87aab0984"
       },
       {
         "source": "delivery/methods/context-recovery/METHOD.md",
