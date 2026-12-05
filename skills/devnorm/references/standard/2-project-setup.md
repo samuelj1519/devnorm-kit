@@ -1,39 +1,36 @@
 # 2. Project setup
 
-Check this chapter when first adopting the standard, changing its version, or changing tool capabilities. Read relevant material on demand during routine work.
+On adoption or a change of version or execution environment, use one real task to exercise the run, observation and handoff paths. For routine work, read only the agreements needed for the next action.
 
 ## 2.1 Standard version and project rules
 
-The common standard covers collaboration, authorization, verification and delivery. Project rules specify product facts, commands, responsibilities, environment and cleanup. Task records identify the exact inputs, files, executor, checks and authorization.
+Link the [standard](README.md) and [adoption record](../../assets/templates/project-adoption.md) from the project entry. Pin the adopted version and package digest or source commit. Identify the owner, real entry point, authorized environment and active mandatory checks. Project policy owns product facts and authority. Each task records its differences.
 
-Project rules specify user goals, hard constraints, acceptance criteria and default methods. For formal tasks add the current goals, trade-offs and verification method. Compare conflicting goals under chapter 1. Refer changes to existing hard constraints to the authorized owner.
-
-Project rules may add or strengthen requirements. For an exception, record the conflicting clause, reason, exact scope, risks, replacement checks, expiry, and revocation. Obtain requirements-owner approval. One project's permission does not authorize another project. Apply existing exact approvals within their original scope.
-
-Reference the [standard](README.md) from `AGENTS.md` or an equivalent entry. Record the adopted standard version, exact commit, product-plan version, and task input version separately.
+On upgrade, trace the branch rules, commit hooks and CI to find which check holds which action. Projects may tighten rules. Reducing a safeguard needs requirements-owner approval of the scope, risk, replacement protection, expiry and revocation. Keep the current gate until its approved replacement is active and verified.
 
 ## 2.2 Plans and architecture decisions
 
-The current plan identifies goals, scope, interfaces, states, failure and recovery behavior. When a prototype or detailed design changes requirements, update the plan with the confirmed decision and scope before updating tasks, implementation and tests.
+Choose a one-off service, reusable capability or maintained product. A temporary script can be retired after delivery. Retain data, permissions and delivery evidence under their respective agreements. For a lasting capability identify its users, maintainer, interface and exit path.
 
-Refer changes to approved decisions, product commitments, trust boundaries, write ownership, migration or rollback responsibilities, or authorized resources to the authorized owner. Record key architecture choices in a [decision record](../../assets/templates/architecture-decision.md) approved by the requirements owner. The implementer may make reversible engineering choices within the approved contract and authorization.
-
-Give implementers the current relevant decisions. If a version is missing, the goal is obsolete or decisions conflict, the coordinator presents the differences to the authorized owner. Pause affected actions and continue independent authorized work.
+Respect approved product commitments, trust boundaries, data writers, and migration and recovery owners. When a prototype or actual use changes one of these decisions, the authorized owner settles the new contract. Update the [architecture decision](../../assets/templates/architecture-decision.md) and affected plans, tasks and checks. The implementer can choose reversible details within authority.
 
 ## 2.3 Tooling and environment
 
-Use the [project adoption template](../../assets/templates/project-adoption.md) to confirm actual commands, capabilities, role limits, input mutual exclusion, independent checkouts, and isolation from real environments. Record missing dependencies or permissions and resolve them within authorization.
+Provide an existing run command, an independent sample and an entry that exposes the actual outcome. People decide value and acceptable external effects. Agents experiment within authority. The execution environment (harness) enforces data, target, action and spending limits. Authorize previews, production writes and external sends separately. Record local or remote delivery, effective destination, refs and authority under [version control](6-version-control.md).
 
-Before work, check repository path, branch, existing changes, and actual writers. Use independent copies for long implementation, parallel work, and incorrect-version probes. Candidate and incorrect-version source, test data, and build outputs must be physically isolated. They must not share outputs, alias each other, be ancestor directories, or hard-link test artifacts. Verify the actual compiled source and executable.
+Check existing work and writers. For parallel work isolate databases, accounts, queues and external writes too. Assign one writer where isolation is unavailable. For faulty-version probes, use physically separate copies of source, test data and build outputs. Exclude nested directories, aliases and hard-linked test artifacts. Verify the executable used. Serialize shared input under section 3.4.
 
-Follow the [Git collaboration standard](6-version-control.md) for Git operations. At adoption, define the expected delivery target, remotes and main branch, commit format, merge method, checks, owners and authorization, release policy, retention, and cleanup. Record any standing permission separately from the delivery requirement, including its scope and revocation. Tasks inherit these policies and record only their objects, authorization, and differences.
+<!-- devnorm:condition:bounded-dispatch:start -->
+**Automatic dispatch.** Enforce the following before invoking a model. Apply the same decisions manually for human-run work. Where a controller is missing or an entry bypasses it, record the gap and have a person decide whether to start. Loading a skill alone cannot enforce a stop.
+
+1. Declare each metric's purpose and scope. A diagnostic can prompt an investigation within the existing allowance. A failed gate blocks its designated stage. Before admitting metric optimization, the owner identifies the commitment or task it serves, scope, limit and stop condition. Hold that optimization when [actual outcomes diverge](3-workflow/3.3-task-planning.md#metrics-and-automatic-dispatch); keep registered gates in force.
+2. Identify a blocker by project, original task, behavior or rule, and target. Retain the evidence, action authority and its verifiable unique ID, budget and investigation status. Replayed facts or approvals refer to their existing disposition. Hold the action on a missing approval ID or a conflict with its registered scope. A new ticket, session or commit alone adds no evidence. Check applicability when the candidate changes.
+3. Reassess on new evidence or a new bounded assignment from the owner. An assignment may use existing funds. Credit only an explicit budget increase; funding alone grants no action authority. Atomically check authority, claim the action and reserve its known upper bound before execution. Workers, children and retries share the budget. Launch at most once for the same basis and action. If capacity is unknown or insufficient, record the pending work. Authorized reads outside that allowance may continue.
+4. Close supplemental testing once the difference is explained and no behavior gap remains. Preserve the gate decision. If evidence or an explanation is missing at the limit, end the attempt and pause the investigation with its gap and owner. Duplicate notices start no calls in either state. For an unknown result retain the reservation, query the original operation and settle verified use. Check authority, idempotency and potential cost before retrying.
+
+On adoption or a change of runtime, use the [dispatch exercise](../../assets/templates/examples/dispatch-checks.md) and inspect counts at the actual invocation boundary. Mandatory automated checks still run through their registered tools.
+<!-- devnorm:condition:bounded-dispatch:end -->
 
 ## 2.4 Task records and evidence
 
-Read the task record, project prohibitions and relevant topic records, usually one or two. Read the relevant full plan and approval request. Reference unchanged standards and records. Save long output in an authorized directory and report results, commands, exit codes, blockers and evidence locations.
-
-Use [records and evidence](3-workflow/evidence-retention.md) to plan how to record, retain and reuse evidence.
-
-Use fictional data or approved read-only copies. Do not read credentials. Logs, screenshots, and samples must not contain secrets or unauthorized real data. On a change of executor, update progress, remaining work, evidence, and next owner.
-
-Verify the original session and artifact after a tool notification, then act within existing authorization.
+Use the original task record for the goal, independent criteria, authority and applicable candidate. Use the minimum permitted redacted sample. Retain commands, inputs, exit codes and observation locations within data permissions. Cite originals under [evidence reuse](3-workflow/evidence-retention.md). On interruption or transfer, add open operation IDs, available budget and the next owner. The successor checks what changed.

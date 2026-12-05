@@ -1,9 +1,7 @@
 # Maintain model-to-code correspondence
 
-When verified state, concurrency, retry, parsing, or recovery behavior changes, identify the relevant implementation diff and original assumptions. Map code states, transitions, and properties before updating models, adapters, and counterexample tests.
+Compare the actual diff with model states, transitions, properties and their implementation mapping. Apply the [model evidence reuse criteria](../../../standard/3-workflow/3.2-requirements-and-design.md#when-to-reuse-model-evidence) to cite the original result or rerun the affected checks. Retain original failures, successful results and the inputs compared.
 
-Separate verification drift from product defects. Repair implementation that violates a still-valid property. If the specification truly changes, return to design and confirm semantics before changing properties. Never weaken properties merely to pass. Rerun applicable models, retain original counterexamples and successful results, and review key chart paths.
-
-Report model results separately from actual CLI/app, persistence, and platform behavior. Identify unverified tools/properties; an old model pass is not current evidence. Maintaining an applicable model is normal design verification; creating project verification tooling still requires an explicit request.
+Repair implementation that violates a valid property and replay critical counterexamples at the candidate's actual entry. Review changed specifications or critical assumptions before updating the model and checks. Record failures or gaps and hold dependent actions.
 
 Source: adapted from pinned pstack maintain-formal-verification-skill under standard sections 3.2.1 and 3.7.

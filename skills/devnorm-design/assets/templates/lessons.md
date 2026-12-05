@@ -1,18 +1,9 @@
 # Lessons and improvements
 
-Add applicable lessons to the original task or phase record under [standard maintenance](../../references/standard/4-periodic-review.md#44-improving-and-maintaining-the-standard). Link existing facts without creating a report just to fill this template.
+Use the original task or incident record under [periodic review](../../references/standard/4-periodic-review.md#44-improving-and-maintaining-the-standard). Trial a finding only when it could change an action.
 
-- Task/phase, project, candidate, date/time zone: <values>
-- Symptom and trigger: <original failure and actual result. For a production incident, cite the existing release or incident record for the faulty artifact, last known good version, configuration and migration differences, impact and window, response and unknown outcomes. Share only the minimal authorized redacted excerpt>
-- Cause: <verified / hypothesis / unknown, with independent reproduction>
-- Improvement and retained protection: <interface, type, check, test, or operation contract; required checks retained>
-- Source: <file:line/commit, raw failure and repair logs, actual executor>
-- Applicability: <general-rule candidate / project-specific / unresolved conflict>
-- Other-project evidence: <independent second-project source; required for promotion>
-- Efficiency: <round trips, full runs, waiting, actual tokens, or unknown; before/after and estimate assumptions>
-- Pending verification: <method, owner, failure/stop condition>
-- Approval/version: <separate trial and promotion approvals, pending status, aligned standard/project versions>
-- Category: <long-term requirement / temporary measure; split mixed rules>
-- Architecture prevention and post-merge regressions: <facts, check, original failure, repair task>
-- Temporary-measure removal: <native equivalent, predetermined repeated live checks and evidence, and exact owner approval. Replay the original fault and valid paths. Where applicable, verify status lookup and recovery after interruption. Retain the measure if any condition is missing>
-- Prevention check: <Combine reports and evidence for the same incident. At the second distinct incident with the same failure mechanism, reference the prevention task or the specific automation limitation. Link failing and valid examples, independent review and the result of enabling the check.>
+- **Original problem.** Who was affected and where? Record the initial failure, version, executor, duplicate reports of that incident, and confirmed or open cause. For incidents cite the response and unknown external effects. Share redacted excerpts.
+- **Decision to change.** Which rule could be added, simplified or removed? Which safeguard must hold? For a separate recurrence of the same mechanism, cite the prevention task or a specific manual check and its limits.
+- **Trial.** Owner, scope, deadline, comparable tasks, minimum benefit and exit criteria. Exercise the original failure and valid case. Record hands-on time, elapsed time, actual model usage or cost, rework and the user's next task outcome. Keep unknowns visible.
+- **Disposition.** Can the original protection still catch the error? Was the agreed benefit observed? Retain, adjust, withdraw or keep observing. Replace a temporary measure with equivalent native behavior after repeated live checks and approval.
+- **Promotion.** Approve local trials and general rules separately. For promotion link independent evidence obtained with the other project’s actual callers or operating conditions, non-author review, adoption version and withdrawal conditions.

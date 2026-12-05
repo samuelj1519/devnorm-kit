@@ -1,6 +1,6 @@
 # 5. Interaction and interface
 
-Read this chapter when a task involves user interaction or an interface. It applies to web, mobile, desktop, and terminal products, including internal tools, and covers requirement design, prototype review, and delivery acceptance. "Must" marks a delivery requirement when the item applies; "should" marks a design default that may change with evidence. Projects select applicable items by users, task risk, and platform constraints; stricter project requirements still apply, and exceptions follow section 2.1.
+Start with one real task. Observe how a person finds the entry, makes a consequential choice, confirms completion and recovers from failure. Compare plausible designs using the same sample; use a fresh one for acceptance at the product entry. This covers web, mobile, desktop, terminal and internal tools. Apply requirements within scope, adapt defaults with evidence, and handle exceptions under section 2.1.
 
 Sections 5.1 through 5.7 state product requirements. During acceptance, use section 5.8 to map applicable requirements to actual user paths and evidence in the existing [task brief](../../assets/templates/task.md). See section 5.9 for cases and references.
 

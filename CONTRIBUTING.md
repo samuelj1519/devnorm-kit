@@ -24,7 +24,7 @@ bun run release:git check-kit /absolute/path/to/devnorm-kit /absolute/path/to/ne
 
 The reviewer records the author, their own identity, the receipt digest and the observed behavior of the changed package. Retain a failed run in its own evidence directory, then rerun on the repaired tree. Formal tasks require independent review of the complete candidate. Merge completed work directly into `main` without a pull request, following the configured remote rules. When authorized to clean up, remove only merged, unreferenced branches. Keep branches with unique commits or records. Check authorization separately for local commits, merges and pushes.
 
-Edit root `README.md`, root `INSTALL.md`, and other repository-owned documentation in this repository. The exporter owns every path in `.devnorm-files.json`, including the accepted documentation copies in `docs/generated/`. Regenerate those files from an accepted source release. Each helper includes the resources needed for independent installation.
+Edit root `README.md`, root `INSTALL.md`, and other repository-owned documentation in this repository. The exporter owns every path in `.devnorm-files.json`, including the release guides in `docs/generated/`. The README uses links relative to its exported directory. Reconstructed release documents must match the original hashes and modes. Regenerate those files from an accepted source release. Each helper includes the resources needed for independent installation.
 
 ## Refresh a generated release
 

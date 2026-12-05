@@ -1,6 +1,6 @@
 # Requirements and specification
 
-Read the current goal, project facts, and accepted decisions. Clarify unresolved choices or consolidate an agreed specification. Do not interview an already clear small task again.
+Take a real task, locate the obstacle and identify an independent observable outcome. Start an understood repair from its original failure. For an unclear need compare alternatives on a recent sample and ask only questions that can change the decision.
 
 ## Clarify
 

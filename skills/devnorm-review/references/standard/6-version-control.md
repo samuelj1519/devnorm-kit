@@ -1,6 +1,6 @@
 # 6. Git and GitHub collaboration
 
-Use this chapter for staging, commits, branches, pushes, pull requests (PRs), merges and history changes throughout the [development workflow](3-development-workflow.md). Simple tasks can proceed directly. Use branches and PRs according to project needs.
+Git records reproducible candidates and explicit delivery targets. Use the parts applicable to the intended action. A field observation, one-off service or disposable prototype may finish with only its task outcome. Committing, integrating, pushing and activating in a real environment each need their own authority and evidence.
 
 ## 6.1 Scope and project policy
 

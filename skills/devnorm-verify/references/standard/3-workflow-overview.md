@@ -1,6 +1,46 @@
 # Development workflow overview
 
-Classify the task under [section 3.1](3-workflow/3.1-task-classification.md#31-task-classification). Other work follows sections 3.2 through 3.8, with full checks before merge. Detailed collaboration, methods, transitions, and periodic-review branches are in the [statecharts](../provenance.md).
+Use [task classification](3-workflow/3.1-task-classification.md#31-task-classification) to identify safeguards. Then select the current decision. The diagram shows possible transitions. Dependent implementation needs applicable prior design, architecture and model review. External delivery requires authorization, evidence and gates for that action.
+
+```mermaid
+stateDiagram-v2
+    Select: Choose the action that changes the decision
+    Observe: Observe use or compare prototypes
+    Build: Run an isolated experiment or implement
+    Check: Compare independent expectations and required evidence
+    Deliver: Deliver within authority and observe effects
+    Hold: Hold dependent action
+    Close: Complete delivery or stop
+    Unknown: External outcome unknown
+    [*] --> Select
+    Select --> Observe: Obstacle or trade-off unclear
+    Observe --> Close: Existing method solved the task and result was checked
+    Observe --> Select: Observation changes the choice
+    Select --> Build: Problem and scope known
+    Build --> Check: Candidate or observation available
+    Check --> Select: Specific gap and authority to act
+    Check --> Hold: Evidence or allowance missing
+    Hold --> Select: Missing prerequisite restored within authority and budget
+    Check --> Close: Local delivery complete
+    Check --> Deliver: External delivery authorized and gates met
+    Deliver --> Hold: Known stop condition reached
+    Deliver --> Unknown: Request issued but result unknown
+    Unknown --> Close: Target effect confirmed and handed over
+    Unknown --> Hold: Failure confirmed or compensation needs authority
+    Unknown --> Deliver: Lookup completed and the original operation qualifies for retry
+    Unknown --> Unknown: Outcome unresolved and retry conditions unmet
+    Deliver --> Select: New product question in use
+    Deliver --> Close: Effect confirmed and handed over
+    Close --> [*]
+```
+
+A failing gate still blocks its registered action. Close extra testing when the gap is explained and no behavior is missing. If the cause remains unknown at the limit, pause the investigation and name the missing evidence and owner. In either state duplicates start no calls. Handle new evidence or authority under the [dispatch rules](3-workflow/3.3-task-planning.md#metrics-and-automatic-dispatch).
+
+Query an uncertain operation by its original ID. If all earlier attempts are confirmed to have had no effect and can no longer take effect, or the outcome is still unknown but a retry with the original key cannot duplicate the effect at the target, verify all [execution controls](3-workflow/3.4-execution-environment.md#enforcing-call-limits), authority and budget before retrying. Otherwise retain the unknown outcome.
+
+## Classification and integration checks
+
+The formal branch in this model shows a task with an integration target. Formal work without such a target can close after the applicable checks. Any update to an integration target, including direct commits or pushes, requires full checks for the exact combination. Ordinary task-branch commits use staged quick checks. [Verification provenance](../provenance.md).
 
 ```mermaid
 ---
@@ -30,10 +70,4 @@ stateDiagram-v2
   s3 --> s0: Continue workflow
 ```
 
-For Git operations follow [version control](6-version-control.md) and complete authorized [Git closeout](3-workflow/3.8-integration-and-completion.md#git-closeout) before reporting.
-
-In this chart, merge covers every project-designated integration-target update, including direct commits or pushes. Ordinary task-branch commits still use quick checks. The chart shows integration routes, without requiring every workspace task to update a target.
-
-Run [periodic review](4-periodic-review.md) at each milestone or agreed interval. Return to the same review after repairs to verify the original findings.
-
-Within implementation and self-check, select small TDD cycles under section 3.5.2; this adds no universal unit-test-first stage.
+Verify authorized Git actions under [Git closeout](3-workflow/3.8-integration-and-completion.md#git-closeout). Trial and revisit workflow improvements under [periodic review](4-periodic-review.md).

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "devnorm-interview",
-  "candidateHash": "6b0027f18207666a8d0877c7131df8082654f5250a67459033a232ee4a4ddc44",
+  "candidateHash": "9a5b266519d514db757989576744d88058af3f43b07e83a263041b7c08be280e",
   "purpose": "public",
   "sources": [
     {
@@ -62,7 +62,7 @@
       "original": "skills/productivity/grilling/SKILL.md",
       "output": "references/methods/requirements/METHOD.md",
       "originalHash": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
-      "adaptedHash": "d315f81faa6c48e5950cb90ff1cceb51893f75fdb64905ff39b5cc113771de33",
+      "adaptedHash": "492f58f03356281b67fc22b40147c09aeba4fc1ccfd2d8d0c6704287f8a13881",
       "license": "MIT",
       "override": null
     },
@@ -82,7 +82,7 @@
       "original": "skills/engineering/to-spec/SKILL.md",
       "output": "references/methods/requirements/METHOD.md",
       "originalHash": "43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088",
-      "adaptedHash": "d315f81faa6c48e5950cb90ff1cceb51893f75fdb64905ff39b5cc113771de33",
+      "adaptedHash": "492f58f03356281b67fc22b40147c09aeba4fc1ccfd2d8d0c6704287f8a13881",
       "license": "MIT",
       "override": null
     },
@@ -105,7 +105,7 @@
     },
     {
       "path": "project/delivery/entry/SKILL.md",
-      "hash": "fe610aaa781312f50de02b8a2e8b3601f282c1d731d97751a67418d50d941028",
+      "hash": "3050f9da0b03f40a56b664952f480b988d992849677834d26f3c5e083f5c4a2f",
       "mode": "0644"
     },
     {
@@ -115,12 +115,12 @@
     },
     {
       "path": "project/delivery/locales/en/methods/requirements/METHOD.md",
-      "hash": "d315f81faa6c48e5950cb90ff1cceb51893f75fdb64905ff39b5cc113771de33",
+      "hash": "492f58f03356281b67fc22b40147c09aeba4fc1ccfd2d8d0c6704287f8a13881",
       "mode": "0644"
     },
     {
       "path": "project/delivery/methods/requirements/METHOD.md",
-      "hash": "f335d1078bd13fbed70e858294f11a1d1b0af4bb4e5aeb5e84b8d978c1057fbf",
+      "hash": "4d49ee56185ce46d656f52a367d573fee65daac6a39887589de512da01df8cd3",
       "mode": "0644"
     },
     {
@@ -142,15 +142,15 @@
         "source": "delivery/entry/SKILL.md",
         "translated": "delivery/locales/en/entry/SKILL.md",
         "output": "SKILL.md",
-        "sourceHash": "fe610aaa781312f50de02b8a2e8b3601f282c1d731d97751a67418d50d941028",
-        "translatedHash": "7b96ae3f9bfea017ef322789c4109f33434038e4857633de0747bce87aab0984"
+        "sourceHash": "3050f9da0b03f40a56b664952f480b988d992849677834d26f3c5e083f5c4a2f",
+        "translatedHash": "97964b56d51cd86ef8a80179d4883a7e96d84ddf128361894efe9ab10cb2dfc1"
       },
       {
         "source": "delivery/methods/requirements/METHOD.md",
         "translated": "delivery/locales/en/methods/requirements/METHOD.md",
         "output": "references/methods/requirements/METHOD.md",
-        "sourceHash": "f335d1078bd13fbed70e858294f11a1d1b0af4bb4e5aeb5e84b8d978c1057fbf",
-        "translatedHash": "d315f81faa6c48e5950cb90ff1cceb51893f75fdb64905ff39b5cc113771de33"
+        "sourceHash": "4d49ee56185ce46d656f52a367d573fee65daac6a39887589de512da01df8cd3",
+        "translatedHash": "492f58f03356281b67fc22b40147c09aeba4fc1ccfd2d8d0c6704287f8a13881"
       }
     ]
   },

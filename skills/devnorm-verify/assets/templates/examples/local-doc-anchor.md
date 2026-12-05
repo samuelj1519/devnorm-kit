@@ -1,6 +1,6 @@
 # Repair a local documentation anchor
 
-Teaching scenario. File names and outcomes illustrate the decision.
+Example task: a first-time installer clicks Setup but cannot find the instructions. Have them open the setup section again from the original entry to judge the improvement.
 
 ## When a direct fix is appropriate
 

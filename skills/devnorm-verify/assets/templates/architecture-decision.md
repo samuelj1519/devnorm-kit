@@ -1,15 +1,11 @@
 # Architecture decision: <short title>
 
-For changes to product commitments, critical assumptions, approved architecture boundaries, write ownership, migration or recovery, or resource authorization, record the trade-off for the authorized decision maker under [requirements and design](../../references/standard/3-workflow/3.2-requirements-and-design.md). The implementer can choose reversible details within the existing contract and authorization.
+Under [requirements and design](../../references/standard/3-workflow/3.2-requirements-and-design.md), record the commitments, shared interfaces, trust boundaries, data writes or recovery responsibilities at stake. Implementers choose reversible details within approved scope.
 
-- ID and version: <stable ID and version>
-- Status: <pending approval / accepted / superseded>
-- Context: <problem, constraints, and location of code responsibilities and dependencies>
-- Options: <feasible alternatives considered and their effects in the same scenario>
-- Decision: <choice and changes to interfaces, dependencies, and invariants>
-- Trade-offs: <costs, limits, and reasons for rejecting alternatives>
-- Requirements-owner approval: <exact source, date, and scope; affected implementation waits for approval>
-- Supersedes or superseded by: <decision ID, source version, date; retain history>
-- Verification and review: <real entry point, architecture/security/performance checks, failure conditions, next owner>
+- **Basis.** Real task, current contract, constraints, sources and the main unknown before the decision.
+- **Choice.** Compare feasible options in the same situation. What observation changed the trade-off? Who will maintain the choice?
+- **Impact.** Old and new callers, read and write authority, worst external effect, observation and recovery, cost of replacement or exit.
+- **Verification.** Independent criteria, actual entry, valid and violating cases, gaps and recheck trigger.
+- **Decision and history.** Stable ID, version, requirements owner, approval source and scope, pending/accepted/superseded status, prior record and effective date.
 
-Task briefs reference the exact accepted, current version. Read only decisions relevant to the task. Resolve conflicts between code, architecture, and decisions at section 3.2.
+Reference the current decision from each task. When the commitment or the ability to recover changes, its owner reopens the decision and identifies the affected design and evidence.

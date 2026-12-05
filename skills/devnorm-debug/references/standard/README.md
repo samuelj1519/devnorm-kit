@@ -1,31 +1,19 @@
 # Development standard 1.0 draft
 
-This standard helps developers and agents select design, implementation and acceptance methods by risk. Identify critical behaviors from the user task, then check actual outcomes.
+Identify the user's task, the improvement, an independent way to observe it, and the effects authorized for this attempt. Start a clear, reversible repair with the failing input. If the need is uncertain, observe a real task. Act once existing evidence supports the decision. Verify a small repair in the original request and open other material only as needed.
 
 ## Common decisions
 
-- **Can I make this change directly?** Proceed when the goal, scope and authorization are clear, the impact is known, bounded and recoverable, existing contracts and critical guarantees stay intact, and you can run an effective check independently. [Task classification](3-workflow/3.1-task-classification.md)
-- **What if I do not know the impact yet?** Pause affected writes, trace callers and investigate the actual impact, then classify the work. [Requirements and design](3-workflow/3.2-requirements-and-design.md#32-requirements-and-design)
-- **When is prior review required?** Material changes to a core user journey, a product commitment or critical guarantee, or irreversible real effects, need non-author review of the design, applicable architecture and test design. [Design review](3-workflow/3.2-requirements-and-design.md#design-and-test-design-review)
-- **What is still needed to merge after workspace checks pass?** Confirm authorization, the current target and the exact combination. Obtain trusted full-check results for that combination. [Integration](3-workflow/integration.md)
+| Decision now | Read |
+| --- | --- |
+| Whether to build a lasting feature and which trade-off to try | [Principles](1-principles.md) and [requirements and design](3-workflow/3.2-requirements-and-design.md) |
+| Whether to observe, experiment, repair, query or finish | [Task workflow](3-development-workflow.md) and [state diagram](3-workflow-overview.md) |
+| Which tools can act and how permissions and budgets are enforced | [Project setup](2-project-setup.md) and [adoption](../../assets/templates/project-adoption.md) |
+| Whether implementation passes, exposure can expand or integration can proceed | [Independent review](3-workflow/3.6-independent-review.md), [acceptance](3-workflow/3.7-verification-and-acceptance.md) and [integration](3-workflow/integration.md) |
+| Whether a user can finish unaided and whether the process earns its cost | [Interaction](5-interaction-and-interface.md) and [periodic review](4-periodic-review.md) |
 
 ## Chapter index
 
-| Reading order | Content | Use |
-| --- | --- | --- |
-| [1. Development principles](1-principles.md) | Scope, code design, tests, acceptance, and maintenance | First reading, planning, and code review |
-| [2. Project setup](2-project-setup.md) | Project rules, current plan, tools, records, and evidence | First adoption or a material change |
-| [3. Development workflow](3-development-workflow.md) | Task classification, design, implementation, review, and acceptance, including applicable state-model review before implementation | Every task. Use the [overview](3-workflow-overview.md) to locate a step. |
-| [4. Periodic review](4-periodic-review.md) | Accumulated issues, new automated checks, and temporary measures | Each milestone or agreed interval |
-| [5. Interaction and interface](5-interaction-and-interface.md) | Interaction and interface requirements, acceptance checklist, and evidence | UI tasks |
+[1 Principles](1-principles.md) · [2 Setup](2-project-setup.md) · [3 Workflow](3-development-workflow.md) · [4 Periodic review](4-periodic-review.md) · [5 Interaction](5-interaction-and-interface.md) · [6 Version control](6-version-control.md)
 
-For Git operations, see [version control](6-version-control.md). Consult [methods](3-workflow/3.5-implementation.md#351-task-specific-methods) as needed. Before delivery, check [documentation and Git closeout](3-workflow/3.8-integration-and-completion.md).
-
-| Role | Responsibility |
-| --- | --- |
-| Requirements owner | Sets goals and approves key choices and exceptions, with an explicitly delegated approver where needed. |
-| Coordinator | Assigns work, checks evidence, resolves blockers, and advances delivery. The current executor may act as coordinator. |
-| Implementer | Works and verifies within scope. Only one writer owns a file or branch at a time. |
-| Independent reviewer | One non-author primary reviewer starts in a fresh session, then continues; checks results and retains attributed conclusions and original evidence. |
-
-Use the [templates](../../assets/templates). Model scope and results are in the [verification guide](../provenance.md) and [report](../provenance.md).
+The owner decides the goal, commitments and acceptable consequences. One executor owns an authorized outcome. A solo developer can coordinate. A formal reviewer must be independent of implementation. Models propose explanations, implement and verify. The harness controls tools, resources and permissions and retains actual observations. Use an existing issue or the [short brief](../../assets/templates/task-short.md). Apply [version control](6-version-control.md) to Git actions.

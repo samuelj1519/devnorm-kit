@@ -72,46 +72,6 @@ Authoritative DevNorm method: references/methods/tdd/METHOD.md.
 
 - License: references/upstream/mattpocock/tdd/LICENSE
 
-## cursor-plugins/structural-prevention
-
-Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
-
-License: MIT; redistribution: allowed.
-
-Authoritative DevNorm method: references/methods/periodic-review/METHOD.md.
-
-- License: references/upstream/cursor-plugins/structural-prevention/pstack/LICENSE
-
-## mattpocock/periodic-review
-
-Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
-
-License: MIT; redistribution: allowed.
-
-Authoritative DevNorm method: references/methods/periodic-review/METHOD.md.
-
-- License: references/upstream/mattpocock/periodic-review/LICENSE
-
-## cursor-plugins/change-impact
-
-Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
-
-License: MIT; redistribution: allowed.
-
-Authoritative DevNorm method: references/methods/code-review/METHOD.md.
-
-- License: references/upstream/cursor-plugins/change-impact/pstack/LICENSE
-
-## mattpocock/code-review
-
-Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
-
-License: MIT; redistribution: allowed.
-
-Authoritative DevNorm method: references/methods/code-review/METHOD.md.
-
-- License: references/upstream/mattpocock/code-review/LICENSE
-
 ## cursor-plugins/control-cli
 
 Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
@@ -161,6 +121,26 @@ License: MIT; redistribution: allowed.
 Authoritative DevNorm method: references/methods/actual-verification/METHOD.md.
 
 - License: references/upstream/cursor-plugins/verification-maintenance/pstack/LICENSE
+
+## cursor-plugins/change-impact
+
+Fixed commit: ee0b0d82edfc0b352f78943a4703b7866d0f98e6
+
+License: MIT; redistribution: allowed.
+
+Authoritative DevNorm method: references/methods/code-review/METHOD.md.
+
+- License: references/upstream/cursor-plugins/change-impact/pstack/LICENSE
+
+## mattpocock/code-review
+
+Fixed commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
+
+License: MIT; redistribution: allowed.
+
+Authoritative DevNorm method: references/methods/code-review/METHOD.md.
+
+- License: references/upstream/mattpocock/code-review/LICENSE
 
 ## cursor-plugins/code-simplification
 

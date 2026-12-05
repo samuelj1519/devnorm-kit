@@ -1,5 +1,13 @@
 # Delivery evidence
 
+## Public delivery 4.0.0
+
+Start with one real task and an independent expected result. A reversible change to a core user journey still gets prior design review. Each formal candidate needs a firsthand review of its current behavior. When a failed metric is explained and the behavior is correct, stop extra testing and keep the gate in force. Track receipt loss, safe retries and shared costs against the original operation.
+
+Source acceptance commit `e84ac1df055299e123cdd8ec2032c92fa4a1f6b7`. Frozen candidate `9a5b266519d514db757989576744d88058af3f43b07e83a263041b7c08be280e`. Acceptance record `d70c6a9f9f158de32f9bb18bdae88cc4c89a975f36a349213523e806aa01a9df`. Release artifact `84f8c7a76592fd3112d51a4c89ddb57e05dc3ce38b724c8c92a3a62de02e8c01`. The export updated 282 registered paths, added 6 and removed 45. The root guides remain repository-owned. The 9 exported skill entries match the frozen declaration.
+
+All 6 public candidate checks passed, including 363 tests. Installation and actual use in an adopting project require verification in its own host and environment.
+
 ## Public delivery 3.0.1
 
 The adoption template now traces the checks that actually govern integration. The implementation guide shows when to stop adding tests, verify coverage collection and keep unmet acceptance conditions visible. An [optional worked example](../skills/devnorm/assets/templates/examples/upgrade-checks.md) follows a coverage change through diagnosis and handoff. With the o200k_base tokenizer, one read of the packaged English main entry takes 742 tokens, down from 826. Opening the example adds 307 tokens.

@@ -4,32 +4,21 @@ When explicitly asked to create or maintain project verification tooling, read [
 
 ## Scope and inputs
 
-Use to verify completion, repairs, or delivery. Fix the exact candidate, target host, acceptance criteria, real-data/model authorization, cost, and stop budget. Prefer isolated projects, fictional data, and reversible operations.
+Pin the candidate, affected behaviors and callers, target environment and mandatory checks in the original task. Inspect existing evidence first. Obtain required observations that depend on actual users, services or native platforms at the corresponding entry. Check authority, budget and stop conditions for real data, models, accounts and sends.
 
 ## Select the actual entry
 
-| Product | Action and observation |
-| --- | --- |
-| CLI | Run the real entry. Check help, valid/invalid inputs, exit, stdout/stderr, and file/service side effects. |
-| Browser | Click, type, and navigate in the target browser/engine. Inspect actual visibility, layout, keyboard focus, and requests. |
-| Service | Start the actual service and request public APIs. Check responses, persistence, side effects, retries, and recovery. |
-| Native app | Use the actual build and platform features. Check windows, storage, credential/permission behavior, and accessibility. |
-
-Record static, headless, browser, and native results separately. Another engine's pass does not prove the target engine.
+Drive a CLI or service through its public command or API and check the contracted outputs, exit status, files or persistent effects. Drive a UI in the target browser or actual native build. Select affected states under [UI acceptance](../../standard/5-interaction-and-interface/5.8-ui-acceptance.md). Attribute static, simulated, browser and native results to their actual scope.
 
 ## Procedure
 
-1. Derive the minimum action sequence and expected results from visible acceptance criteria. Map project checks, substitutes, runtime, and model properties to their actual proof scope.
-2. Check tool/version, directory, process, and service ownership. Use only task-owned resources. Accounts, sends, install, and release retain authorization. Missing permission blocks only that action.
-3. Start the exact version and save build/start/action logs. An existing process or window does not prove this feature ran. Confirm the entry loads the candidate.
-4. Test normal, failure, and recovery paths. If the failure leaves state that affects the next action, [replay that action](../../standard/3-workflow/3.7-verification-and-acceptance.md#verifying-the-next-action-after-a-failure). Wait for a public completion signal, such as terminal status or `aria-busy` changing from `true` to `false`. Arbitrary sleeps and command returns do not establish async completion.
-5. Inspect actual visibility, styles, bytes, or service state. Apply the [UI checklist](../../standard/5-interaction-and-interface/5.8-ui-acceptance.md) to first use, empty/error/loading, narrow width, dark mode, keyboard, accessibility, AI output, layout, and screenshots.
-6. For critical safeguards or checks that could falsely pass, replay the original failure or run a faulty version to show that the check detects it. Reuse valid evidence for the same inputs. A new feature can use a deliberately faulty variant. The reviewer personally runs the critical path. Fix failed probes, missing mounts or tool errors before judging the product.
-7. Save exact inputs, host, commands, tool versions, raw output, results, unrun reasons, and reproduction. Stop only owned processes and clean up under project rules.
+1. Confirm the running candidate, tools, directories and ownership of processes and services. Exercise affected normal, failure and recovery paths and project-required checks against independent expectations. Wait for an observable terminal state on asynchronous work.
+2. Replay the original failure and check the user's next action. For a previously obscured button, find and activate it at the original narrow width and observe the result. Expand to affected entries if shared layout or focus order changed. Investigate uncertain impact. When a failure leaves persistent state, [replay the next action](../../standard/3-workflow/3.7-verification-and-acceptance.md#verifying-the-next-action-after-a-failure).
+3. For critical protection, verify the intended assertion catches the original fault or a runnable faulty variant. Fix a broken probe or tool before judging behavior. The reviewer personally runs key paths and [reuses applicable evidence](../../standard/3-workflow/evidence-retention.md) for other checks. Link raw logs, environment, tested version and gaps in the original record. Clean up owned resources under project rules.
 
 ## Completion and stopping
 
-Required behavior runs in the target environment and meets expectations, with explicit scope and limits. Missing tools, login, environment, or approval remain `not_run` and block affected delivery. Return product errors to implementation and changed semantics to design. Verification does not authorize commit, external sends, or release.
+Pass the applicable acceptance stage when required behavior meets expectations in the target environment with actual evidence. If tools, login, environment or authority are missing, mark only a confirmed unstarted check `not_run`. For an operation already or possibly sent, keep its ID and mark the outcome unknown. Record an unstarted lookup separately and leave dependent acceptance pending. Query the original ID when read access returns. Return product faults for repair and changed acceptance semantics to design. Check authority separately for commits, external sends and release.
 
 ## Source and adaptation
 

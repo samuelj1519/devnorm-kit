@@ -5,10 +5,10 @@ description: "Verify actual CLI, service, browser, and native behavior."
 
 # devnorm-verify
 
-Reuse existing controls for normal acceptance. Create or maintain verification tooling only when explicitly requested; missing tools are not a pass. For manual activation or automatic deployment affecting production, follow [release verification and recovery](references/standard/3-workflow/3.7-verification-and-acceptance.md#verification-and-recovery-after-production-deployment). If the result is unknown, pause expansion and query the original operation.
+Drive the actual CLI, app, service or native entry. Record unverified scope. Create verification tooling only on explicit request. Follow [production verification](references/standard/3-workflow/3.7-verification-and-acceptance.md#verification-and-recovery-after-production-deployment) for target and authority; query unknown external effects by original operation. Assess activation, user completion and benefit separately.
 
-Read the target project's current rules and exact task inputs. Preserve its scope, existing authorization, cumulative budget, and required verification. Use [the method](references/methods/actual-verification/METHOD.md) for this capability. Read related resources only when needed.
+Apply project rules, scope, authority, budget and required checks to this task. Use [the method](references/methods/actual-verification/METHOD.md) for the current decision. Follow further links only for a gap.
 
-For authorized Git work, check the [staged files](references/standard/6-version-control/6.3-staging-and-commits.md) before committing and the [exact combination](references/standard/3-workflow/integration.md) before integrating. Use [evidence retention](references/standard/3-workflow/evidence-retention.md) when handing off or citing verification.
+For authorized Git work use a [staged quick check](references/standard/6-version-control/6.3-staging-and-commits.md) before commit, [trusted full check](references/standard/3-workflow/integration.md) before integration. Hand off [valid evidence](references/standard/3-workflow/evidence-retention.md) by reference.
 
-This skill is independently complete. It does not authorize delegation, installation, commits, external writes, or release. Source and license details are in [provenance.json](provenance.json) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+This entry grants no delegation, install, commit, external write or release authority. [Provenance](provenance.json) · [Licenses](THIRD_PARTY_NOTICES.md).

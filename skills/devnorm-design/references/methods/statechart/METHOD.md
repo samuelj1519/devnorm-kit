@@ -8,7 +8,7 @@ Use for state transitions, concurrency, retries, transactions, recovery, or othe
 
 ## Environment and limits
 
-Set existing `JAVA` and `TLA2TOOLS` paths, then run the [controlled entry](scripts/statechart) with `--check-environment`. Keep those variables for the packaged fixed tool. Missing/invalid tools stop execution before upstream automatic downloads. The wrapper requires existing POSIX sh; existing Node with native TypeScript support or Bun runs TypeScript. Follow the [rendering guide](references/render.md) with authorized installed tools. Without Pele, retain Mermaid text rather than install dependencies.
+First check the [evidence reuse criteria](../../standard/3-workflow/3.2-requirements-and-design.md#when-to-reuse-model-evidence) and the current implementation mapping. Only for a new run, set existing `JAVA` and `TLA2TOOLS` and check them with `--check-environment` on the [controlled entry](scripts/statechart). Hold actions requiring that run if tools are missing. Do not download tools automatically. The entry needs POSIX sh and Node with native TypeScript support or Bun. Keep Mermaid if Pele is unavailable under the [rendering guidance](references/render.md).
 
 ## Procedure
 
@@ -22,12 +22,12 @@ JAVA=/existing/java TLA2TOOLS=/existing/tla2tools.jar sh /copied/devnorm/referen
 
 4. Read raw TLC output and reports. Distinguish property violation, deadlock, state limits, unchecked properties, and tool failure. State bounds, constraints, VIEW, and SYMMETRY affect coverage. Explain merged/omitted states and steps.
 5. Keep charts readable while preserving every counterexample path and distinct failed property. A merged state with only some failing underlying states may fail; hidden paths are not proven safe.
-6. Replay each counterexample's actions in the real implementation or an independent test. Inspect mapping when implementation does not reproduce it. Repair plan or code and rerun original properties and necessary normal cases. Keep the original failure.
+6. Keep each counterexample and the original failure. Replay critical counterexamples in order at the new candidate's actual entry. If implementation behaves differently, verify the state mapping and apply the [model evidence reuse criteria](../../standard/3-workflow/3.2-requirements-and-design.md#when-to-reuse-model-evidence).
 7. Deliver model, config, view, chart, logs, commands, and input hashes. Record every property, result, unrun reason, and excluded scope. The behavior owner reviews the chart.
 
 ## Completion and stopping
 
-Applicable properties ran, counterexamples are addressed, chart/implementation mapping exists, and reproduction is complete. Missing tools, permission, or required properties leave the task in design. Model success does not replace file-transaction, process, native-platform, or product acceptance. Manual confirmation cannot replace required checks.
+Applicable properties require a current run or valid reusable originals. Retain counterexamples, chart, mapping and reproduction details. Hold dependent work if tools, authority or evidence for a required fresh run are missing. Replay critical counterexamples on the new candidate at the actual entry and verify the artifact in its target environment.
 
 ## Source and adaptation
 

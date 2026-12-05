@@ -8,6 +8,6 @@ Apply [periodic review](../../standard/4-periodic-review.md) at agreed intervals
 4. Prove new protection rejects an original error or runnable mutation and accepts valid behavior. Verify recovery, installation, and service behavior through actual entries. Probe failure is not defect detection.
 5. Record cost, result, limits, and review conditions in existing records. Unimplemented changes remain proposals. Do not automatically edit global rules, memories, thresholds, or releases.
 
-Close issues only after the required repair and verification. A follow-up task does not replace current obligations. Return product issues to implementation, systemic design issues to design, and protection changes through the standard.
+Close a behavior defect after repair and replay. Close a metric investigation once explained while keeping any failed gate in force. Return product issues to implementation, systemic design issues to design, and protection changes through the standard.
 
 Source: adapted from pinned Matt Pocock retro and pstack correct, integrated with DevNorm section 4. Authors still follow standards and reviewers still inspect requirements and actual implementation.

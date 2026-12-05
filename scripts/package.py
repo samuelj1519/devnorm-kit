@@ -117,6 +117,25 @@ def release_source(name, documents):
     raise ValueError(f'unsupported accepted release file: {name}')
 
 
+
+def original_readme(root, mapped, expected):
+    data = (root / mapped).read_bytes()
+    if b"<!-- devnorm:kit-readme-links -->" not in data:
+        require(sha(data) == expected, 'accepted release mapping mismatch: plugin/README.md')
+        return data
+
+    def plugin_link(match):
+        target = match[3]
+        if re.match(rb'^(?:[a-z][a-z\d+.-]*:|[/?#])', target, re.I):
+            return match[0]
+        require(target.startswith(b'../../'), 'invalid generated README link')
+        return match[1] + match[2] + target[6:]
+
+    restored = re.sub(rb'(\[[^\]\n]*\]\(|^[ \t]*\[[^\]\n]+\]:[ \t]+)(<?)([^\s)>]+)', plugin_link, data, flags=re.M)
+    require(sha(restored) == expected, 'accepted release mapping mismatch: plugin/README.md')
+    return restored
+
+
 def verify(root):
     root = root.resolve()
     artifact = load(root, 'artifact.json')
@@ -198,6 +217,10 @@ def verify(root):
             continue
         mapped = release_source(name, documents)
         actual = file_entry(root, mapped)
+        if name == 'plugin/README.md':
+            original_readme(root, mapped, row['hash'])
+            require(actual['mode'] == row['mode'], f'accepted release mode mismatch: {name}')
+            continue
         require(actual['hash'] == row['hash'] and actual['mode'] == row['mode'],
                 f'accepted release mapping mismatch: {name}')
     return artifact, release, skills
@@ -223,7 +246,10 @@ def restore_release(root, destination):
                 target.write_bytes(canonical(data))
             else:
                 mapped = release_source(name, documents)
-                shutil.copyfile(root / mapped, target)
+                if name == 'plugin/README.md':
+                    target.write_bytes(original_readme(root, mapped, row['hash']))
+                else:
+                    shutil.copyfile(root / mapped, target)
             target.chmod(int(row['mode'], 8))
             require(file_entry(stage, name) == row, f'restored identity mismatch: {name}')
         (stage / 'artifact.json').write_bytes(canonical(release))

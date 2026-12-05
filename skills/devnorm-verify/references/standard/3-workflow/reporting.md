@@ -1,5 +1,5 @@
 # Communication with users
 
-Lead with the conclusion or direct answer. Report changes, important risks, unverified items and concrete actions the user needs to take. End directly when there is no user action. Adjust update frequency, time-report format and length to the need. Link original evidence for detail.
+Report from the task record what the user can do, remaining impact and evidence links. Report relevant implementation, target version, task completion and benefit separately. Distinguish commits, integration, acceptance, installation and loading when applicable. Mark missing required observations pending. Engineering can close with an owner and occasion for later user feedback.
 
-Give full explanations, lists or reasoning when requested. Include all important risks, failures and actions. Report author checks, independent review, integration, acceptance, installation and loading according to their actual status. Identify the exact missing authorization and never infer approval from silence. See [task planning](3.3-task-planning.md) for stop and reporting conditions.
+Bring the owner choices affecting commitments, authority, acceptable consequences or extra budget, with evidence and effects. Query outstanding external effects by original ID. Reuse the existing disposition for the same notification. Provide requested detail and cite originals in handoffs.

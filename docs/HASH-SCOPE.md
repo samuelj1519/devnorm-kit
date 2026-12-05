@@ -1,12 +1,12 @@
 # Repository export ownership
 
-The exporter updates generated release files and preserves repository-owned files. The accepted release manifest includes the original documentation bytes for exact reconstruction.
+The exporter updates generated release files and preserves repository-owned files. The accepted release manifest binds the original documentation hashes and modes for exact reconstruction.
 
 ## Current ownership
 
 - Repository-owned, mutable and outside generated checksums: root `README.md`, root `INSTALL.md`, `AGENTS.md`, `CONTRIBUTING.md`, `SECURITY.md`, `.github/`, repository scripts/tests and ordinary `docs/` files.
 - Generated and verified: `skills/` (including agent-readable references and bundled licenses), native manifests, root `LICENSE`, provenance/identity/checksum records, and `docs/generated/`.
-- Preserve original release README/INSTALL bytes at `docs/generated/README.md` and `docs/generated/INSTALL.md`. These copies are used for exact release reconstruction. The root files are the public documentation. Source `release-artifact.json`, candidate/version/record identity, runtime bytes and installed versions stay unchanged.
+- The exported README in `docs/generated/` resolves local links from that directory. Reconstruction restores plugin-relative links and checks the original README digest and mode in `release-artifact.json`. Older byte-identical copies are read directly. The generated INSTALL guide retains its release bytes. The root files are the public documentation. Source `release-artifact.json`, candidate/version/record identity, runtime bytes and installed versions stay unchanged.
 - On the first export, seed root README/INSTALL from the release only if absent. Later exports preserve them, including intentional edits. Legacy registries may relinquish those two root documents without blessing changes to generated runtime content.
 
 ## Synchronization and recovery

@@ -1,12 +1,12 @@
 # Minimum formal-task record
 
-Handle simple tasks directly. For formal work, update the original record when it covers these six items. Reference project policy once. Use fields from the [full brief](task.md) as needed.
+For a simple repair, update the original request with the result. For formal work, fill gaps in the existing record and link existing decisions and evidence. Use [full brief](task.md) fields only for relevant complexities.
 
-1. **Goal and impact** — User task, intended improvement, product principles and trade-offs, affected journeys, commitments, guarantees and applicable prior review.
-2. **Scope** — Files, interfaces, existing work ownership, authorized and prohibited actions.
-3. **Inputs** — Candidate, base, versions or digests, applicable project policy.
-4. **Checks and stopping** — For each critical behavior or shared constraint, give starting conditions, action, expected outcome and effects, observation point, stage, command, owner, remaining budget and stop condition. Add actual results, executor, logs and original-failure replay to the same item.
-5. **Independent review** — Record the non-author’s stage decisions on the exact candidate and distinguish firsthand from cited evidence. Failed mandatory checks or rules fail the stage. Missing required evidence leaves it pending.
-6. **Result and limits** — State verified scope, untested or unknown items, impact, owner, next action and completed Git operations with their targets.
+1. **Task.** Whose task is blocked? What should improve or never happen?
+2. **Basis.** Identify the independent expectation, input and observation point. When submitting a candidate, pin the candidate and base.
+3. **Authority.** Name the owner and permitted scope. Record the shared budget once, with known usage, confirmed balance and separate grants.
+4. **Next action.** Complete applicable prior review before implementation. For an open choice, select an observation that distinguishes alternatives and set a stop condition. Choose models and acceptance checks by impact.
+5. **Review.** Classify by impact first. Check a simple one-off deliverable against an independent sample. A formal candidate, including a single-use artifact, needs firsthand non-author review and a decision. External delivery needs separate authority.
+6. **Result.** Update the item with observations, evidence links and gaps. Report environment, user outcomes and Git status as applicable. On interruption or transfer, identify open actions, operation IDs, owners and resumption conditions.
 
-Quick-check the exact staged version before a task-branch commit. Verify the exact combination before [integration](../../references/standard/3-workflow/integration.md) and reuse valid full results. Add applicable authorization and isolation details for real models, shared terminals, installation or cleanup.
+Quick-check the exact staged version before an authorized commit. Verify the [exact combination](../../references/standard/3-workflow/integration.md) before updating an integration target.

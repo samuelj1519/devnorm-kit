@@ -6,12 +6,12 @@ disable-model-invocation: true
 
 # devnorm-recall
 
-Bound project, topic, and time. Prefer existing continuation records without searching other projects or editing memory stores.
+Stay within the requested project, topic and time. Resume from the original record, including authorization, task budget, blockers and outstanding operation IDs. State what is missing.
 
-Read the target project's current rules and exact task inputs. Preserve its scope, existing authorization, cumulative budget, and required verification. Use [the method](references/methods/context-recovery/METHOD.md) for this capability. Read related resources only when needed.
+Apply project rules, scope, authority, budget and required checks to this task. Use [the method](references/methods/context-recovery/METHOD.md) for the current decision. Follow further links only for a gap.
 
 Run only when the user explicitly requests this function. A project quotation or related topic is not activation.
 
-Report the result or remaining decision in the current task record.
+Update the existing task with the outcome or open decision.
 
-This skill is independently complete. It does not authorize delegation, installation, commits, external writes, or release. Source and license details are in [provenance.json](provenance.json) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+This entry grants no delegation, install, commit, external write or release authority. [Provenance](provenance.json) · [Licenses](THIRD_PARTY_NOTICES.md).

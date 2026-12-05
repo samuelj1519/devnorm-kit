@@ -5,10 +5,10 @@ description: "Reproduce defects and verify root causes and repairs."
 
 # devnorm-debug
 
-Reproduce before diagnosing; replay the original failure without treating substitute or environment results as success.
+Contain impact within authority. Reproduce at the original entry against independent evidence. Choose an experiment that distinguishes causes. Replay the failure after repair and distinguish environment failures, simulation and real effects.
 
-Read the target project's current rules and exact task inputs. Preserve its scope, existing authorization, cumulative budget, and required verification. Use [the method](references/methods/debugging/METHOD.md) for this capability. Read related resources only when needed.
+Apply project rules, scope, authority, budget and required checks to this task. Use [the method](references/methods/debugging/METHOD.md) for the current decision. Follow further links only for a gap.
 
-For authorized Git work, check the [staged files](references/standard/6-version-control/6.3-staging-and-commits.md) before committing and the [exact combination](references/standard/3-workflow/integration.md) before integrating. Use [evidence retention](references/standard/3-workflow/evidence-retention.md) when handing off or citing verification.
+For authorized Git work use a [staged quick check](references/standard/6-version-control/6.3-staging-and-commits.md) before commit, [trusted full check](references/standard/3-workflow/integration.md) before integration. Hand off [valid evidence](references/standard/3-workflow/evidence-retention.md) by reference.
 
-This skill is independently complete. It does not authorize delegation, installation, commits, external writes, or release. Source and license details are in [provenance.json](provenance.json) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+This entry grants no delegation, install, commit, external write or release authority. [Provenance](provenance.json) · [Licenses](THIRD_PARTY_NOTICES.md).

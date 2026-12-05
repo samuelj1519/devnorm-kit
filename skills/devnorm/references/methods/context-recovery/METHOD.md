@@ -1,12 +1,9 @@
 # Context recovery
 
-**Run only when the prompt explicitly requests historical context recovery, a specified-session recap, or missing work-record research.** Ordinary task continuation reads current project records without searching all history.
+**Use this method only for an explicit request to recover history.** For ordinary continuation or handoff, use the original task's decisions, evidence links, authority and budget. Resume when these establish the next action. Arrange a handoff drill only when testing handoff itself.
 
-1. Bound the project, topic, and necessary time range. Use a complete continuation record first and fill only material gaps.
-2. Start with the current task, version, plan, checks, and open choices. Then consult authorized host history or shared records. Read minimal relevant excerpts; assume neither fixed client paths nor automatic agent fan-out.
-3. Separate user reports, previous conclusions, and live state. Verify location, changes, and effective authorization. Old logs do not establish current-version success.
-4. Update the existing record with goal, stage, exact inputs, completed work/evidence, original failures, remaining budget, blockers/decisions, next action, and owner. Keep bulk raw material out of the main context.
+If requested history has gaps, bound the project, topic and time. Read only material that could change the decision. Distinguish user reports, historical inferences and current observations. Verify the version, authority and outstanding operation IDs. Query the original operation before resuming dependent actions. Identify unavailable material and what it blocks. Append only new facts and evidence links.
 
-Stop when work can resume. Mark unavailable sources as gaps; do not invent history or broaden access. The host supplies accounts, history APIs, and services. This method does not modify memory stores.
+The host supplies accounts and history access. Recovery is read-only within the specified project.
 
-Source: adapted from pinned pstack recall and ketchup. Keeps bounded recovery and concise state summaries without client-specific paths or default parallelism.
+Source: adapted from pinned pstack recall and ketchup for bounded recovery and state summaries.

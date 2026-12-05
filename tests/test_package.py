@@ -106,6 +106,26 @@ class PackageTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'bytes or mode'):
             package.verify(self.root)
 
+    def test_readme_link_projection_requires_the_accepted_original(self):
+        mapped = 'docs/generated/README.md'
+        original = (b'# Navigation\n<!-- devnorm:kit-readme-links -->\n'
+                    b'[entry](skills/devnorm/SKILL.md#example)\n'
+                    b'[guide]: <skills/devnorm/INSTALL.md> "Guide"\n'
+                    b'[home](#navigation) [external](https://example.com/skills/)\n')
+        expected = package.sha(original)
+        view = original.replace(b'(skills/', b'(../../skills/').replace(b'<skills/', b'<../../skills/')
+        file = self.root / mapped
+        file.write_bytes(view)
+        self.assertEqual(package.original_readme(self.root, mapped, expected), original)
+        for invalid in (original, view.replace(b'# Navigation', b'# Other'),
+                        view.replace(b'(../../skills/', b'(skills/')):
+            file.write_bytes(invalid)
+            with self.assertRaises(ValueError):
+                package.original_readme(self.root, mapped, expected)
+        older = b'[entry](skills/devnorm/SKILL.md)\n'
+        file.write_bytes(older)
+        self.assertEqual(package.original_readme(self.root, mapped, package.sha(older)), older)
+
     def test_legacy_document_layout_still_reconstructs_the_same_release(self):
         artifact = package.load(self.root, 'artifact.json')
         payload = package.entries(artifact['files'])

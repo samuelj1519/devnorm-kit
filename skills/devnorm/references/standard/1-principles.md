@@ -1,68 +1,48 @@
 # 1. Development principles
 
-Protect correctness and safety and meet agreed performance requirements. Within those constraints, choose an approach that is easy to understand, verify and change. Count communication, tools, rework and maintenance in its cost. Automate requirements that tools can check.
-
-Identify the outcome a user or caller needs in context. Distinguish hard constraints, acceptance criteria and optimization goals. When goals conflict, compare the costs of narrowing scope, delivering in stages, choosing an alternative and changing a commitment. The authorized owner decides changes to commitments. Apply section 1.2 to choose the simplest viable design. If maintenance cost is unclear, compare the changes required for one plausible follow-up.
-
-Use the [development workflow](3-development-workflow.md) and the [check schedule](#15-automated-check-schedule).
+Start with the user’s task. Distinguish product goals, applicable safeguards and optimization metrics. People decide commitments and authority, models explore and implement within scope, and the harness controls real calls and records observations. Choose the next action by the uncertainty it resolves, the consequences of failure and the cost of attention, execution and maintenance.
 
 ## 1.1 Requirements and scope
 
 ### 1.1.1 Design for current needs
 
-State the goal and exclusions in the task brief. Add configuration, extension points, and dependencies only for demonstrated needs. Reading JSON does not require a plugin framework. Use tools to find unused code and dependencies.
+Start with a real task, who encounters friction and where. Observe a recent example. Without a user, state the assumption that needs testing. For a known defect, start with a reproducible example.
 
-Refactoring, tests, and build checks are maintenance work. The absence of a new feature does not justify removing them. Dependency additions and deletion of non-build files still require authorization.
+Deliver a one-off service, a reusable capability or a maintained product. Try the least costly way to finish this job, then check what another job can reuse. Honor existing compatibility, testing, build and data commitments.
 
 ### 1.1.2 Task boundaries and independent review
 
-Give each task a goal and acceptance outcome. Plan large changes first. For a [formal task](3-workflow/3.1-task-classification.md), a non-author primary reviewer checks the complete behavior and evidence. Follow [independent review](3-workflow/3.6-independent-review.md) for the initial review, rechecks and blockers.
+The owner sets the intended outcome and acceptable consequences. The executor chooses the implementation. When the goal, impact or feasibility is open, identify an observation that would change the decision and investigate within authorization. Formal candidates receive [non-author review](3-workflow/3.6-independent-review.md). Ground critical expectations in an existing contract, a user sample or an independent observation.
 
 ## 1.2 Code design and maintainability
 
 ### 1.2.1 Responsibilities and dependency rules
 
-Document each module's responsibility, allowed dependencies, and forbidden dependencies. For example, business rules must not depend directly on UI or transport frameworks, and UI code must not write the database directly. Check dependencies automatically before development and merge. Compare the architecture description with actual code periodically.
-
-Prove the dependency check rejects a real violation when adopting it.
+Separate lasting responsibilities: who owns a business fact, who derives an output, and who may apply it externally. Identify real callers and writers. Exercise representative inputs and existing callers before changing contracts, formats, permissions or shared dependencies. Check agreed dependency rules with a real violation.
 
 ### 1.2.2 Interfaces and information hiding
 
-Expose only the contracts callers need. Review interfaces that leak database or framework types, require a hidden operation order, or create chains of forwarding modules.
-
-Do not wrap a single SQLite implementation in a matching set of interfaces for a hypothetical database replacement. A single implementation or caller is a review clue, not a reason to remove a necessary interface or test boundary.
+Give users and models an entry they can run and an outcome they can inspect. For consequential actions, separate preview, execution and query as needed. Preview recipients and attachments before sending through an authorized tool. Justify new public interfaces, services and dependencies by a known change worth maintaining.
 
 ### 1.2.3 State modeling and input parsing
 
-Parse external configuration, files, requests, and model output into explicit types before business logic. Represent mutually exclusive states with types. Avoid contradictory combinations of booleans and optional fields. Check every branch when adding an enum variant.
-
-Before the main logic, define core data types, reads, writes, and state transitions, then choose data structures. Reuse suitable project types. Test the design with representative inputs without designing every detail in advance.
-
-For example, do not freely combine `connected`, `sessionID`, and `disconnectedAt` into connection state. Internal calls need not repeat boundary validation. Verify the actual guarantees of types, exhaustive branches, and parsing tools in the project.
+Parse configuration, files, requests and model outputs at their boundaries. Represent what may happen next explicitly: a submitted request with a lost reply has an unknown outcome. For a new state, check callers, data migration, recovery and prohibited effects. Model consequential ordering, concurrency or persisted state under section 3.2.1.
 
 ### 1.2.4 Complexity and shared state
 
-Use clear names and signatures. Make data sources and writers traceable. Keep each rule in one place, remove useless forwarding, and control nesting, complexity, and duplication.
+Start with one executor for an end-to-end task. Parallelize independent hypotheses or implementations with clear interfaces and writers. Isolate worktrees, databases, queues and external accounts. Use a single writer, mutual exclusion or atomic operations where sharing is necessary.
 
-A chain such as `handler → service → manager → helper` adds reading cost when every step only forwards. Set size and complexity limits from project evidence and tighten them gradually.
-
-When several actors may write shared state, first separate their write targets. Use a single writer, mutual exclusion, or atomic operations only where sharing is necessary. A verbal convention is not concurrency control.
-
-Keep comments that explain design decisions, external limits, and public contracts. Remove comments that repeat code. Implement and verify structural protection before deleting a duplicate written constraint.
+Keep each rule where it governs all callers. Remove pass-through layers and comments that repeat the code. Preserve clear names, rationale, limits and contracts.
 
 ### 1.2.5 Errors and recovery
 
-Handle errors explicitly. Empty `catch` blocks and defaults must not hide failures. For writes, sends, and other side effects, define and test partial failure, crashes, and repeated execution.
-
-Verify end-to-end idempotency before retrying. Query the original operation when its result is unknown. Legitimate failures need an explicit rejection or recovery path.
+Before an interruptible action, retain its target, inputs, operation identity and available query. On timeout query the original. Retry within authority only when nonexecution is confirmed or the same key, scope and validity window guarantee idempotency. Stopping sends or restoring code cannot recall a delivered message; address the effect separately.
 
 ## 1.3 Testing and acceptance
 
 ### 1.3.1 Behavior tests and defect detection
 
-Derive assertions about results and side effects from the key behaviors in the design. They must detect incorrect behavior and allow internal changes that preserve it. Copying the algorithm or only counting internal calls cannot establish the expected business outcome.
-
-Keep evidence of the original failure and successful repair. Verify critical protection against a runnable incorrect version. A compilation failure is not proof that a behavior check detected the defect. Use mutation testing at milestones where applicable.
+Before implementing, identify the critical behavior, observation point and fault that must fail. Use real input, an external contract or a reference example for the expected result. For an export, open the file and compare its complete set of IDs with the source. Retain the original failure, repair and replay. Prove critical protection with a runnable fault that fails the intended assertion and a correct version that passes.
 
 ### 1.3.2 Evidence and test protection
 
@@ -74,25 +54,17 @@ At adoption, register a test-diff check for the project toolchain. Run the machi
 
 ### 1.3.3 Root causes and related defects
 
-Before reproducing a defect, identify what the user needs to finish, through which entry point, and how to observe completion. If the failure affects their next action, include that action in acceptance. Trace how the error causes the user's task to fail and check which other entries rely on the same guarantee. Fix it within the existing responsibility when that is sufficient.
-
-Measure existing bottlenecks, performance and cost benefits on the actual subject and record the numbers and method. For a new capability, specify load, environment and target, and test assumptions that determine feasibility. Reproduce a defect, find the first wrong behavior and check related paths. Explain how any added null check, retry or default addresses the cause and protects legitimate failure states.
-
-Include recurring defects in periodic review and automate their detection where possible.
-
-After two substantive repairs based on the same premise fail, state the premise and test it in a minimal experiment. Continue under the original rework budget. See [task-specific methods](3-workflow/3.5-implementation.md#351-task-specific-methods).
+Trace the failing entry to the earliest wrong effect and check other callers that rely on the same guarantee. Choose an observation that distinguishes the competing explanations, then run the least costly effective experiment. Compare performance and cost on the actual workload, environment and correct results. Recheck the shared premise of repeated failed repairs. Further tests need a specific missing behavior or plausible undetected fault.
 
 ## 1.4 Documentation and standard maintenance
 
 ### 1.4.1 Documents and information structure
 
-Keep current plans, architecture decisions, and constraints in the repository. Chat alone is insufficient. Entry documents provide common commands, constraints not apparent from code, and links to details. Keep the full standard out of `AGENTS.md`. Review links and stale content periodically.
+Keep decisions, independent expectations and [evidence links](3-workflow/evidence-retention.md) on the original task. At handoff, add changes, outstanding operation IDs and available budget. Run a handoff drill only when testing that mechanism.
 
 ### 1.4.2 Prevention and automated checks
 
-Register findings and prevent recurrence under [prevention and automated checks](4-periodic-review.md#42-prevention-and-automated-checks). Follow section 1.5.1 for selecting checks and writing error messages.
-
-Reviewers focus on design and correctness. Tools handle style. Repair false positives as well. The requirements owner must approve any reduction in existing protection.
+Automate prevention for a repeatable, detectable error with a known cost. Checks report facts; the applicable rule determines the blocked action. Projects using automatic dispatch also verify deduplication, budget admission and stopping in the [harness](2-project-setup.md). Replay the original failure before trying a changed rule on fresh work.
 
 ## 1.5 Automated check schedule
 
@@ -101,7 +73,7 @@ Reviewers focus on design and correctness. Tools handle style. Repair false posi
 | While editing | Check authorization and forbidden actions before writes. Format and run fast code checks after edits, returning errors to the agent. | The project tooling owner configures checks. Implementers follow them. Block forbidden actions. Return code failures to section 3.5 and permission gaps to an authorized user. |
 | Before commit | Format, code rules, spelling, and reasons for new exemptions, targeting feedback within seconds. | Git hooks run the project's registered quick command. A failure prevents commit and returns to section 3.5. Passing does not authorize a commit. |
 | Before merge | Run trusted full checks on the exact combination under [integration](3-workflow/integration.md). | A trusted check service or merge tool runs the project's registered full command. |
-| At each milestone or agreed interval | The project's 3–5 architecture health checks, mutation testing, duplication, complexity, documentation, and quality data. | The assigned owner runs checks. Repair findings through the workflow, then recheck. Do not bypass the main workflow for repairs. |
+| At each milestone or agreed interval | Registered architecture and quality checks, plus diagnostics needed for the current decision. | Record the observation and metric role. Dispatch on a concrete behavior gap or bounded authorization. Failed gates still hold. |
 
 Configure these commands or verified equivalents when adopting the standard, and prove they work. Before writes, check scope, protected files, and forbidden directories. Run commit hooks normally. Push only with authorization.
 
@@ -140,28 +112,21 @@ Choose tools for actual project needs. Verify versions and options, prove reject
 
 ## 1.7 Manual review checklist
 
-For formal work, the reviewer selects the questions relevant to the behavior and impact. Record the conclusion, blockers, required but unverified items and evidence in the original task record. Apply [independent review](3-workflow/3.6-independent-review.md#approval-and-blockers) to decide approval. Style suggestions are optional. Resolve failed mandatory checks.
+Select questions for the fixed candidate and real user journey. Keep the decision in the task record.
 
-1. The change serves the current requirement without hypothetical features.
-2. Interfaces are clear and hide implementation details from callers.
-3. Types exclude contradictory states and external inputs are parsed.
-4. Names, data sources, and writers are clear.
-5. Error handling is explicit and failures are not hidden by defaults or empty handlers.
-6. Tests cover side-effect retries and recovery. Unknown results are queried first.
-7. Tests detect incorrect behavior. Critical incorrect versions can run.
-8. Actual commands, exit codes, raw output, and applicable UI evidence exist.
-9. Each test change has a rationale and its existing protection has been checked. Changes to existing expectations or weaker guarantees have the required approval and review.
-10. Defects have reproduction, root-cause analysis, and related-path checks.
-11. Current decisions are documented and superseded decisions no longer guide execution.
-12. Checkable defects have automation tasks. Other findings have specific reasons why automation is unsuitable.
+1. What shows this is a user obstacle? Would a one-off service, an existing tool or a smaller change suffice?
+2. What input distinguishes success from a fault, and where did the independent expectation come from? Replay the original failure and affected supported entries.
+3. Who owns data, writes, external effects and recovery? Does the outcome match authority? How can the original operation be queried?
+4. Which architecture, compatibility, performance, security, accessibility or test protections does the change affect? Is the evidence sufficient?
+5. What was observed for engineering, delivery, task completion and benefit? Which action is held, and what permits it to resume?
 
 ## 1.8 Milestone checks
 
-Run full checks for the milestone version. Use the [periodic checklist](4-periodic-review.md#41-scheduled-checks) in the project execution contract to check dependencies, mutation tests, duplication and complexity, stale docs, exemptions and recurring defects. Summarize rework, review finding count, post-merge regressions and growth in duplicated code. Register 3–5 architecture checks, their baselines and measurement rules in the same checklist.
+Run full checks for the milestone version, including registered gates and required project checks. Verify architectural commitments under the [periodic checklist](4-periodic-review.md#41-scheduled-checks). Use dependency, mutation, duplication, complexity, documentation, exemption or defect records when relevant. Before adding a check, identify the consequence the existing evidence misses.
 
-Keep unrun checks pending and unknown data unknown. Repair and recheck ordinary low-risk findings directly. Use a task brief and the main workflow for other findings.
+Keep incomplete checks pending. Repair confirmed issues within their scope and recheck them. Record the evidence and blocked action for unresolved observations.
 
-At adoption, agree on a mutation survival threshold for key modules and obtain the required dependency approval for the tool. Survival rate is the share of mutants that tests do not detect. If the rate exceeds the threshold, open a task to add tests. Relaxing the threshold requires requirements-owner approval.
+At adoption, agree on a mutation survival threshold for key modules and obtain dependency approval for the tool. The survival rate is the share of mutants that tests miss. Record a threshold breach in the original task. Within an authorized investigation, identify which supported behavior a surviving mutant would change. For a missed fault, add a behavior assertion and verify that the original passes and the mutant fails that assertion. Record the evidence for equivalent behavior and leave unexplained cases pending. The current gate applies. Relaxing the threshold requires requirements-owner approval. Use [harness admission](2-project-setup.md#23-tooling-and-environment) to deduplicate automatic investigations and enforce the shared budget.
 
 ## 1.9 Sources and applicability
 

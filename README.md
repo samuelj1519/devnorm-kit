@@ -1,26 +1,26 @@
 # DevNorm Kit
 
 [![Validate delivery](https://github.com/samuelj1519/devnorm-kit/actions/workflows/validate.yml/badge.svg)](https://github.com/samuelj1519/devnorm-kit/actions/workflows/validate.yml)
-[![Tagged release](https://img.shields.io/badge/tagged%20release-v3.0.1-blue)](https://github.com/samuelj1519/devnorm-kit/tree/v3.0.1)
+[![Tagged release](https://img.shields.io/badge/tagged%20release-v4.0.0-blue)](https://github.com/samuelj1519/devnorm-kit/tree/v4.0.0)
 [![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-DevNorm helps coding agents define critical user behavior before implementation, review the resulting code against that design, and verify outcomes in the intended environment. It also includes standalone skills for debugging, design, review, and verification.
+DevNorm helps coding agents choose work that improves a real user task. Define critical behavior before implementation, review the exact candidate and verify the outcome at the user’s entry point. Use the main skill to route work and open design, debugging, review or verification guidance as needed.
 
-**Package version in this checkout: `3.0.1`.** After installation, open `INSTALL.md` in the installed skill directory to see its version.
+**Package version in this checkout: `4.0.0`.** Check the installed version and scope in the installation manager. For an installed standalone skill, compare its files and executable modes with the corresponding directory of a trusted release or an authenticated, complete file manifest. Verify discovery and loading separately in a fresh session.
 
 ## Install
 
 In your project, use the Skills CLI for Cursor, Codex, or another supported client.
 
 ```sh
-npx skills add samuelj1519/devnorm-kit@v3.0.1
+npx skills add samuelj1519/devnorm-kit@v4.0.0
 ```
 
-Choose your client, skills, and installation scope when prompted. For Claude Code, add the marketplace and install its native plugin.
+Choose your client, skills, and installation scope when prompted. For Claude Code, check supported scopes in the marketplace and plugin command help. Set `devnorm_market_scope` and `devnorm_install_scope` to the authorized registration and installation scopes respectively (`project`, `local` or `user`).
 
 ```sh
-claude plugin marketplace add "samuelj1519/devnorm-kit#v3.0.1"
-claude plugin install devnorm@devnorm
+claude plugin marketplace add "samuelj1519/devnorm-kit#v4.0.0" --scope "${devnorm_market_scope:?set the registration scope}"
+claude plugin install devnorm@devnorm --scope "${devnorm_install_scope:?set the installation scope}"
 ```
 
 See the installation guide for [Cursor](INSTALL.md#cursor), [Codex and other Agent Skills clients](INSTALL.md#codex-and-other-agent-skills-clients), or [Claude Code](INSTALL.md#claude-code).

@@ -1,10 +1,12 @@
-# Install DevNorm 3.0.1
+# Install DevNorm 4.0.0
 
 This package provides the `devnorm` workflow skill and independently invocable helpers with the development standard, task-specific methods, runtime resources, and licenses. Ordinary method reading needs the agent's existing tools, not the source repository's Bun build environment.
 
 ## Verify the package
 
-Candidate: `6b0027f18207666a8d0877c7131df8082654f5250a67459033a232ee4a4ddc44`. Check `artifact.json` and every entry in `SHA256SUMS` before loading. The skill's `provenance.json` and `THIRD_PARTY_NOTICES.md` identify original commits, adaptations, and licenses.
+Candidate `9a5b266519d514db757989576744d88058af3f43b07e83a263041b7c08be280e`. For a complete distribution or delivery checkout, check the root `artifact.json` and `SHA256SUMS` against the trusted release, including listed files, contents and executable modes.
+
+With only an installed skill, check its source, version and scope in the installation manager. Use a trusted copy of the same release or a trusted manager manifest covering the entire skill to check the installed file list, hashes and executable modes. Otherwise record file integrity as unverified. Use `provenance.json` and `THIRD_PARTY_NOTICES.md` for origin and licenses. Invoke the skill in a fresh session and check its loaded path and version in the host record. If only a path is available, compare its files with the trusted release manifest. If only the skill name is visible, record discovery and leave the loaded version unverified.
 
 | Location | Generated release | Delivery repository |
 | --- | --- | --- |
@@ -22,7 +24,7 @@ mo owns local installation, scope, backups, and checks. Source generation remain
 
 ## Install the skill with npx
 
-From the target project, use the complete delivery repository as a local source:
+From the target project, use the local delivery checkout as the source. For a private preview use its extracted `agent-skills/` directory in place of `/path/to/devnorm-kit`:
 
 ```sh
 npx --yes skills@1.8.1 add /path/to/devnorm-kit --skill devnorm --agent codex --agent cursor --copy
@@ -30,7 +32,7 @@ npx --yes skills@1.8.1 add /path/to/devnorm-kit --skill devnorm --agent codex --
 
 Use `--agent claude-code` for the standalone Claude skill alternative. Choose either this alternative or the native Claude plugin for that host. `--copy` produces independent complete copies. Without `-g`, installation is project-scoped. Select global scope explicitly when intended.
 
-For a published delivery version, replace the local path with `samuelj1519/devnorm-kit@<release-tag-or-full-commit>`. This remote form requires the content to have been committed and pushed. This package does not claim a tag exists merely because it was generated.
+Use `samuelj1519/devnorm-kit@<release-tag-or-full-commit>` only after verifying the exact public tag or commit at the release destination. Use the local source for a private preview.
 
 Use the same pinned CLI's `list`, `check`, and `update` commands for published Git versions. Reinstall a local source to refresh it. To remove this one skill from every project-level consumer and its shared canonical directory, run `npx --yes skills@1.8.1 remove devnorm --yes`. Per-agent removal may retain shared content used by other compatible agents. An installer success does not prove model behavior. Verify the entry and method resources in a fresh client session. Reference: [skills CLI 1.8.1](https://github.com/vercel-labs/skills/blob/v1.8.1/docs/commands.md).
 
@@ -52,31 +54,31 @@ Keep the full skill directory for Cursor copies. Its local and Cloud Agents disc
 
 Temporary loading uses `claude --plugin-dir /path/to/plugin-root`. Invoke `/devnorm:devnorm` in a fresh session. Existing compatible wrappers, such as a user-configured `claude-glm`, may pass the same plugin arguments. Record the actual model/provider separately.
 
-For persistent native installation, add the root marketplace and install the plugin:
+For native installation check `claude plugin marketplace add --help` and `claude plugin install --help` on this client. Choose the authorized scope for each operation separately. Stop that operation if this client cannot apply its approved scope. In the target project and Claude configuration, set `devnorm_market_scope` and `devnorm_install_scope` to their approved values (`user`, `project` or `local`), then run:
 
 ```sh
-claude plugin marketplace add /path/to/release-or-delivery-repository
-claude plugin install devnorm@devnorm --scope user
+claude plugin marketplace add /path/to/release-or-delivery-repository --scope "${devnorm_market_scope:?set the registration scope}"
+claude plugin install devnorm@devnorm --scope "${devnorm_install_scope:?set the installation scope}"
 claude plugin list --json
 ```
 
-For the published Kit, add `samuelj1519/devnorm-kit#v3.0.1` as the marketplace source. Use the intended `CLAUDE_CONFIG_DIR` and choose the marketplace registration and plugin installation scopes separately. Check the ID, version and enablement with `claude plugin list`. A new session must discover `/devnorm:devnorm`. Choose either the native plugin or the standalone `.claude/skills/devnorm/` installation. [Claude plugin installation](https://code.claude.com/docs/en/plugins/install)
+For a private preview, register the extracted local package root. To register a GitHub source, verify the exact public tag at the release destination first. Set `devnorm_release_tag` to that verified tag, then use `"samuelj1519/devnorm-kit#${devnorm_release_tag:?set the verified public tag}"` with the approved registration scope. Check the ID, version and enablement with `claude plugin list`. A new session must discover `/devnorm:devnorm`. Choose either the native plugin or the standalone `.claude/skills/devnorm/` installation. [Claude plugin installation](https://code.claude.com/docs/en/plugins/install)
 
 To replace `devnorm@devnorm-local`, add the new marketplace and disable the old plugin in its existing scope. Install `devnorm@devnorm` in that scope and verify the new version and skills before uninstalling the old ID with `--keep-data`. Remove the old marketplace after checking that it has no remaining installations. If the new installation fails, check which ID is enabled and restore the old plugin when the new one is inactive.
 
 ## Runtime requirements
 
-Ordinary methods read documents. Methods that need tools check actual availability and authorization first. State modeling requires existing Java, a TLC jar, and Node with native TypeScript support or Bun. Set `JAVA` and `TLA2TOOLS` and use the packaged controlled entry; it does not install tools. Python is needed only for selected Chinese-writing helpers. Pele rendering is optional. Keep Mermaid and explicit limitations if unavailable.
+Ordinary methods read documents. Methods that need tools check actual availability and authorization first. A new model run requires existing Java, a TLC jar, and Node with native TypeScript support or Bun. Set `JAVA` and `TLA2TOOLS` and use the packaged controlled entry; it does not install tools. Python is needed only for selected Chinese-writing helpers. Pele rendering is optional. Keep Mermaid and explicit limitations if unavailable.
 
 ## Update or remove
 
 Choose a fixed new version, preserve target-project content, and replace the complete owned installation through its manager. Do not mix files from versions. mo updates accepted DevNorm releases, not unreviewed third-party upstream content.
 
-For npx installation, remove only the selected `devnorm` skill with the pinned CLI. For Claude native installation, use `claude plugin uninstall devnorm@devnorm --scope user`, changing the scope to match the installation if needed. Keep plugin data with `--keep-data` and remove the marketplace only if it has no remaining installations. The temporary plugin directory lasts for the session. Verify removal in a fresh session. Preserve project records, real data, and other skills.
+For npx installation, remove only the selected `devnorm` skill with the pinned CLI. For Claude native installation, use `claude plugin uninstall devnorm@devnorm --scope "${devnorm_install_scope:?set the recorded installation scope}"` in the configuration and project where it was installed. Keep plugin data with `--keep-data` and remove the unused marketplace only from its recorded scope with `claude plugin marketplace remove devnorm --scope "${devnorm_market_scope:?set the recorded registration scope}"`. The temporary plugin directory lasts for the session. Verify removal in a fresh session. Preserve project records, real data, and other skills.
 
 ## Acceptance scope
 
-File checks, schemas, tests, models, installation, client discovery, and real model tasks prove different things. Read the current source-repository acceptance report for the exact tested version. Unrun items remain `not_run`. No commit, push, public listing, or unrelated installation follows automatically from these instructions.
+File checks, schemas, tests, models, installation, client discovery, and real model tasks prove different things. Cite the maintainer’s acceptance record for the exact release when that decision is needed. With only a skill copy, report the observed installation, discovery or runtime result and leave missing release evidence unverified. Mark a check `not_run` only when it is known not to have started. No commit, push, public listing, or unrelated installation follows automatically from these instructions.
 
 ## Select skills
 
