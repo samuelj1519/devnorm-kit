@@ -1,6 +1,6 @@
 {
   "name": "devnorm",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Lean 4 verified workflow standard, micro-cards, and `dn` deterministic Harness.",
   "skills": "./skills",
   "license": "MIT"

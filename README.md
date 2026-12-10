@@ -2,7 +2,7 @@
 
 > Lean 4 verified workflow skills and deterministic `dn` Harness for AI coding agents — ~2.5k tokens total, zero framework bloat.
 
-**Release**: `v1.0.0` · **Source**: [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm) (`4f7f72b7cb9366834aa8915f6c3b447825bc69bc`) · **Proofs**: 22 Lean 4 Core theorems (0 `sorryAx`) · **Build Hash**: `0766c1b74a1474a198db538792fba32570d636646b912a8365fcac38d388d3d6`
+**Release**: `v1.1.0` · **Source**: [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm) (`940409707499883e85aa1c9f0bcda4ae74d94d4c`) · **Proofs**: 22 Lean 4 Core theorems (0 `sorryAx`) · **Build Hash**: `0555d017b5af005b3bf15265374c3b7aa9695d250a9380991900833a962f557f`
 
 ---
 
@@ -38,6 +38,8 @@ In any Git repository, install `.devnorm/config.json` and universal Git hooks (`
 
 ```sh
 dn init --quick "bun run verify:quick" --full "bun run verify"
+# Optional: separate <1s read-only commit check & explicit autofix command:
+# dn init --commit "bun run format:check" --fix "bun run format:write" --quick "bun run verify:quick" --full "bun run verify"
 ```
 
 - Works even without `dn` on `PATH`—the router falls back to `bin/dn` inside the skill folder.
@@ -50,7 +52,7 @@ dn init --quick "bun run verify:quick" --full "bun run verify"
 For environments without Node/`npx` or strict tag-pinned installs:
 
 ```sh
-git clone --branch v1.0.0 --depth 1 https://github.com/samuelj1519/devnorm-kit.git /tmp/devnorm-kit
+git clone --branch v1.1.0 --depth 1 https://github.com/samuelj1519/devnorm-kit.git /tmp/devnorm-kit
 mkdir -p ~/.agents/skills
 cp -R /tmp/devnorm-kit/skills/devnorm /tmp/devnorm-kit/skills/devnorm-recall /tmp/devnorm-kit/skills/devnorm-sources ~/.agents/skills/
 ```
@@ -103,13 +105,13 @@ Task ──▶ dn route --task "..." (64-row Lean 4 truth table)
 
 | Command | Deterministic Guarantee |
 | --- | --- |
-| `dn init` | Scaffolds `.devnorm/config.json` and non-destructive Git `pre-commit` / `pre-push` hooks with bundled `bin/dn` + `bun` fallback |
+| `dn init` | Scaffolds `.devnorm/config.json` (`commitCmd`, `fixCmd`, `quickCmd`, `fullCmd`) and non-destructive Git `pre-commit` / `pre-push` hooks with bundled `bin/dn` + `bun` fallback |
 | `dn route` | Evaluates the Lean 4 64-row decision table + diff sensitive-path signals to pick `direct`/`formal` and minimal cards |
 | `dn explain [rule]` | Offline lookup of the 8 Lean 4 SSOT core rules, required guards, and proven theorem names |
 | `dn candidate pin` | Pins exact `HEAD` + staged Git tree SHA and author session into externalized SQLite WAL state |
 | `dn review <open\|handoff\|sign>` | Enforces `reviewer ≠ author`, rejects stale trees, and disqualifies reviewers whose edits enter the candidate |
 | `dn guard tests` | Lexical comment/string-stripped 4-rule test protection (`delete-or-rename`, `assertion-decrease`, `new-skip`, `source-and-assertion`) |
-| `dn gate <commit\|integrate\|push>` | Runs `quickCmd`/`fullCmd` on isolated materialized staged or merged Git trees; fails closed on push-URL sentinel or tampering |
+| `dn gate <commit\|integrate\|push>` | Runs read-only `commitCmd`/`quickCmd` or `fullCmd` on isolated materialized staged/merged Git trees (surfacing `fixHint` on failure without mutating staged files); fails closed on push-URL sentinel or tampering |
 | `dn budget <init\|topup\|grant\|reserve\|settle\|check>` | Atomic SQLite `BEGIN IMMEDIATE` dispatch ledger isomorphic to `Dispatch.tla` (deduped causes, funding ≠ authority) |
 | `dn report check` | Validates final delivery JSON and blocks silent passes when hooks or checks are `uncovered` / `not_run` |
 | `dn hook <pre-bash\|post-bash\|stop>` | Ready-to-wire host lifecycle hooks (`hooks/claude-settings.json`, `hooks/cursor-hooks.json`) |
@@ -120,12 +122,12 @@ Task ──▶ dn route --task "..." (64-row Lean 4 truth table)
 
 This repository is a **pure compiled projection** of [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm). Do not hand-edit files here—submit issues and PRs to the source repository (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
-Recompute and verify byte-for-byte parity from source tag `v1.0.0` without trusting release logs:
+Recompute and verify byte-for-byte parity from source tag `v1.1.0` without trusting release logs:
 
 ```sh
-git clone --branch v1.0.0 --depth 1 https://github.com/samuelj1519/devnorm.git /tmp/devnorm-src
+git clone --branch v1.1.0 --depth 1 https://github.com/samuelj1519/devnorm.git /tmp/devnorm-src
 (cd /tmp/devnorm-src && bun install --frozen-lockfile)
-bun --no-install /tmp/devnorm-src/scripts/kit/cli.ts verify-kit v1.0.0 --source /tmp/devnorm-src --kit /tmp/devnorm-kit
+bun --no-install /tmp/devnorm-src/scripts/kit/cli.ts verify-kit v1.1.0 --source /tmp/devnorm-src --kit /tmp/devnorm-kit
 ```
 
 ---
