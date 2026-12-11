@@ -2,7 +2,7 @@
 
 > Lean 4 verified workflow skills and deterministic `dn` Harness for AI coding agents — ~2.5k tokens total, zero framework bloat.
 
-**Release**: `v1.1.1` · **Source**: [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm) (`a5b54128b609d1d842bf0f1a423e0ef9ef9973e6`) · **Proofs**: 22 Lean 4 Core theorems (0 `sorryAx`) · **Build Hash**: `a41406f7738f14b89dc4d3328f2bf504473f43fbe2219e7d097e1dce2c9cfcbe`
+**Release**: `v1.2.0` · **Source**: [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm) (`c8579d62b0f1dfc1c482bfcbd454491fdf8edd9b`) · **Proofs**: 22 Lean 4 Core theorems (0 `sorryAx`) · **Build Hash**: `b7d7f5edbbd2642874398a898a449b81c9b311e03f9b00ca1153dd90b9a69b06`
 
 ---
 
@@ -52,7 +52,7 @@ dn init --quick "bun run verify:quick" --full "bun run verify"
 For environments without Node/`npx` or strict tag-pinned installs:
 
 ```sh
-git clone --branch v1.1.1 --depth 1 https://github.com/samuelj1519/devnorm-kit.git /tmp/devnorm-kit
+git clone --branch v1.2.0 --depth 1 https://github.com/samuelj1519/devnorm-kit.git /tmp/devnorm-kit
 mkdir -p ~/.agents/skills
 cp -R /tmp/devnorm-kit/skills/devnorm /tmp/devnorm-kit/skills/devnorm-recall ~/.agents/skills/
 ```
@@ -104,14 +104,15 @@ Task ──▶ dn route --task "..." (64-row Lean 4 truth table)
 
 | Command | Deterministic Guarantee |
 | --- | --- |
-| `dn init` | Scaffolds `.devnorm/config.json` (`commitCmd`, `fixCmd`, `quickCmd`, `fullCmd`) and non-destructive Git `pre-commit` / `pre-push` hooks with bundled `bin/dn` + `bun` fallback |
-| `dn route` | Evaluates the Lean 4 64-row decision table + diff sensitive-path signals to pick `direct`/`formal` and minimal cards |
+| `dn init` | Scaffolds `.devnorm/config.json` (`commitCmd`, `fixCmd`, `quickCmd`, `fullCmd`, optional `roles`) and non-destructive Git `pre-commit` / `pre-push` hooks with bundled `bin/dn` + `bun` fallback |
+| `dn route` | Evaluates the Lean 4 64-row decision table + diff sensitive-path signals to pick `direct`/`formal`, minimal cards, and host-agnostic `recommended_roles` |
 | `dn explain [rule]` | Offline lookup of the 8 Lean 4 SSOT core rules, required guards, and proven theorem names |
 | `dn candidate pin` | Pins exact `HEAD` + staged Git tree SHA and author session into externalized SQLite WAL state |
 | `dn review <open\|handoff\|sign>` | Enforces `reviewer ≠ author`, rejects stale trees, and disqualifies reviewers whose edits enter the candidate |
 | `dn guard tests` | Lexical comment/string-stripped 4-rule test protection (`delete-or-rename`, `assertion-decrease`, `new-skip`, `source-and-assertion`) |
 | `dn gate <commit\|integrate\|push>` | Runs read-only `commitCmd`/`quickCmd` or `fullCmd` on isolated materialized staged/merged Git trees (surfacing `fixHint` on failure without mutating staged files); fails closed on push-URL sentinel or tampering |
 | `dn budget <init\|topup\|grant\|reserve\|settle\|check>` | Atomic SQLite `BEGIN IMMEDIATE` dispatch ledger isomorphic to `Dispatch.tla` (deduped causes, funding ≠ authority) |
+| `dn handoff` | Read-only deterministic session handoff snapshot (JSON or Markdown) capturing Git state, pinned candidate, reviews, budgets, and open/unknown op IDs |
 | `dn report check` | Validates final delivery JSON and blocks silent passes when hooks or checks are `uncovered` / `not_run` |
 | `dn hook <pre-bash\|post-bash\|stop>` | Ready-to-wire host lifecycle hooks (`hooks/claude-settings.json`, `hooks/cursor-hooks.json`) |
 
@@ -121,12 +122,12 @@ Task ──▶ dn route --task "..." (64-row Lean 4 truth table)
 
 This repository is a **pure compiled projection** of [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm). Do not hand-edit files here—submit issues and PRs to the source repository (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
-Recompute and verify byte-for-byte parity from source tag `v1.1.1` without trusting release logs:
+Recompute and verify byte-for-byte parity from source tag `v1.2.0` without trusting release logs:
 
 ```sh
-git clone --branch v1.1.1 --depth 1 https://github.com/samuelj1519/devnorm.git /tmp/devnorm-src
+git clone --branch v1.2.0 --depth 1 https://github.com/samuelj1519/devnorm.git /tmp/devnorm-src
 (cd /tmp/devnorm-src && bun install --frozen-lockfile)
-bun --no-install /tmp/devnorm-src/scripts/kit/cli.ts verify-kit v1.1.1 --source /tmp/devnorm-src --kit /tmp/devnorm-kit
+bun --no-install /tmp/devnorm-src/scripts/kit/cli.ts verify-kit v1.2.0 --source /tmp/devnorm-src --kit /tmp/devnorm-kit
 ```
 
 ---
