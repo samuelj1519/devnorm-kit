@@ -2,7 +2,7 @@
 
 > Lean 4 verified workflow skills and deterministic `dn` Harness for AI coding agents — ~2.5k tokens total, zero framework bloat.
 
-**Release**: `v1.1.0` · **Source**: [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm) (`940409707499883e85aa1c9f0bcda4ae74d94d4c`) · **Proofs**: 22 Lean 4 Core theorems (0 `sorryAx`) · **Build Hash**: `0555d017b5af005b3bf15265374c3b7aa9695d250a9380991900833a962f557f`
+**Release**: `v1.1.1` · **Source**: [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm) (`a5b54128b609d1d842bf0f1a423e0ef9ef9973e6`) · **Proofs**: 22 Lean 4 Core theorems (0 `sorryAx`) · **Build Hash**: `a41406f7738f14b89dc4d3328f2bf504473f43fbe2219e7d097e1dce2c9cfcbe`
 
 ---
 
@@ -52,12 +52,12 @@ dn init --quick "bun run verify:quick" --full "bun run verify"
 For environments without Node/`npx` or strict tag-pinned installs:
 
 ```sh
-git clone --branch v1.1.0 --depth 1 https://github.com/samuelj1519/devnorm-kit.git /tmp/devnorm-kit
+git clone --branch v1.1.1 --depth 1 https://github.com/samuelj1519/devnorm-kit.git /tmp/devnorm-kit
 mkdir -p ~/.agents/skills
-cp -R /tmp/devnorm-kit/skills/devnorm /tmp/devnorm-kit/skills/devnorm-recall /tmp/devnorm-kit/skills/devnorm-sources ~/.agents/skills/
+cp -R /tmp/devnorm-kit/skills/devnorm /tmp/devnorm-kit/skills/devnorm-recall ~/.agents/skills/
 ```
 
-- **Upgrading from older split-skill installs**: remove retired `devnorm-debug`, `devnorm-design`, `devnorm-interview`, `devnorm-review`, `devnorm-tdd`, and `devnorm-verify` folders from `~/.agents/skills/`.
+- **Upgrading from older installs**: remove retired `devnorm-sources`, `devnorm-debug`, `devnorm-design`, `devnorm-interview`, `devnorm-review`, `devnorm-tdd`, and `devnorm-verify` folders from `~/.agents/skills/`.
 - **Optional host lifecycle hooks**: copy from `hooks/claude-settings.json` (Claude Code) or `hooks/cursor-hooks.json` (Cursor).
 
 </details>
@@ -84,13 +84,12 @@ Task ──▶ dn route --task "..." (64-row Lean 4 truth table)
 
 ## What's Included
 
-### 3 Skills (`skills/`)
+### 2 Skills (`skills/`)
 
 | Skill | Invocation | Purpose |
 | --- | --- | --- |
 | `devnorm` | Auto / default entrypoint | 193-token router + 12 lazy-loaded stage micro-cards + bundled `bin/dn` Harness |
 | `devnorm-recall` | Explicit only (`disable-model-invocation: true`) | Recover prior decisions, context, and handoff state when resuming work |
-| `devnorm-sources` | Explicit only (`disable-model-invocation: true`) | Inspect authoritative standard sections, upstream references, and license attributions |
 
 ### 12 Lazy-Loaded Stage Micro-Cards (`skills/devnorm/cards/`)
 
@@ -122,12 +121,12 @@ Task ──▶ dn route --task "..." (64-row Lean 4 truth table)
 
 This repository is a **pure compiled projection** of [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm). Do not hand-edit files here—submit issues and PRs to the source repository (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
-Recompute and verify byte-for-byte parity from source tag `v1.1.0` without trusting release logs:
+Recompute and verify byte-for-byte parity from source tag `v1.1.1` without trusting release logs:
 
 ```sh
-git clone --branch v1.1.0 --depth 1 https://github.com/samuelj1519/devnorm.git /tmp/devnorm-src
+git clone --branch v1.1.1 --depth 1 https://github.com/samuelj1519/devnorm.git /tmp/devnorm-src
 (cd /tmp/devnorm-src && bun install --frozen-lockfile)
-bun --no-install /tmp/devnorm-src/scripts/kit/cli.ts verify-kit v1.1.0 --source /tmp/devnorm-src --kit /tmp/devnorm-kit
+bun --no-install /tmp/devnorm-src/scripts/kit/cli.ts verify-kit v1.1.1 --source /tmp/devnorm-src --kit /tmp/devnorm-kit
 ```
 
 ---

@@ -15,7 +15,7 @@ This repository (`samuelj1519/devnorm-kit`) is a **pure compiled projection** ge
 3. Independently verify any compiled Kit tag in under 1 second:
 
 ```sh
-git clone --branch v1.1.0 --depth 1 https://github.com/samuelj1519/devnorm.git /tmp/devnorm-src
+git clone --branch v1.1.1 --depth 1 https://github.com/samuelj1519/devnorm.git /tmp/devnorm-src
 (cd /tmp/devnorm-src && bun install --frozen-lockfile)
-bun --no-install /tmp/devnorm-src/scripts/kit/cli.ts verify-kit v1.1.0 --source /tmp/devnorm-src --kit /tmp/devnorm-kit
+bun --no-install /tmp/devnorm-src/scripts/kit/cli.ts verify-kit v1.1.1 --source /tmp/devnorm-src --kit /tmp/devnorm-kit
 ```
