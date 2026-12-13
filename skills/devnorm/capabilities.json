@@ -5,6 +5,8 @@
     "init",
     "audit",
     "route",
+    "route --brief",
+    "plan-set behaviors",
     "route --task-id --plan-file",
     "route --task-id --plan-set",
     "explain",
@@ -24,16 +26,17 @@
     "budget",
     "budget reserve --target",
     "handoff",
+    "handoff --brief",
     "health",
     "report check",
     "report check --require-pass",
     "report check --stage",
     "hook stop"
   ],
-  "version": "2.0.1",
+  "version": "2.1.0",
   "buildKind": "release",
-  "sourceCommit": "95513d6bfa1cbd2040dacccc0d28efc479e147a9",
-  "sourceTree": "9c812f924112cd5842291b12902e20e477d656e3",
+  "sourceCommit": "a79adbf454d2455420bfc3b9e04ccd7d928804b6",
+  "sourceTree": "d088730a518faa520aab04ebb89c98fd72944d55",
   "dirty": false,
-  "dnBinarySha256": "7ee743ff411e8a21d572c1c85ea2e4477bb3fde16349e221dce7dbe9debd283d"
+  "dnBinarySha256": "e4f772ae3c725a68e70ce3f658393cd07207aafae038f2ca16e471d535e7652b"
 }

@@ -2,7 +2,7 @@
 
 DevNorm helps a developer and an independent reviewer agree on a task, protect existing tests, and verify the exact Git changes going to a target. Humans decide goals and authorize writes. The bundled `dn` CLI checks recorded evidence.
 
-**release build 2.0.1** · Source commit `95513d6bfa1cbd2040dacccc0d28efc479e147a9` · 39 audited Lean 4 theorems · Build hash `d391f2f45263ffda323b16fdc3075a6bdbcb028cbb2c64d1acb1ad634578799a`
+**release build 2.1.0** · Source commit `a79adbf454d2455420bfc3b9e04ccd7d928804b6` · 43 audited Lean 4 theorems · Build hash `c2f4df9398fb560269cb1ba53085b3de3d6de3bd8ed06d61d3696dcbed6bd4fc`
 
 A preview can include local changes. A release build identifies the intended tag. Check both remotes separately for publication. [Verify the build](CONTRIBUTING.md) before using it.
 
@@ -10,7 +10,7 @@ A preview can include local changes. A release build identifies the intended tag
 
 Use Git and the Bun version pinned in the source checkout’s `.bun-version`. Inspect existing installations before replacing them. Copy the verified `skills/devnorm` directory into the host's skills directory. Include the three auxiliary directories for explicit commands. Each copy must include its nested files.
 
-`skills/devnorm/bin/dn` is a single file (~988 KB). Runtime dependencies are bundled. Set `SKILL` to the actual directory containing this skill's `SKILL.md`. The example uses a shared installation.
+`skills/devnorm/bin/dn` is a single file (~994 KB). Runtime dependencies are bundled. Set `SKILL` to the actual directory containing this skill's `SKILL.md`. The example uses a shared installation.
 
 ```sh
 SKILL="$HOME/.agents/skills/devnorm"
@@ -18,13 +18,15 @@ SKILL="$HOME/.agents/skills/devnorm"
 "$SKILL/bin/dn" capabilities --json --expect "$SKILL/capabilities.json"
 ```
 
-Expect `2.0.1`, exit 0 and `ok=true` with a matching protocol, operations, source revision, build kind and CLI SHA-256. Different builds can share a version. If `bin/dn` is missing, independently verify the origin of any replacement **before executing it**, then check that executable against this skill's manifest. On missing capabilities, mismatch or error, stop writes, keep the original ledger and restore the complete verified package. Upgrade older skills together with their CLI. Older instructions cannot enforce this check.
+Expect `2.1.0`, exit 0 and `ok=true` with a matching protocol, operations, source revision, build kind and CLI SHA-256. Different builds can share a version. If `bin/dn` is missing, independently verify the origin of any replacement **before executing it**, then check that executable against this skill's manifest. On missing capabilities, mismatch or error, stop writes, keep the original ledger and restore the complete verified package. Upgrade older skills together with their CLI. Older instructions cannot enforce this check.
 
 Use that exact executable for every `dn` command below. If using PATH, prepend its directory and check `command -v dn` in the shell that runs the task and hooks.
 
 ## Host checks
 
 Configuration files describe intended behavior. Run discovery, invocation, command execution and real tasks separately for each host version and mode. Mark unobservable outcomes `unknown`.
+
+Include recovery in project instructions even for read-only requests. For an unknown write, read the trusted skill's `cards/incident.md` and query only the original operation ID. Never resend while the result is unknown. For a rejected push, check the receipt and both live refs.
 
 | Host | Configuration or check | Runtime |
 | --- | --- | --- |
@@ -62,6 +64,10 @@ dn route --task "Correct a typo" --direct
 An incomplete classification can exit 2 with `incomplete-route-facts`. Supply missing facts. Remove repeated options from old scripts.
 
 For a direct change, verify the result independently, stage only the intended files, then run `dn guard tests` and `dn gate commit`. Keep existing tests, assertions and expected data. Check runner discovery using the project’s actual Bun or Node test command. The guard flags deleted or renamed tests, fewer assertions, new skips or focused tests, and assertion changes alongside implementation edits. If a check is blocked or inconclusive, inspect the reported case and get independent verification of any approved exception. Target updates still require full checks.
+
+For an existing task, validate the trusted CLI and chain the same path with `&& dn handoff --task T1`. Check scope, budget, unresolved operations, plan, applicable approvals and action. See `resume.cards` for the registered list and `currentCards` for this stage. If the list is unavailable, recover the original route receipt. Changing registered cards starts a new revision. A receipt grants no authority.
+
+Optionally add `--brief` to task handoff to trim history or to `dn route` to omit model suggestions. Both modes keep the same decisions and obligations.
 
 ### Formal example with local delivery
 
@@ -140,6 +146,7 @@ For a formal task replace `--plan-file plan.md` with `--plan-set plan.json` in *
 ```json
 {
   "files": ["plan.md", "design.md"],
+  "behaviors": [{"stage":"candidate","target":"browser","id":"B1","checks":["V03","V15"]}],
   "checks": [
     {"stage":"candidate", "target":"browser", "id":"V03", "assertion":"browser ready"},
     {"stage":"candidate", "target":"browser", "id":"V15", "assertion":"reject old bundle", "expected":"wrong-version"}
@@ -147,7 +154,9 @@ For a formal task replace `--plan-file plan.md` with `--plan-set plan.json` in *
 }
 ```
 
-Omit `checks` for a file-only plan. Otherwise declare one row per stage, target and ID. Pin a known `artifact` SHA-256 when available. Only `optional: true` makes a row advisory. Use `dn report --help` for the `runs` example. Add runs to the report above from the actual runner. Keep `verified` as an array, possibly empty. Record the loaded artifact digest, entry, environment, fixture, actor and evidence once per run. Use full Git IDs and the registration receipt. For each result copy the ID and assertion and record `passed`, `failed`, `not_run` (blocked before launch) or `error` (verifier failed after launch, business outcome unknown). For an expected rejection, `passed` also needs an exact `observed` reason.
+The optional `behaviors` pilot groups required checks under a behavior defined in the plan. Use unique keys per stage and target and a nonempty list of distinct required check IDs in that scope. Shared checks are allowed. Other required checks remain mandatory. A missing result keeps the behavior pending. A known failure wins while preserving all gaps. Reviewers must identify omitted behaviors. Older clients reject this format. Restore the matching Kit and original approved inputs before resuming.
+
+Omit both arrays for a file-only plan. Otherwise declare one row per stage, target and ID. Pin a known `artifact` SHA-256 when available. Only `optional: true` makes a row advisory. Use `dn report --help` for the `runs` example. Add runs to the report above from the actual runner. Keep `verified` as an array, possibly empty. Record the loaded artifact digest, entry, environment, fixture, actor and evidence once per run. Use full Git IDs and the registration receipt. For each result copy the ID and assertion and record `passed`, `failed`, `not_run` (blocked before launch) or `error` (verifier failed after launch, business outcome unknown). For an expected rejection, `passed` also needs an exact `observed` reason.
 
 ```sh
 dn report check --task T1 --base "$BASE_SHA" --stage candidate --file report.json --require-pass
@@ -159,7 +168,7 @@ Select one stage at a time. The default is `candidate`. For `combination` includ
 
 | Entry | Use |
 | --- | --- |
-| `devnorm` | Route tasks and load only the listed cards. The router has a 200-token estimate limit, each card 250. |
+| `devnorm` | Use currentCards first, retaining specialist and later-stage obligations. Size estimates are diagnostics. |
 | `devnorm-adopt` | Explicitly request a legacy project assessment with `dn audit`. |
 | `devnorm-recall` | Explicitly recover scoped history and handoff state. |
 | `devnorm-health` | Explicitly request `dn health` checks and prevention tracking. |

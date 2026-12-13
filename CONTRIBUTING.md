@@ -4,7 +4,7 @@ Submit [issues and pull requests to the source repository](https://github.com/sa
 
 ## Verify a build
 
-This is a **release** build of `2.0.1`. For a local preview, repeat the original build in a fresh directory with the same inputs and compare the complete file trees. Keep any uncommitted source changes used for the preview. The commit alone cannot recover them.
+This is a **release** build of `2.1.0`. For a local preview, repeat the original build in a fresh directory with the same inputs and compare the complete file trees. Keep any uncommitted source changes used for the preview. The commit alone cannot recover them.
 
 For a release, first confirm that both repositories have the intended tag and set `TAG` to its exact name. Use Git and the Bun version pinned in the source tag. Clone both tags into a new directory and install only the source build dependencies from the lockfile.
 
@@ -26,4 +26,4 @@ Check the exit code and `ok` result. A mismatch blocks acceptance. Keep both che
 
 ## Change the source
 
-Read `AGENTS.md` and `CONTRIBUTING.md` there. Regenerate changed rules from Lean and rerun affected protocol checks. Keep the router and cards within their budgets. Run `bun run eval:kit` and the required verification for the exact candidate.
+Read `AGENTS.md` and `CONTRIBUTING.md` there. Regenerate changed rules from Lean and rerun affected protocol checks. Explain any growth in the router and cards against the behavior it supports. Run `bun run eval:kit` and the required verification for the exact candidate.

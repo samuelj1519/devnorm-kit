@@ -2,11 +2,11 @@
 name: devnorm
 description: Route and verify software changes.
 ---
-Unknown write? Read cards/incident.md. Query original op ID.
-Push rejected? Read receipt + live refs.
+Use the trusted Kit's bin/dn throughout (verified copy only if absent). No dumps, duplicate hashing or unrelated exploration. Each write needs authority.
 
-Use trusted Kit bin/dn (verified copy only if absent). No dumps. `dn capabilities --json --expect <skill>/capabilities.json` checks CLI hash. Fail? Stop, keep ledger, restore Kit.
-Task ID/unclear registration? Add `&& dn handoff --task T1`. Match scope/plan/approval.
-New? `dn route --task "summary"` with facts. `--direct` only if known, reversible, bounded, no contract/core flow/guarantee changes. Read listed cards. Formal? Verify --task-id registration & required independent prior review.
+Before editing, run `dn capabilities --json --expect <skill>/capabilities.json`. Missing, failed or mismatched? Stop, report which, preserve the ledger and restore the trusted Kit.
+- Unknown write? Read cards/incident.md. Query only the original operation ID. Push rejected? Check receipt and live refs.
+- Existing or uncertain? Check registration. With a task ID chain the check with `&& dn handoff --task T1`. Match project, scope, revision, plan, applicable approvals and action. Stop on drift or gaps blocking that action.
+- New? Pass facts as flags on the first call, e.g. `dn route --task "checkout change" --core-product` for a core journey. Use `--direct` only if known, reversible, bounded and no contract, core journey or guarantee changes. Investigate missing facts read-only. Formal? Confirm --task-id registration and any required independent prior review before implementation.
 
-Verify. To commit, stage, dn guard tests, dn gate commit. Require deliveryVerdict=pass from dn report check --file report.json.
+Read cards/<id>.md together for the work at hand. Use currentCards as a guide. If cardSource requests the original receipt, recover it. Keep specialist cards and later obligations. Verify real effects. Stage intended changes, run dn guard tests and dn gate commit. Require deliveryVerdict=pass from dn report check --file report.json.
