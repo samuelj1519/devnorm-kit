@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "projectionVersion": 2,
   "buildKind": "release",
-  "version": "2.0.0",
-  "tag": "v2.0.0",
+  "version": "2.0.1",
+  "tag": "v2.0.1",
   "dirty": false,
-  "sourceCommit": "b5fae9346642ba3e7b8901ae084d5a4bd0fb24cd",
-  "sourceTree": "e61fd43189766620cd88b22542e669536cea52cb",
-  "buildHash": "d8e9d6217085430b82e72798538d3fc974f970e9a1cc18900135b3dde13008da",
+  "sourceCommit": "95513d6bfa1cbd2040dacccc0d28efc479e147a9",
+  "sourceTree": "9c812f924112cd5842291b12902e20e477d656e3",
+  "buildHash": "d391f2f45263ffda323b16fdc3075a6bdbcb028cbb2c64d1acb1ad634578799a",
   "specLockHash": "2258b78975136b239981ddfef5e0faad5ab560ad94cbfb8a0a98eb7f35a1ffc7",
   "kernelTreeHash": "17bb56c57d1c8fbd5c3050fe260e492173d15594957a31a07f0650b38e1e3123",
   "protocolsTreeHash": "0f795d2e15540c30a89fbb4a71f104218d020f89b99e4ae04d9e810a873d6bce",
@@ -46,5 +46,5 @@
       "version": 3
     }
   ],
-  "dnBinarySha256": "8335e93e7263615b762d5b3cef32d6b861a2a8fa263448d61ab947a2776fcc61"
+  "dnBinarySha256": "7ee743ff411e8a21d572c1c85ea2e4477bb3fde16349e221dce7dbe9debd283d"
 }

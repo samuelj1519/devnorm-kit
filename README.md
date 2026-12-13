@@ -2,7 +2,7 @@
 
 DevNorm helps a developer and an independent reviewer agree on a task, protect existing tests, and verify the exact Git changes going to a target. Humans decide goals and authorize writes. The bundled `dn` CLI checks recorded evidence.
 
-**release build 2.0.0** · Source commit `b5fae9346642ba3e7b8901ae084d5a4bd0fb24cd` · 39 audited Lean 4 theorems · Build hash `d8e9d6217085430b82e72798538d3fc974f970e9a1cc18900135b3dde13008da`
+**release build 2.0.1** · Source commit `95513d6bfa1cbd2040dacccc0d28efc479e147a9` · 39 audited Lean 4 theorems · Build hash `d391f2f45263ffda323b16fdc3075a6bdbcb028cbb2c64d1acb1ad634578799a`
 
 A preview can include local changes. A release build identifies the intended tag. Check both remotes separately for publication. [Verify the build](CONTRIBUTING.md) before using it.
 
@@ -18,7 +18,7 @@ SKILL="$HOME/.agents/skills/devnorm"
 "$SKILL/bin/dn" capabilities --json --expect "$SKILL/capabilities.json"
 ```
 
-Expect `2.0.0`, exit 0 and `ok=true` with a matching protocol, operations, source revision, build kind and CLI SHA-256. Different builds can share a version. If `bin/dn` is missing, independently verify the origin of any replacement **before executing it**, then check that executable against this skill's manifest. On missing capabilities, mismatch or error, stop writes, keep the original ledger and restore the complete verified package. Upgrade older skills together with their CLI. Older instructions cannot enforce this check.
+Expect `2.0.1`, exit 0 and `ok=true` with a matching protocol, operations, source revision, build kind and CLI SHA-256. Different builds can share a version. If `bin/dn` is missing, independently verify the origin of any replacement **before executing it**, then check that executable against this skill's manifest. On missing capabilities, mismatch or error, stop writes, keep the original ledger and restore the complete verified package. Upgrade older skills together with their CLI. Older instructions cannot enforce this check.
 
 Use that exact executable for every `dn` command below. If using PATH, prepend its directory and check `command -v dn` in the shell that runs the task and hooks.
 
