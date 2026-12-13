@@ -2,7 +2,7 @@
 
 > Lean 4 verified workflow skills and deterministic `dn` Harness for AI coding agents — ~2.5k tokens total, zero framework bloat.
 
-**Release**: `v1.2.0` · **Source**: [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm) (`c8579d62b0f1dfc1c482bfcbd454491fdf8edd9b`) · **Proofs**: 22 Lean 4 Core theorems (0 `sorryAx`) · **Build Hash**: `b7d7f5edbbd2642874398a898a449b81c9b311e03f9b00ca1153dd90b9a69b06`
+**Release**: `v1.4.0` · **Source**: [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm) (`d6eca38c8d01e2fadce91eb69d2d6764d5009d61`) · **Proofs**: 22 Lean 4 Core theorems (0 `sorryAx`) · **Build Hash**: `28d2054de04b6a58a14366a14e706c3b350e4991217e0f7b5a6d5f78e0e8b841`
 
 ---
 
@@ -52,9 +52,9 @@ dn init --quick "bun run verify:quick" --full "bun run verify"
 For environments without Node/`npx` or strict tag-pinned installs:
 
 ```sh
-git clone --branch v1.2.0 --depth 1 https://github.com/samuelj1519/devnorm-kit.git /tmp/devnorm-kit
+git clone --branch v1.4.0 --depth 1 https://github.com/samuelj1519/devnorm-kit.git /tmp/devnorm-kit
 mkdir -p ~/.agents/skills
-cp -R /tmp/devnorm-kit/skills/devnorm /tmp/devnorm-kit/skills/devnorm-recall ~/.agents/skills/
+cp -R /tmp/devnorm-kit/skills/devnorm /tmp/devnorm-kit/skills/devnorm-recall /tmp/devnorm-kit/skills/devnorm-adopt /tmp/devnorm-kit/skills/devnorm-health ~/.agents/skills/
 ```
 
 - **Upgrading from older installs**: remove retired `devnorm-sources`, `devnorm-debug`, `devnorm-design`, `devnorm-interview`, `devnorm-review`, `devnorm-tdd`, and `devnorm-verify` folders from `~/.agents/skills/`.
@@ -84,12 +84,14 @@ Task ──▶ dn route --task "..." (64-row Lean 4 truth table)
 
 ## What's Included
 
-### 2 Skills (`skills/`)
+### 4 Skills (`skills/`)
 
 | Skill | Invocation | Purpose |
 | --- | --- | --- |
 | `devnorm` | Auto / default entrypoint | 193-token router + 12 lazy-loaded stage micro-cards + bundled `bin/dn` Harness |
 | `devnorm-recall` | Explicit only (`disable-model-invocation: true`) | Recover prior decisions, context, and handoff state when resuming work |
+| `devnorm-adopt` | Explicit only (`disable-model-invocation: true`) | Audit a legacy repo with `dn audit`, trim over-engineered gates, and plan vertical-slice adoption |
+| `devnorm-health` | Explicit only (`disable-model-invocation: true`) | Run milestone architecture health checks and enforce `HealthInv` second-occurrence prevention via `dn health` |
 
 ### 12 Lazy-Loaded Stage Micro-Cards (`skills/devnorm/cards/`)
 
@@ -105,6 +107,7 @@ Task ──▶ dn route --task "..." (64-row Lean 4 truth table)
 | Command | Deterministic Guarantee |
 | --- | --- |
 | `dn init` | Scaffolds `.devnorm/config.json` (`commitCmd`, `fixCmd`, `quickCmd`, `fullCmd`, optional `roles`) and non-destructive Git `pre-commit` / `pre-push` hooks with bundled `bin/dn` + `bun` fallback |
+| `dn audit` | Read-only legacy-repo readiness audit (Git/hooks, lockfiles, large blobs, `test-guard` gaps, CI floor, optional `--probe` in isolated `git archive` tree) |
 | `dn route` | Evaluates the Lean 4 64-row decision table + diff sensitive-path signals to pick `direct`/`formal`, minimal cards, and host-agnostic `recommended_roles` |
 | `dn explain [rule]` | Offline lookup of the 8 Lean 4 SSOT core rules, required guards, and proven theorem names |
 | `dn candidate pin` | Pins exact `HEAD` + staged Git tree SHA and author session into externalized SQLite WAL state |
@@ -113,6 +116,7 @@ Task ──▶ dn route --task "..." (64-row Lean 4 truth table)
 | `dn gate <commit\|integrate\|push>` | Runs read-only `commitCmd`/`quickCmd` or `fullCmd` on isolated materialized staged/merged Git trees (surfacing `fixHint` on failure without mutating staged files); fails closed on push-URL sentinel or tampering |
 | `dn budget <init\|topup\|grant\|reserve\|settle\|check>` | Atomic SQLite `BEGIN IMMEDIATE` dispatch ledger isomorphic to `Dispatch.tla` (deduped causes, funding ≠ authority) |
 | `dn handoff` | Read-only deterministic session handoff snapshot (JSON or Markdown) capturing Git state, pinned candidate, reviews, budgets, and open/unknown op IDs |
+| `dn health <run\|open\|finding\|prevent\|resolve\|close\|status>` | Runs registered read-only `healthCmds` and enforces Lean 4 `HealthInv` in SQLite (blocks closing cycles with open blockers or 2nd-occurrence issue classes lacking prevention) |
 | `dn report check` | Validates final delivery JSON and blocks silent passes when hooks or checks are `uncovered` / `not_run` |
 | `dn hook <pre-bash\|post-bash\|stop>` | Ready-to-wire host lifecycle hooks (`hooks/claude-settings.json`, `hooks/cursor-hooks.json`) |
 
@@ -122,12 +126,12 @@ Task ──▶ dn route --task "..." (64-row Lean 4 truth table)
 
 This repository is a **pure compiled projection** of [samuelj1519/devnorm](https://github.com/samuelj1519/devnorm). Do not hand-edit files here—submit issues and PRs to the source repository (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
-Recompute and verify byte-for-byte parity from source tag `v1.2.0` without trusting release logs:
+Recompute and verify byte-for-byte parity from source tag `v1.4.0` without trusting release logs:
 
 ```sh
-git clone --branch v1.2.0 --depth 1 https://github.com/samuelj1519/devnorm.git /tmp/devnorm-src
+git clone --branch v1.4.0 --depth 1 https://github.com/samuelj1519/devnorm.git /tmp/devnorm-src
 (cd /tmp/devnorm-src && bun install --frozen-lockfile)
-bun --no-install /tmp/devnorm-src/scripts/kit/cli.ts verify-kit v1.2.0 --source /tmp/devnorm-src --kit /tmp/devnorm-kit
+bun --no-install /tmp/devnorm-src/scripts/kit/cli.ts verify-kit v1.4.0 --source /tmp/devnorm-src --kit /tmp/devnorm-kit
 ```
 
 ---

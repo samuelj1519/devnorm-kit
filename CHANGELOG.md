@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.4.0 (2026-12-11)
+
+新增周期性架构体检调度与 `HealthInv` 原子账本命令 `dn health`，以及显式按需能力包 `devnorm-health`（补齐入场 `devnorm-adopt`、交接 `devnorm-recall`、演进 `devnorm-health` 三阶段显式能力包闭环；全量向下兼容 `1.3.x`，日常路由与 12 张阶段微卡片 Token 零增长）：
+
+### `dn` Harness（`src/dn/`）
+- **可选体检配置 `healthCmds`**：`.devnorm/config.json` 新增向下兼容的 `healthCmds`（1–10 项具名只读体检命令，`cmd[0]` 禁空白且 `name` 去重）。
+- **周期体检调度与 `HealthInv` 原子账本 `dn health`**：新增 `dn health <run|open|finding|prevent|resolve|close|status>`：
+  - `run`（严格只读不落库）在仓库根路径约束下有界执行 `healthCmds`，未配置或工具缺失（`ENOENT`/`EACCES`）如实记 `not_run` / `uncovered`；
+  - `open` / `finding` / `prevent` / `resolve` / `close` 基于外部 `--state-dir` SQLite WAL（`BEGIN IMMEDIATE`）与 Lean 4 `Health.lean` 精确同构，跨周期累计同类问题第 2 次发现且未登记防复发措施或存在未核销阻断项时硬阻断结案；
+  - `status` 严格只读并兼容无 `health_*` 表的旧 `state.sqlite`。
+
+### 显式能力包、标准与差分测试（`kit/explicit/`、`standard/`、`tests/`）
+- **显式技能 `devnorm-health`**：新增 `kit/explicit/devnorm-health/SKILL.md`（`disable-model-invocation: true`，`<= 250` raw tokens），随 `buildKit` 自动投影至 `skills/devnorm-health/` 与独立 `THIRD_PARTY_NOTICES.md`（全包 35 文件、`explicitSkillCount: 3`、`agentReachableTokens: 3142`）。
+- **Lean 4 `Health.lean` ↔ SQLite 差分测试**：新增 60 条随机单周期轨迹与多周期跨类隔离测试，验证 `HealthInv` 100% 一致；同步 `standard/3-质量与标准演进.md`（§3.1–3.2）与中英文 README / Kit README 模板。
+
+## 1.3.0 (2026-12-11)
+
+新增存量项目只读接入诊断命令 `dn audit` 与显式按需接入能力包 `devnorm-adopt`，补齐显式技能确定性校验与老项目渐进接入指引（全量向下兼容 `1.2.x`，日常路由与 12 张阶段微卡片 Token 零增长）：
+
+### `dn` Harness（`src/dn/`）
+- **存量项目只读诊断 `dn audit`**：新增 `dn audit [--cwd <dir>] [--format json|md] [--probe] [--large-file-mb <N>] [--probe-timeout-ms <ms>]`，离线只读扫描 Git 状态、大体积跟踪 blob（`-z` NUL 路径并过滤子模块）、未纳管 Git hooks 与 `core.hooksPath`、锁文件、`test-guard` 未覆盖语言/测试候选、CI 兜底与 `AGENTS.md` 体积，并对磁盘读取施加正则文件、`realpathSync` 路径约束与 1 MiB 上限；支持显式 `--probe` 在隔离 `git archive` 目录中有界超时试跑项目命令。
+- **隔离树临时目录清理修复**：导出并修复 `materializeTreeIsolated` 异常路径下的临时目录泄漏。
+
+### 显式能力包与编译器（`kit/explicit/`、`src/kit/`、`src/spec/`）
+- **显式接入技能 `devnorm-adopt`**：新增 `kit/explicit/devnorm-adopt/SKILL.md`（`disable-model-invocation: true`，245 raw tokens），围绕 `dn audit` 摸底、历史门禁「准入 4 问」退场审批、基线冻结与垂直切片拆单编排老项目冷启动，所有实际修改严格交回主 `devnorm` 流程执行。
+- **显式技能自动校验与投影**：`src/kit/cards.ts` 新增 `loadAndValidateExplicitSkills`（校验 `disable-model-invocation: true`、目录名对齐、≤250 raw tokens、LF 换行与零禁止外链），接入 `check:standard` 与 `buildKit` 自动投影独立 `SKILL.md` 与 `THIRD_PARTY_NOTICES.md`。
+
+### 标准与接入模板（`standard/`、`templates/`）
+- 在 `standard/2-任务与协作流程.md`（§2.1）与 `templates/项目接入.md` 串联存量项目渐进接入要点与核对清单。
+
 ## 1.2.0 (2026-12-11)
 
 补齐跨宿主角色档位路由、确定性会话交接快照、轻量化方案拷问/垂直切片/收口去水，并首次实测跑通全部 4 个 TLA+ 并发协议与守卫变异检查（全量向下兼容 `1.1.x`）：
