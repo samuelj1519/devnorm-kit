@@ -1,9 +1,7 @@
-# Independent Review (Non-Author)
+# Independent review
 
-Evidence review: judge a pinned candidate on a clean copy in a fresh session (use `recommended_roles.review` deep tier); never re-implement. Run `dn review open` first.
+Use `candidateId` as ID in `dn review open --candidate ID --base main --reviewer C`. Save `reviewId` as RID. Retained contributors cannot sign. If your edits enter the candidate run `dn review handoff --review RID` and change reviewers.
 
-- Audit **contract alignment**, **assumption/exemption lists** (`not_run`, allowlists, `trusted`/axioms, skips), and **diff unslop** (flag restating comments, pointless single-use wrappers, dead shims, unrelated edits) before trusting green logs.
-- Personally execute critical paths from real public entrypoints; cite other valid logs explicitly—never treat author logs as your own run.
-- Verdict precedence: `FAIL` (any known mandatory violation; still list remaining gaps) > `PENDING` (missing required evidence) > `PASS`. Zero findings is valid.
-- If your own code or assertions enter the candidate, stop and run `dn review handoff` so another non-author signs.
-- Finish with `dn review sign --verdict <PASS|FAIL|PENDING>`.
+In a fresh session check contracts, exemptions, assumptions and the full diff. Run critical paths on a clean copy. For shared writes vary entrypoint or timing. Verify unrelated records and drafts stay intact. Separate author logs from your runs.
+
+Use `dn review sign --review RID --reviewer C --verdict PASS` only with all evidence. Use FAIL for mandatory failures, else PENDING for missing evidence. List all `--gaps`. After repair pin and review again. Link each gap via `--resolutions '{"rev-xxxx":["evidence"]}'`. Recording does not imply approval.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0 (2026-12-13)
+
+- **升级前**停用旧写入器，备份原账本并在副本演练升级至 v7。整体更换技能和 CLI，用 `dn capabilities --json --expect` 指定随包清单核对。旧脚本仅传任务描述可能收到 `incomplete-route-facts` 并退出 2。补充事实，仅在满足直接任务全部条件时用 `--direct`。命令不接受重复选项。
+- 正式任务支持准确方案前审、按目标追踪、非作者复核和 `dn handoff` 续办。可选 `--plan-set` 固定多文件方案和必验项。`dn report check --task T1 --stage candidate --require-pass` 可检查漏项、错版、错因和检查器失败。旧单文件报告不推断必验集合。
+- 发布前核对版本对应的必审任务。相同落地组合支持批量核销。更新中英文选卡、反例、复发复验与宿主配置指引，Cursor 模板位于 `hooks/cursor/hooks.json`。实际加载与业务收益须另验。
+- 需要回退时保留新账本和日志，旧版配升级前的备份在隔离目录恢复。升级后已有写入须先对账，不能覆盖新记录或用空库续办。
+
 ## 1.4.0 (2026-12-11)
 
 新增周期性架构体检调度与 `HealthInv` 原子账本命令 `dn health`，以及显式按需能力包 `devnorm-health`（补齐入场 `devnorm-adopt`、交接 `devnorm-recall`、演进 `devnorm-health` 三阶段显式能力包闭环；全量向下兼容 `1.3.x`，日常路由与 12 张阶段微卡片 Token 零增长）：

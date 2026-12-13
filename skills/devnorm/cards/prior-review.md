@@ -1,11 +1,12 @@
-# Prior Design Review (Non-Author)
+# Prior design review
 
-Mandatory before editing runtime code when altering core user journeys (even if reversible), product commitments, trust/authority boundaries, shared writes, migration/recovery, or irreversible side effects.
+Pause work affecting core flows, commitments, authority, shared writes, data integrity, migration, recovery or irreversible effects. Investigate unknowns read-only.
 
-Approve ONLY when all 4 hold in a fresh non-author session (use `recommended_roles.design` / `review` deep tier):
-1. Solves a real user task and matches agreed product principles.
-2. Premises & failure edges are interrogated with evidence; non-trivial architecture changes compare ≥2 real options (plus subtraction check) and record owner approvals.
-3. Result-changing branches specify allow, deny, failure, recovery, and final-writer rechecks.
-4. Every critical behavior defines initial state, operation, independent expectation, verification entrypoint, and stage gate.
+A fresh non-author checks the registered plan, architecture, models and tests.
 
-Missing required evidence → halt dependent implementation and report exact blockers.
+1. Confirm the task and product principles.
+2. Verify assumptions, owner approvals and alternatives.
+3. Check allow, deny, failure and recovery at the final writer. For shared work separate capacity, wait limits and result ownership.
+4. Check each critical path's setup, action, entrypoint, stage and independent expectation. For ambiguity or shared state contrast two cases. Who stays unaffected?
+
+After all pass run `dn review prior --task T1 --plan-file plan.md --author A --reviewer D --verdict PASS`. For sets substitute the registered `--plan-set`. Confirm `recorded: true` and `PASS`. Record failures with `FAIL`. Register and review changed or unbound plans. Resolve gaps before starting.

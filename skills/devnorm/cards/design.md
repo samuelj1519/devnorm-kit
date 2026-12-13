@@ -1,7 +1,6 @@
 # Design
 
-- Start from one real task or failing sample; **subtract before you add**, and split work into end-to-end **vertical slices** fit for one fresh context (never horizontal layer batches).
-- Interrogate premises & failure edges; for non-trivial architecture changes, compare ≥2 real options with rejection reasons.
-- Define independent expectations (contracts, source data, user samples)—never derive from candidate output.
-- Push constraints down the deterministic ladder (native first): types/shape > static/lint > property/behavior tests > formal/runtime invariants > harness gates > cards.
-- Trace entrypoints to the single writer: declare ownership, trust boundaries, worktree isolation, failure/recovery, and rollback; bind formal models via codegen or differential tests.
+- Slice work end-to-end. Compare two designs for major changes.
+- Define the final writer, trust boundaries, isolation and recovery. Contrast histories with identical signals or reused IDs needing different actions. Stay read-only without distinguishing evidence.
+- Derive expectations from contracts or independent data. Bind models by generation or differential tests.
+- Register on the task branch. For core work use `dn route --task "checkout" --core-product --task-id T1 --plan-file plan.md --target-ref refs/heads/main`. For multiple files substitute `--plan-set plan.json`. Add `--remote origin` for remotes. Match `taskId`, `routeRevision`, `planSha256` and require `taskRoutePersisted=true`.

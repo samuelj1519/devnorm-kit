@@ -1,8 +1,7 @@
-# Implement & Self-Check
+# Implement and check
 
-- Reuse repo code, stdlib, and locked deps; never auto-install at runtime.
-- Wire one real path; keep scripts non-interactive and worktree-safe (dynamic ports, isolated outputs, single lockfile writer).
-- Run explicit `fixCmd` for formatting/autofix; use sample-tested AST codemods for repo-wide edits.
-- Run `dn guard tests` before commit; never drop tests/assertions, add `.skip/.only`, or edit assertions with code without exact-diff approval.
-- Escalate regressions or 2 failed fixes on one hypothesis to `formal`; run `dn candidate pin --author <session>` before review.
-- Delete deprecated APIs and dead code once callers migrate.
+- Reuse code, standard libraries and locked dependencies. Keep scripts offline, isolated and non-interactive. Run `fixCmd` explicitly, inspect the diff and restage.
+- Map competing entrypoints to the final write or render. Migrate callers, then remove obsolete APIs and dead code.
+- Run the real entrypoint and `dn guard tests` on staged files. Keep tests, data and assertions. Weakening needs exact-diff approval and independent verification. Investigate pending cases first.
+- Switch to formal on regression or two failed repairs. Keep the task ID.
+- For formal review run `dn candidate pin --author A --task T1` on the task commit or exact staged target. Check task and SHAs. Share `candidateId`.

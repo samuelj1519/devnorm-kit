@@ -1,11 +1,14 @@
-# Actual Verification & Acceptance
+# Verification and acceptance
 
-Claim ONLY what evidence directly proves. Track 4 layers separately:
-1. **Candidate**: fixed version, real entrypoint, independent expectation, failure/recovery replay.
-2. **Deployed**: read back live artifact, config, and scope from target.
-3. **User task**: fresh representative sample run without author help.
-4. **Value**: confirm original bottleneck improved (log owner/window if deferred).
+Report separately.
 
-- Run a one-command runtime self-check when available (errors, contract/layout/a11y faults).
-- Bind formal models to runtime via codegen/differential tests; list all unproven assumptions.
-- Separate static, mocked, real-service, native, and live-model runs; unrun → `not_run` (never pass).
+1. Pinned candidate. Test real entrypoints, diagnostics and recovery with independent samples. For races, vary event order and inspect effects.
+2. Artifact, config and scope read from the target.
+3. Representative user completing the task unaided.
+4. Measured outcomes or follow-up owner and window.
+
+Probe self-checks with wrong artifacts or omissions. Match exact rejection reasons. Missing prerequisites mean `not_run`. Verifier crashes or timeouts fail checks. Business outcome stays unknown.
+
+For production run `dn explain production-recovery`. Require artifact, authority, cohort, window, thresholds, stop criteria and rehearsed recovery.
+
+State model assumptions and simulations. For declared checks see `dn report --help` for runs. Include `headSha`, `verified` (check and exit), `unrun`, `gaps` and `uncovered` hooks.

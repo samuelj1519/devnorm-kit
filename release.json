@@ -1,15 +1,17 @@
 {
   "schemaVersion": 2,
-  "version": "1.4.0",
-  "tag": "v1.4.0",
+  "projectionVersion": 2,
+  "buildKind": "release",
+  "version": "2.0.0",
+  "tag": "v2.0.0",
   "dirty": false,
-  "sourceCommit": "d6eca38c8d01e2fadce91eb69d2d6764d5009d61",
-  "sourceTree": "27860bc19da005d8ff8a769cdb085471beefba9a",
-  "buildHash": "28d2054de04b6a58a14366a14e706c3b350e4991217e0f7b5a6d5f78e0e8b841",
-  "specLockHash": "6e7a73aa707d0b8db729f6a8996bb71b99d36d01f087218dae9871e5df49b93f",
-  "kernelTreeHash": "3060c5f0bd3a979ba4eb96233e7b89e16874a7ff8ed30392cd9bdf8cb287f60b",
-  "protocolsTreeHash": "5bf422dacdc0d30a337fada339ebf6b5ba40aef466293d59dec1094a8c272f92",
-  "verifiedTheorems": 22,
+  "sourceCommit": "b5fae9346642ba3e7b8901ae084d5a4bd0fb24cd",
+  "sourceTree": "e61fd43189766620cd88b22542e669536cea52cb",
+  "buildHash": "d8e9d6217085430b82e72798538d3fc974f970e9a1cc18900135b3dde13008da",
+  "specLockHash": "2258b78975136b239981ddfef5e0faad5ab560ad94cbfb8a0a98eb7f35a1ffc7",
+  "kernelTreeHash": "17bb56c57d1c8fbd5c3050fe260e492173d15594957a31a07f0650b38e1e3123",
+  "protocolsTreeHash": "0f795d2e15540c30a89fbb4a71f104218d020f89b99e4ae04d9e810a873d6bce",
+  "verifiedTheorems": 39,
   "rules": [
     {
       "id": "simple-route",
@@ -17,7 +19,7 @@
     },
     {
       "id": "prior-design-review",
-      "version": 4
+      "version": 5
     },
     {
       "id": "test-protection",
@@ -25,11 +27,11 @@
     },
     {
       "id": "formal-review-gate",
-      "version": 4
+      "version": 5
     },
     {
       "id": "integration-trusted-full",
-      "version": 4
+      "version": 5
     },
     {
       "id": "production-recovery",
@@ -37,12 +39,12 @@
     },
     {
       "id": "git-delivery",
-      "version": 3
+      "version": 4
     },
     {
       "id": "bounded-dispatch",
       "version": 3
     }
   ],
-  "dnBinarySha256": "0e31d3f5d9055ffc62d05f3935aa3b3cdbb7c04ce25c3550b6998dd8a69bd19f"
+  "dnBinarySha256": "8335e93e7263615b762d5b3cef32d6b861a2a8fa263448d61ab947a2776fcc61"
 }
