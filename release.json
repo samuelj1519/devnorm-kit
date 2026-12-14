@@ -2,16 +2,16 @@
   "schemaVersion": 2,
   "projectionVersion": 2,
   "buildKind": "release",
-  "version": "2.1.0",
-  "tag": "v2.1.0",
+  "version": "2.2.0",
+  "tag": "v2.2.0",
   "dirty": false,
-  "sourceCommit": "a79adbf454d2455420bfc3b9e04ccd7d928804b6",
-  "sourceTree": "d088730a518faa520aab04ebb89c98fd72944d55",
-  "buildHash": "c2f4df9398fb560269cb1ba53085b3de3d6de3bd8ed06d61d3696dcbed6bd4fc",
-  "specLockHash": "4fc8f9cc15619dc092f5e9d46d8c3ea2e8fef0d6b28dd53eb279d9808a3659dd",
-  "kernelTreeHash": "db0026e609a95de674d0b2771413a3a4497af6b5ae7745e0c20f3e77f74b300d",
+  "sourceCommit": "e8ea69f24e7362ae52888c9d68fea953b5565418",
+  "sourceTree": "8dcea1dd89d89c2fbff64aabbdd7bb5116f48509",
+  "buildHash": "41ad9614287840d4914373f87b40d626248485af3ba3dbd34948ac4c5d307d6e",
+  "specLockHash": "21a1bb3ea7849fd12b5cd8399ee7af0b3753c614e718404832197fae57a3791f",
+  "kernelTreeHash": "523ae720d188780630ebeac4f99947fc4a7ec6dc80ae5b6e049ac40dd8c26e99",
   "protocolsTreeHash": "0f795d2e15540c30a89fbb4a71f104218d020f89b99e4ae04d9e810a873d6bce",
-  "verifiedTheorems": 43,
+  "verifiedTheorems": 48,
   "rules": [
     {
       "id": "simple-route",
@@ -46,5 +46,5 @@
       "version": 4
     }
   ],
-  "dnBinarySha256": "e4f772ae3c725a68e70ce3f658393cd07207aafae038f2ca16e471d535e7652b"
+  "dnBinarySha256": "20f789ec5a1564d68fb54d012a8da6474665edc261780be669aa13ba2b3d0125"
 }

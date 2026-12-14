@@ -2,7 +2,7 @@
 
 DevNorm helps a developer and an independent reviewer agree on a task, protect existing tests, and verify the exact Git changes going to a target. Humans decide goals and authorize writes. The bundled `dn` CLI checks recorded evidence.
 
-**release build 2.1.0** · Source commit `a79adbf454d2455420bfc3b9e04ccd7d928804b6` · 43 audited Lean 4 theorems · Build hash `c2f4df9398fb560269cb1ba53085b3de3d6de3bd8ed06d61d3696dcbed6bd4fc`
+**release build 2.2.0** · Source commit `e8ea69f24e7362ae52888c9d68fea953b5565418` · 48 audited Lean 4 theorems · Build hash `41ad9614287840d4914373f87b40d626248485af3ba3dbd34948ac4c5d307d6e`
 
 A preview can include local changes. A release build identifies the intended tag. Check both remotes separately for publication. [Verify the build](CONTRIBUTING.md) before using it.
 
@@ -10,7 +10,7 @@ A preview can include local changes. A release build identifies the intended tag
 
 Use Git and the Bun version pinned in the source checkout’s `.bun-version`. Inspect existing installations before replacing them. Copy the verified `skills/devnorm` directory into the host's skills directory. Include the three auxiliary directories for explicit commands. Each copy must include its nested files.
 
-`skills/devnorm/bin/dn` is a single file (~994 KB). Runtime dependencies are bundled. Set `SKILL` to the actual directory containing this skill's `SKILL.md`. The example uses a shared installation.
+`skills/devnorm/bin/dn` is a single file (~1014 KB). Runtime dependencies are bundled. Set `SKILL` to the actual directory containing this skill's `SKILL.md`. The example uses a shared installation.
 
 ```sh
 SKILL="$HOME/.agents/skills/devnorm"
@@ -18,7 +18,7 @@ SKILL="$HOME/.agents/skills/devnorm"
 "$SKILL/bin/dn" capabilities --json --expect "$SKILL/capabilities.json"
 ```
 
-Expect `2.1.0`, exit 0 and `ok=true` with a matching protocol, operations, source revision, build kind and CLI SHA-256. Different builds can share a version. If `bin/dn` is missing, independently verify the origin of any replacement **before executing it**, then check that executable against this skill's manifest. On missing capabilities, mismatch or error, stop writes, keep the original ledger and restore the complete verified package. Upgrade older skills together with their CLI. Older instructions cannot enforce this check.
+Expect `2.2.0`, exit 0 and `ok=true` with a matching protocol, operations, source revision, build kind and CLI SHA-256. Different builds can share a version. If `bin/dn` is missing, independently verify the origin of any replacement **before executing it**, then check that executable against this skill's manifest. On missing capabilities, mismatch or error, stop writes, keep the original ledger and restore the complete verified package. Upgrade older skills together with their CLI. Older instructions cannot enforce this check.
 
 Use that exact executable for every `dn` command below. If using PATH, prepend its directory and check `command -v dn` in the shell that runs the task and hooks.
 
@@ -163,6 +163,24 @@ dn report check --task T1 --base "$BASE_SHA" --stage candidate --file report.jso
 ```
 
 Select one stage at a time. The default is `candidate`. For `combination` include `baseSha` and the merged tree. Use the candidate tree for `activation`, `userTask` and `benefit`. Each mandatory row needs one matching `direct` result. Label other sources `indirect` or `reused` and rerun required checks. Failures take precedence over missing results. Duplicates, unclassified gaps and missing mandatory checks prevent a pass. A report checks recorded claims only. Independently inspect the original evidence and confirm the actual host and user outcome.
+
+## Repair and recurrence
+
+Describe the broken promise with `--area debug`. Use `--regression` for a confirmed regression or `--failed-attempts 2` after two real repairs fail under one hypothesis. Keep the actual risk flags. For a tracked task see `dn route --help` for the optional `--repair` record. Reuse the attempt ID on retries. A new hypothesis cannot undo required review.
+
+**Before the first v8 write**, stop old writers, including hooks, and close old connections. If you cannot ensure exclusive access, postpone migration. The first write backs up the ledger and upgrades it in a transaction. Read-only v7 inspection is supported. On interruption check the version and integrity before resuming. Stop writes and reconcile new evidence before any restore.
+
+A project can track several safeguards per rule. In a disposable ledger try this synthetic example. Use real evidence for real projects.
+
+```sh
+dn health open --cycle C
+dn health finding --cycle C --class once --summary "release repeated" --event E1 --target api --sample replay --affected-version 1 --coverage before
+dn health prevent --cycle C --class once --kind auto-ticket --ref T1 --target api --measure guard --owner team --review-at 2027-06-01 --expect-revision 0 --state active --proof '{"class":"once","target":"api","measure":"guard","revision":1,"version":"2","implementation":"commit","check":"release","runner":"integration","events":["E1"],"bad":{"sample":"duplicate","result":"rejected","reason":"once","evidence":"run/a"},"good":{"sample":"new","result":"passed","evidence":"run/b"},"deployment":{"target":"api","version":"2","evidence":"readback"}}'
+dn health close --cycle C
+dn health status
+```
+
+Use the current revision as the next expected base. For `planned` omit proof. All other proofs include class, target, measure and new revision. Add version and implementation for `implemented`, both controls and covered event IDs for `verified`, then matching deployment for `active`. Use fresh evidence references. A new `applicable` occurrence puts affected safeguards back under review. Use `before`, `outside` or `unknown` when appropriate. For `manual` include execution and exit, with `--kind non-automatable --manual-step`. For `retired` include approval, replacement and recovery. For an old unscoped ticket, keep its original class, kind and reference. Retire it with an owner, review date, expected revision and approved retirement proof using empty target and measure strings, omitting those two flags. Verify execution independently. Link an existing task with `--task` to carry related obligations into handoff and reporting.
 
 ## Skill and command reference
 

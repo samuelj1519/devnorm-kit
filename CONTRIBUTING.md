@@ -1,10 +1,12 @@
 # Contributing to DevNorm Kit
 
-Submit [issues and pull requests to the source repository](https://github.com/samuelj1519/devnorm). Releases replace the generated Kit tree. Manual edits here break verification.
+The maintainer releases this generated tree. Keep project evidence local. Using the Kit does not authorize source changes.
+
+For voluntary feedback, run `dn health feedback` or `dn health feedback --finding F --format json`. No upload occurs. Fill in a synthetic example, expected and observed behavior, applicable conditions, a simpler alternative and its cost. Keep the same ID on forwarding, increment the revision on edits. Review the exact text and destination with the project owner before sharing a file or opening a [source issue](https://github.com/samuelj1519/devnorm/issues/new/choose). Never post private data or logs. See [SECURITY.md](SECURITY.md) for sensitive reports.
 
 ## Verify a build
 
-This is a **release** build of `2.1.0`. For a local preview, repeat the original build in a fresh directory with the same inputs and compare the complete file trees. Keep any uncommitted source changes used for the preview. The commit alone cannot recover them.
+This is a **release** build of `2.2.0`. For a local preview, repeat the original build in a fresh directory with the same inputs and compare the complete file trees. Keep any uncommitted source changes used for the preview. The commit alone cannot recover them.
 
 For a release, first confirm that both repositories have the intended tag and set `TAG` to its exact name. Use Git and the Bun version pinned in the source tag. Clone both tags into a new directory and install only the source build dependencies from the lockfile.
 
@@ -24,6 +26,6 @@ For a release, first confirm that both repositories have the intended tag and se
 
 Check the exit code and `ok` result. A mismatch blocks acceptance. Keep both checkouts for diagnosis. A matching tree verifies the compiled projection only. Check host loading and real user workflows separately.
 
-## Change the source
+## For the source maintainer
 
 Read `AGENTS.md` and `CONTRIBUTING.md` there. Regenerate changed rules from Lean and rerun affected protocol checks. Explain any growth in the router and cards against the behavior it supports. Run `bun run eval:kit` and the required verification for the exact candidate.

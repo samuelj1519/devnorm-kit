@@ -6,6 +6,7 @@
     "audit",
     "route",
     "route --brief",
+    "route --task-id --repair",
     "plan-set behaviors",
     "route --task-id --plan-file",
     "route --task-id --plan-set",
@@ -28,15 +29,17 @@
     "handoff",
     "handoff --brief",
     "health",
+    "health feedback",
+    "health prevent --measure",
     "report check",
     "report check --require-pass",
     "report check --stage",
     "hook stop"
   ],
-  "version": "2.1.0",
+  "version": "2.2.0",
   "buildKind": "release",
-  "sourceCommit": "a79adbf454d2455420bfc3b9e04ccd7d928804b6",
-  "sourceTree": "d088730a518faa520aab04ebb89c98fd72944d55",
+  "sourceCommit": "e8ea69f24e7362ae52888c9d68fea953b5565418",
+  "sourceTree": "8dcea1dd89d89c2fbff64aabbdd7bb5116f48509",
   "dirty": false,
-  "dnBinarySha256": "e4f772ae3c725a68e70ce3f658393cd07207aafae038f2ca16e471d535e7652b"
+  "dnBinarySha256": "20f789ec5a1564d68fb54d012a8da6474665edc261780be669aa13ba2b3d0125"
 }
