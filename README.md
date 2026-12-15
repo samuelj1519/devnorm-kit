@@ -2,7 +2,7 @@
 
 DevNorm helps a developer and an independent reviewer agree on a task, protect existing tests, and verify the exact Git changes going to a target. Humans decide goals and authorize writes. The bundled `dn` CLI checks recorded evidence.
 
-**release build 2.2.0** · Source commit `e8ea69f24e7362ae52888c9d68fea953b5565418` · 48 audited Lean 4 theorems · Build hash `41ad9614287840d4914373f87b40d626248485af3ba3dbd34948ac4c5d307d6e`
+**release build 2.3.0** · Source commit `81d4c978356aabe314d7b10995c9263fa5f03d84` · 48 audited Lean 4 theorems · Build hash `e5f24dadede09b3de46e80d245defff6271d5fabc29f9f65a4aa5b58c48b68f2`
 
 A preview can include local changes. A release build identifies the intended tag. Check both remotes separately for publication. [Verify the build](CONTRIBUTING.md) before using it.
 
@@ -18,7 +18,7 @@ SKILL="$HOME/.agents/skills/devnorm"
 "$SKILL/bin/dn" capabilities --json --expect "$SKILL/capabilities.json"
 ```
 
-Expect `2.2.0`, exit 0 and `ok=true` with a matching protocol, operations, source revision, build kind and CLI SHA-256. Different builds can share a version. If `bin/dn` is missing, independently verify the origin of any replacement **before executing it**, then check that executable against this skill's manifest. On missing capabilities, mismatch or error, stop writes, keep the original ledger and restore the complete verified package. Upgrade older skills together with their CLI. Older instructions cannot enforce this check.
+Expect `2.3.0`, exit 0 and `ok=true` with a matching protocol, operations, source revision, build kind and CLI SHA-256. Different builds can share a version. If `bin/dn` is missing, independently verify the origin of any replacement **before executing it**, then check that executable against this skill's manifest. On missing capabilities, mismatch or error, stop writes, keep the original ledger and restore the complete verified package. Upgrade older skills together with their CLI. Older instructions cannot enforce this check.
 
 Use that exact executable for every `dn` command below. If using PATH, prepend its directory and check `command -v dn` in the shell that runs the task and hooks.
 
@@ -68,6 +68,8 @@ For a direct change, verify the result independently, stage only the intended fi
 For an existing task, validate the trusted CLI and chain the same path with `&& dn handoff --task T1`. Check scope, budget, unresolved operations, plan, applicable approvals and action. See `resume.cards` for the registered list and `currentCards` for this stage. If the list is unavailable, recover the original route receipt. Changing registered cards starts a new revision. A receipt grants no authority.
 
 Optionally add `--brief` to task handoff to trim history or to `dn route` to omit model suggestions. Both modes keep the same decisions and obligations.
+
+Check the original request and later decisions on resume. A matching plan covers registered inputs only. A suggestion alone leaves the goal intact. A confirmed change applies within its stated scope. Pause affected actions if a restriction might be missing. If outcomes, safeguards or recovery change, revisit the plan even if its files still match. Re-register changed inputs and repeat applicable review. After any target receipt, use a linked task and keep prior obligations.
 
 ### Formal example with local delivery
 
@@ -129,7 +131,7 @@ dn gate push --remote origin --readback-ref "refs/tags/$TAG" --expected-sha "$TA
 dn gate push --remote origin --readback-ref "refs/tags/$TAG^{}" --expected-sha "$COMMIT"
 ```
 
-Query unknown effects read-only under the original operation ID. Stop on conflicts. Use `dn handoff --task T1 --format md` to transfer the candidate, reviews, budget and unresolved operations.
+Query unknown effects read-only under the original operation ID. Stop on conflicts. Use `dn handoff --task T1 --format md` to transfer the candidate, reviews, budget and unresolved operations. An optional `--note "T1 decision 3"` points to an approved source for this export only. Notes cannot authorize actions. Check the exact export and destination before sharing.
 
 Write `report.json` for the current candidate with `headSha`, `verified` entries containing `check` and `exit`, and arrays for `gaps`, `unrun` and `uncovered`. Use actual results. Include unavailable host checks.
 

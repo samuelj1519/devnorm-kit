@@ -6,7 +6,7 @@ For voluntary feedback, run `dn health feedback` or `dn health feedback --findin
 
 ## Verify a build
 
-This is a **release** build of `2.2.0`. For a local preview, repeat the original build in a fresh directory with the same inputs and compare the complete file trees. Keep any uncommitted source changes used for the preview. The commit alone cannot recover them.
+This is a **release** build of `2.3.0`. For a local preview, repeat the original build in a fresh directory with the same inputs and compare the complete file trees. Keep any uncommitted source changes used for the preview. The commit alone cannot recover them.
 
 For a release, first confirm that both repositories have the intended tag and set `TAG` to its exact name. Use Git and the Bun version pinned in the source tag. Clone both tags into a new directory and install only the source build dependencies from the lockfile.
 
