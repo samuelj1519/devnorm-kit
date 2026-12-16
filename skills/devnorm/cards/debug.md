@@ -6,4 +6,4 @@
 - Distinguish real product regressions from environment/sandbox failures; record environment blocks as `not_run` / pending.
 - Prefer removing the cause of recurrence. A local fix may cover every entry. Give temporary containment an owner and an exit condition.
 - For serious incidents explain why the defect escaped, spread or defeated earlier measures. Keep evidence in the task. Link systemic follow-up via health.
-- After fixing, replay the original failing sample and run `dn guard tests`—never delete or weaken failing tests to pass; after 2 failed repairs under one hypothesis, challenge the shared premise and escalate to `formal` with prior review. Use `--regression` or `--failed-attempts 2` as applicable. For tracked attempts see `dn route --help` (`--repair`).
+- Replay the failure and a valid neighbor. Protect tests with `dn gate commit` when committing or `dn guard tests` separately. Never weaken tests. After 2 failed repairs under one hypothesis, challenge the premise and escalate to `formal` with prior review. Use `--regression` or `--failed-attempts 2` as applicable. For tracked attempts see `dn route --help` (`--repair`).

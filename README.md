@@ -2,7 +2,7 @@
 
 DevNorm helps a developer and an independent reviewer agree on a task, protect existing tests, and verify the exact Git changes going to a target. Humans decide goals and authorize writes. The bundled `dn` CLI checks recorded evidence.
 
-**release build 2.3.0** · Source commit `81d4c978356aabe314d7b10995c9263fa5f03d84` · 48 audited Lean 4 theorems · Build hash `e5f24dadede09b3de46e80d245defff6271d5fabc29f9f65a4aa5b58c48b68f2`
+**release build 2.4.0** · Source commit `cf9dfe2292da10a3632d3b73959892af0243bca1` · 48 audited Lean 4 theorems · Build hash `b0e08610b59d9fd13646e6bc6aac316e6050a5a3d2bd3ccb9b088ec016720e9f`
 
 A preview can include local changes. A release build identifies the intended tag. Check both remotes separately for publication. [Verify the build](CONTRIBUTING.md) before using it.
 
@@ -10,7 +10,7 @@ A preview can include local changes. A release build identifies the intended tag
 
 Use Git and the Bun version pinned in the source checkout’s `.bun-version`. Inspect existing installations before replacing them. Copy the verified `skills/devnorm` directory into the host's skills directory. Include the three auxiliary directories for explicit commands. Each copy must include its nested files.
 
-`skills/devnorm/bin/dn` is a single file (~1014 KB). Runtime dependencies are bundled. Set `SKILL` to the actual directory containing this skill's `SKILL.md`. The example uses a shared installation.
+`skills/devnorm/bin/dn` is a single file (~1015 KB). Runtime dependencies are bundled. Set `SKILL` to the actual directory containing this skill's `SKILL.md`. The example uses a shared installation.
 
 ```sh
 SKILL="$HOME/.agents/skills/devnorm"
@@ -18,7 +18,7 @@ SKILL="$HOME/.agents/skills/devnorm"
 "$SKILL/bin/dn" capabilities --json --expect "$SKILL/capabilities.json"
 ```
 
-Expect `2.3.0`, exit 0 and `ok=true` with a matching protocol, operations, source revision, build kind and CLI SHA-256. Different builds can share a version. If `bin/dn` is missing, independently verify the origin of any replacement **before executing it**, then check that executable against this skill's manifest. On missing capabilities, mismatch or error, stop writes, keep the original ledger and restore the complete verified package. Upgrade older skills together with their CLI. Older instructions cannot enforce this check.
+Expect `2.4.0`, exit 0 and `ok=true` with a matching protocol, operations, source revision, build kind and CLI SHA-256. Different builds can share a version. If `bin/dn` is missing, independently verify the origin of any replacement **before executing it**, then check that executable against this skill's manifest. On missing capabilities, mismatch or error, stop writes, keep the original ledger and restore the complete verified package. Upgrade older skills together with their CLI. Older instructions cannot enforce this check.
 
 Use that exact executable for every `dn` command below. If using PATH, prepend its directory and check `command -v dn` in the shell that runs the task and hooks.
 
@@ -37,21 +37,26 @@ Include recovery in project instructions even for read-only requests. For an unk
 | Grok | Check discovery, invocation and execution. | `not_run` |
 | omp | Check discovery, invocation and execution. | `not_run` |
 
-Review optional host templates before use. Bind commands to the checked CLI. A stop event or reminder cannot confirm delivery. Git hooks handle commits and pushes.
+Review optional host templates before use. Claude’s `post-bash` stores up to 200 command characters locally. Review data exposure first. A missing exit code defaults to 0 and cannot prove success. Bind commands to the checked CLI. A stop event or reminder cannot confirm delivery. Git hooks handle commits and pushes.
 
 ## Set up a repository
 
-Run `dn audit --format md` from the repository. Identify the integration branch, approved checks and any hooks you need to preserve. The commands below assume a Bun project with an existing `main` branch where `bun test` is both the quick and full check. Substitute the project's approved commands. They must run unattended in an isolated Git tree without a `.git` directory.
+Start with static `dn audit --format md`. Registration itself can trigger migration.
+
+**Before the first v8 write**, stop old writers including hooks, close connections, back up the ledger and rehearse on a copy. Wait for exclusive access. Read-only v7 task and health queries leave the ledger unchanged. The first write backs it up and migrates it transactionally. Old untargeted grants cover only untargeted work. If interrupted, check version and integrity. To roll back, stop writes, preserve the new ledger and logs, restore the old version and backup separately, then reconcile new writes before resuming.
+
+This example assumes permission to register the project and install hooks, with `bun test` approved for offline checks in a tree without `.git`.
 
 ```sh
 dn init --project-id demo --state-dir "$HOME/.local/state/devnorm/demo" \
   --target-branch main --quick "bun test" --full "bun test"
-dn audit --probe
 ```
+
+Only after setup succeeds, inspect the effective `commitCmd`, `quickCmd` and `fullCmd`, including retained settings. Run `dn audit --probe` only if all are authorized and their dependencies and side effects are understood. The HEAD archive does not prevent external writes.
 
 Choose a stable project ID and dedicated directory outside the checkout. Keep the ledger available to all local participants and hooks. Check the installed pre-commit and pre-push hooks and run them on a disposable branch. Only use `--force-hooks` after authorization to replace existing hooks. Use `--update-config` for selected configuration changes. Optional `--commit` sets a read-only commit check and `--fix` names the command to run explicitly for fixes. Inspect `recommended_roles` in routing output or configure role tiers such as `--role-review deep`. Bare `dn init` can install hooks from an existing configuration. Register the project explicitly for durable tracking. Review the resulting `.devnorm/config.json` and use the approved adoption process to commit it to the target baseline before starting the task example.
 
-When upgrading to 2.x, stop old writers, back up the ledger and rehearse the v7 migration on a copy. Keep the new ledger and logs if you roll back. Restore the old version and backup separately and reconcile any new writes before resuming. If `existing-ledger` is reported, register the original directory with `--state-dir` first. On missing state or identity mismatch, stop and restore the registered association. Never start an empty ledger to bypass a failure. Separate clones and machines need explicit handoff and trusted integration checks.
+On `existing-ledger`, register the original directory with `--state-dir`. For missing state or identity mismatch stop and restore the association. Never substitute an empty ledger. Separate clones and machines require explicit handoff and trusted integration checks.
 
 ## Run a task
 
@@ -63,11 +68,13 @@ dn route --task "Correct a typo" --direct
 
 An incomplete classification can exit 2 with `incomplete-route-facts`. Supply missing facts. Remove repeated options from old scripts.
 
-For a direct change, verify the result independently, stage only the intended files, then run `dn guard tests` and `dn gate commit`. Keep existing tests, assertions and expected data. Check runner discovery using the project’s actual Bun or Node test command. The guard flags deleted or renamed tests, fewer assertions, new skips or focused tests, and assertion changes alongside implementation edits. If a check is blocked or inconclusive, inspect the reported case and get independent verification of any approved exception. Target updates still require full checks.
+Verify the outcome independently. For an authorized commit stage only intended files and run `dn gate commit`. Require `ok=true`, `guard.verdict=pass` and `checkStatus=passed` for that index. Missing project checks can return exit 0 with `not_run`. Stop on gaps or failure. Check discovery against the real runner. Preserve tests, data and assertions. Verify any exception independently against the approved diff. Target updates still require full checks.
 
-For an existing task, validate the trusted CLI and chain the same path with `&& dn handoff --task T1`. Check scope, budget, unresolved operations, plan, applicable approvals and action. See `resume.cards` for the registered list and `currentCards` for this stage. If the list is unavailable, recover the original route receipt. Changing registered cards starts a new revision. A receipt grants no authority.
+Use `dn guard tests` for diagnosis, explicit allowances or checks without a commit. Use `--base REF` for ranges. Before 2.4 run the standalone guard first, then verify the gate ran the configured check. Keep Git hooks and rerun after input changes.
 
-Optionally add `--brief` to task handoff to trim history or to `dn route` to omit model suggestions. Both modes keep the same decisions and obligations.
+For an existing task with project read access, validate the trusted CLI and chain the same path with `&& dn handoff --task T1`. Check scope, budget, unresolved operations, plan, applicable approvals and action. See `resume.cards` for the registered list and `currentCards` for this stage. If the list is unavailable, recover the original route receipt. Changing registered cards starts a new revision. A receipt grants no authority.
+
+Optionally add `--brief` to task handoff to trim history or to `dn route` to omit model suggestions. Keep full output for role selection and recovery. Task handoff also reads project configuration, change metadata and grant counts across tasks. For narrow access consult only authorized records.
 
 Check the original request and later decisions on resume. A matching plan covers registered inputs only. A suggestion alone leaves the goal intact. A confirmed change applies within its stated scope. Pause affected actions if a restriction might be missing. If outcomes, safeguards or recovery change, revisit the plan even if its files still match. Re-register changed inputs and repeat applicable review. After any target receipt, use a linked task and keep prior obligations.
 
@@ -88,7 +95,7 @@ Check the original request and later decisions on resume. A matching plan covers
    dn review prior --task T1 --author A --reviewer D --plan-file plan.md --verdict PASS
    ```
 
-3. **A** implements and verifies the change. Include the reviewed plan in the candidate. Check staged files with `dn guard tests` and `dn gate commit`, commit when authorized, then pin the committed candidate.
+3. **A** implements and verifies the change. Include the reviewed plan in the candidate. Check the index with `dn gate commit` as above, commit when authorized, then pin the candidate.
 
    ```sh
    BASE_SHA=$(git rev-parse main)
@@ -123,7 +130,7 @@ Check the original request and later decisions on resume. A matching plan covers
 
 ### Verify remote results and report
 
-A bare `dn gate push` checks the local sentinel and returns `readback=not_requested`. After an authorized atomic push, use the expected SHA fixed **before** the write. For a release, check all three refs against the planned commit and annotated tag object.
+A bare `dn gate push` checks the local sentinel and returns `readback=not_requested`. After an authorized atomic push, use the expected SHA fixed **before** the write. For a branch alone check that branch. For a release, check all three refs in each repository against the planned commit and annotated tag object.
 
 ```sh
 dn gate push --remote origin --readback-ref refs/heads/main --expected-sha "$COMMIT"
@@ -139,7 +146,7 @@ Write `report.json` for the current candidate with `headSha`, `verified` entries
 dn report check --task T1 --base "$BASE_SHA" --file report.json
 ```
 
-For an unrelated direct task use `dn report check --file report.json`. Only `deliveryVerdict=pass` indicates a passing report. Add `--require-pass` to make pending or failed verdicts exit nonzero. Record deployment, user acceptance and value separately.
+This inspection can exit 0 with a pending verdict. For an unrelated direct task use `dn report check --file report.json`. Only `deliveryVerdict=pass` indicates a passing report. Use `--require-pass` in scripts so pending or failed verdicts exit nonzero. Record deployment, user acceptance and value separately.
 
 ### Optional multi-file plan and acceptance checks
 
@@ -169,8 +176,6 @@ Select one stage at a time. The default is `candidate`. For `combination` includ
 ## Repair and recurrence
 
 Describe the broken promise with `--area debug`. Use `--regression` for a confirmed regression or `--failed-attempts 2` after two real repairs fail under one hypothesis. Keep the actual risk flags. For a tracked task see `dn route --help` for the optional `--repair` record. Reuse the attempt ID on retries. A new hypothesis cannot undo required review.
-
-**Before the first v8 write**, stop old writers, including hooks, and close old connections. If you cannot ensure exclusive access, postpone migration. The first write backs up the ledger and upgrades it in a transaction. Read-only v7 inspection is supported. On interruption check the version and integrity before resuming. Stop writes and reconcile new evidence before any restore.
 
 A project can track several safeguards per rule. In a disposable ledger try this synthetic example. Use real evidence for real projects.
 

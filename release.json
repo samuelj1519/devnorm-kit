@@ -2,14 +2,14 @@
   "schemaVersion": 2,
   "projectionVersion": 2,
   "buildKind": "release",
-  "version": "2.3.0",
-  "tag": "v2.3.0",
+  "version": "2.4.0",
+  "tag": "v2.4.0",
   "dirty": false,
-  "sourceCommit": "81d4c978356aabe314d7b10995c9263fa5f03d84",
-  "sourceTree": "a39656f670dbd12d5893de04439874f8edf9fe85",
-  "buildHash": "e5f24dadede09b3de46e80d245defff6271d5fabc29f9f65a4aa5b58c48b68f2",
-  "specLockHash": "21a1bb3ea7849fd12b5cd8399ee7af0b3753c614e718404832197fae57a3791f",
-  "kernelTreeHash": "523ae720d188780630ebeac4f99947fc4a7ec6dc80ae5b6e049ac40dd8c26e99",
+  "sourceCommit": "cf9dfe2292da10a3632d3b73959892af0243bca1",
+  "sourceTree": "0dbcbdf4e262b84a2c9955acf195d4c570107637",
+  "buildHash": "b0e08610b59d9fd13646e6bc6aac316e6050a5a3d2bd3ccb9b088ec016720e9f",
+  "specLockHash": "23c0839c2159ba0724f7b3c3fee0531a9cbf804caf0a7062c497eefa9e69ff1a",
+  "kernelTreeHash": "9ba22131e23b92ee066d28932d3271119a3629fb313f7e1572a14610458e81bb",
   "protocolsTreeHash": "0f795d2e15540c30a89fbb4a71f104218d020f89b99e4ae04d9e810a873d6bce",
   "verifiedTheorems": 48,
   "rules": [
@@ -23,7 +23,7 @@
     },
     {
       "id": "test-protection",
-      "version": 4
+      "version": 5
     },
     {
       "id": "formal-review-gate",
@@ -39,12 +39,12 @@
     },
     {
       "id": "git-delivery",
-      "version": 4
+      "version": 5
     },
     {
       "id": "bounded-dispatch",
       "version": 4
     }
   ],
-  "dnBinarySha256": "58e8a4359337e5ad44d7d0a178815f48b510a961e13989e2d743d3067af73d60"
+  "dnBinarySha256": "08ee9349007df08bc5b31d531b2a5e43eafeb0255ac673a6f643740b91fa839c"
 }

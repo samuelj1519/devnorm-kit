@@ -36,10 +36,10 @@
     "report check --stage",
     "hook stop"
   ],
-  "version": "2.3.0",
+  "version": "2.4.0",
   "buildKind": "release",
-  "sourceCommit": "81d4c978356aabe314d7b10995c9263fa5f03d84",
-  "sourceTree": "a39656f670dbd12d5893de04439874f8edf9fe85",
+  "sourceCommit": "cf9dfe2292da10a3632d3b73959892af0243bca1",
+  "sourceTree": "0dbcbdf4e262b84a2c9955acf195d4c570107637",
   "dirty": false,
-  "dnBinarySha256": "58e8a4359337e5ad44d7d0a178815f48b510a961e13989e2d743d3067af73d60"
+  "dnBinarySha256": "08ee9349007df08bc5b31d531b2a5e43eafeb0255ac673a6f643740b91fa839c"
 }
